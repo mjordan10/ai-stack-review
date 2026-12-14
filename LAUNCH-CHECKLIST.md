@@ -4,7 +4,8 @@ Steps only the site owner can do. Claude did none of these.
 
 ## 1. Domain and hosting
 
-- [ ] Pick a final site name (working name: AI Stack Review) and buy a domain.
+- [x] Site name chosen: AI Stack Review (Dec 14, 2026).
+- [ ] Buy aistackreview.ai, with domain privacy and auto-renew on.
 - [ ] GitHub Pages: in the repo, Settings > Pages, deploy from the `main` branch, root folder. `index.html` is already at the root.
 - [ ] GitHub Pages on a **private** repo needs a paid GitHub plan. On a free plan, make the repo public first.
 - [ ] Add the custom domain in Settings > Pages (this creates a `CNAME` file), set the DNS records at your registrar, and turn on "Enforce HTTPS".
