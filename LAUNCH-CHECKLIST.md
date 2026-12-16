@@ -12,7 +12,7 @@ Steps only the site owner can do. Claude did none of these.
 
 ## 2. Content
 
-- [ ] Replace every `AUTHOR_NAME` (`grep -rn AUTHOR_NAME .`), add a real bio and contact details on `about.html` and `disclosure.html`.
+- [x] (Dec 16) Name set to Michael Jordan. Still to do: bio and contact. Replace every `AUTHOR_NAME` (`grep -rn AUTHOR_NAME .`), add a real bio and contact details on `about.html` and `disclosure.html`.
 - [ ] Run the hands-on tests and fill in every "Author's test notes needed" section. Add your own screenshots with alt text.
 - [ ] Enter scores only after testing.
 - [ ] Resolve every `TODO-VERIFY` (`grep -rn TODO-VERIFY --include=*.html .`).
