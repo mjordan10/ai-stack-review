@@ -5,7 +5,7 @@ Steps only the site owner can do. Claude did none of these.
 ## 1. Domain and hosting
 
 - [x] Site name chosen: AI Stack Review (Dec 14, 2026).
-- [ ] Buy aistackreview.ai, with domain privacy and auto-renew on.
+- [x] (Dec 16) Buy aistackreview.ai, with domain privacy and auto-renew on.
 - [ ] GitHub Pages: in the repo, Settings > Pages, deploy from the `main` branch, root folder. `index.html` is already at the root.
 - [ ] GitHub Pages on a **private** repo needs a paid GitHub plan. On a free plan, make the repo public first.
 - [ ] Add the custom domain in Settings > Pages (this creates a `CNAME` file), set the DNS records at your registrar, and turn on "Enforce HTTPS".
@@ -30,8 +30,8 @@ Steps only the site owner can do. Claude did none of these.
 
 - [ ] Remove `<meta name="robots" content="noindex">` from every page (`grep -rn 'name="robots"' --include=*.html .`).
 - [ ] Remove the draft banner `<div class="draft-banner">` from every page.
-- [ ] Add a `sitemap.xml` and `robots.txt` that points to it.
-- [ ] Add a privacy policy page before adding analytics or ads (both set cookies).
+- [x] (Dec 16) Add a `sitemap.xml` and `robots.txt` that points to it.
+- [x] (Dec 16) privacy.html added; update it before analytics or ads go on. Add a privacy policy page before adding analytics or ads (both set cookies).
 
 ## 5. Measurement
 
@@ -43,3 +43,6 @@ Steps only the site owner can do. Claude did none of these.
 - [ ] Google AdSense: apply once the site has enough original content and the privacy policy is live.
 - [ ] Journey by Mediavine: apply once the site reaches **5,000 monthly sessions** and the domain is at least **4 months old**. Check Journey's current requirements before applying.
 - [ ] Keep ads clearly labeled and separate from review content.
+
+
+SEO setup and the content queue are in SEO-PLAN.md.

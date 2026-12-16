@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://aistackreview.ai/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://aistackreview.ai/about.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://aistackreview.ai/compare/gamma-vs-beautiful-ai.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://aistackreview.ai/disclosure.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://aistackreview.ai/how-we-test.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://aistackreview.ai/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://aistackreview.ai/privacy.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://aistackreview.ai/compare/gamma-vs-beautiful-ai.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://aistackreview.ai/reviews/elevenlabs.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://aistackreview.ai/reviews/gamma.html</loc><lastmod>2026-12-16</lastmod></url>
 </urlset>

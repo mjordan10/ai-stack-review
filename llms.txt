@@ -1,0 +1,19 @@
+# AI Stack Review
+
+> AI Stack Review (aistackreview.ai) reviews and compares AI tools for small teams and consultants: plans, credits, limits and pricing, checked on each vendor's own pages, with hands-on tests by the author, Michael Jordan. Affiliate links never change a score.
+
+## Pages
+- [AI tool reviews for small teams](https://aistackreview.ai/): Hands-on reviews and comparisons of AI tools for small teams and consultants.
+
+## Reviews
+- [ElevenLabs review](https://aistackreview.ai/reviews/elevenlabs.html): Hands-on review of ElevenLabs AI voice: plans, credits, commercial rights and test results.
+- [Gamma review](https://aistackreview.ai/reviews/gamma.html): Hands-on review of Gamma, the AI presentation tool: plans, credits, limits and test results.
+
+## Compare
+- [Gamma vs Beautiful.ai](https://aistackreview.ai/compare/gamma-vs-beautiful-ai.html): Gamma vs Beautiful.ai for small teams: pricing models, free options, export and branding compared.
+
+## About the site
+- [About](https://aistackreview.ai/about.html): Who writes AI Stack Review and how AI is used in our process.
+- [Affiliate disclosure](https://aistackreview.ai/disclosure.html): How AI Stack Review makes money, in plain words.
+- [How we test](https://aistackreview.ai/how-we-test.html): Our testing method: fixed tasks, measured time and a weighted scoring rubric.
+- [Privacy policy](https://aistackreview.ai/privacy.html): What AI Stack Review collects and what it doesn't: no accounts, no analytics or ad cookies yet, and how affiliate links work.
