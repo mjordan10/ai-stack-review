@@ -36,7 +36,7 @@ Steps only the site owner can do. Claude did none of these.
 ## 5. Measurement
 
 - [ ] Google Search Console: verify the domain (DNS record), submit the sitemap.
-- [ ] Google Analytics 4: create a property and add the tag to every page. Add a cookie consent banner if you have visitors from regions that need one.
+- [x] (Dec 18) Google Analytics 4: property "AI Stack Review", tag G-8XPLF9FZV5 on every page and the review template, consent banner for EU/UK/CH.
 
 ## 6. Ads
 

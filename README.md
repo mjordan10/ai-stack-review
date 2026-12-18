@@ -1,6 +1,6 @@
 # AI Stack Review (draft)
 
-Hands-on reviews and "X vs Y" comparisons of AI tools for small teams and consultants. Plain HTML, CSS and vanilla JavaScript. No build step, no CDN, no external fonts or scripts.
+Hands-on reviews and "X vs Y" comparisons of AI tools for small teams and consultants. Plain HTML, CSS and vanilla JavaScript. No build step, no CDN, no external fonts; the only external script is the Google Analytics tag (G-8XPLF9FZV5).
 
 This is a **draft**. Every page carries `<meta name="robots" content="noindex">` and a visible draft banner. See `LAUNCH-CHECKLIST.md` before publishing.
 
