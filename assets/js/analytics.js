@@ -51,11 +51,13 @@
     }
     return 'other';
   }
-  // Product name for an affiliate link: its hidden "for X" text, its card's heading, or the link text.
+  // Product name for an affiliate link: data-product, its hidden "for X" text, "Try X" wording, its card's heading, or the link text.
   function productName(a) {
     if (a.getAttribute('data-product')) return a.getAttribute('data-product');
     var hidden = a.querySelector('.visually-hidden');
     if (hidden) return text(hidden).replace(/^for\s+/i, '');
+    var m = text(a).match(/^(?:Try|Get|Visit|Start with)\s+(.+)$/i); // "Try Gamma" buttons on AI Stack Review
+    if (m) return m[1];
     var card = a.closest('article, li, tr, section');
     var h = card && card.querySelector('h2, h3, h4');
     return h ? text(h) : text(a);
