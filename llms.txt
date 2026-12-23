@@ -7,9 +7,13 @@
 
 ## Reviews
 - [ElevenLabs review](https://aistackreview.ai/reviews/elevenlabs.html): Hands-on review of ElevenLabs AI voice: plans, credits, commercial rights and test results.
+- [Murf AI review](https://aistackreview.ai/reviews/murf.html): Hands-on review of Murf AI text to speech: plans, the free plan's limits, voice cloning and test results.
+- [Pitch review](https://aistackreview.ai/reviews/pitch.html): Hands-on review of Pitch, the AI presentation tool: free plan, AI credits, export limits and test results.
 - [Gamma review](https://aistackreview.ai/reviews/gamma.html): Hands-on review of Gamma, the AI presentation tool: plans, credits, limits and test results.
 
 ## Compare
+- [Murf vs ElevenLabs](https://aistackreview.ai/compare/murf-vs-elevenlabs.html): Murf AI vs ElevenLabs for small teams: free plans, voice cloning, pronunciation and the same three voice tests.
+- [Gamma vs Pitch](https://aistackreview.ai/compare/gamma-vs-pitch.html): Gamma vs Pitch for small teams: free plans, AI credits, PowerPoint export and the same three presentation tests.
 - [Gamma vs Beautiful.ai](https://aistackreview.ai/compare/gamma-vs-beautiful-ai.html): Gamma vs Beautiful.ai for small teams: pricing models, free options, export and branding compared.
 
 ## About the site
