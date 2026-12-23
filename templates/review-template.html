@@ -36,18 +36,33 @@
       <div class="prose">
         <p class="tag">Review: [category]</p>
         <h1>[Tool] review: [one-line promise for small teams]</h1>
+        <p class="byline">By <a href="../about.html">Michael Jordan</a>. Tested hands-on on a real account. <a href="../how-we-test.html">How we test</a>.</p>
         <p class="meta">Status: draft. Last tested: [date]. Tested by AUTHOR_NAME on the [plan] plan.</p>
         <p class="pricing-checked">Pricing checked on [Month D, YYYY].</p>
-    <p class="disclosure-note">Disclosure: if you buy through a link on this page, we may earn a commission at no extra cost to you. Vendors do not see or approve our reviews before they go live. <a href="../disclosure.html">How we make money</a>.</p>
       </div>
 
-      <section class="owner-input" aria-labelledby="verdict-h">
-        <p class="owner-label">Author's test notes needed</p>
-        <h2 id="verdict-h">Verdict</h2>
-        <p class="prompt">[Two or three sentences after testing.]</p>
+      <!-- VERDICT BOX. Keep aria-labelledby="verdict-h" (analytics labels the Try click link_location=verdict)
+           and keep the button text "Try [Tool]" (analytics reads the product name from it).
+           Score: the weighted total from the scorecard below. Until every criterion is tested, use the
+           "Not scored yet" badge instead. Best for, Skip if and Price come only from the tests and the
+           vendor's own pricing page. -->
+      <section class="verdict-box" aria-labelledby="verdict-h">
+        <div class="vb-score">
+          <p class="score-badge"><span class="score-num">[0.0]</span><span class="score-of">out of 10</span></p>
+          <!-- Until scored: <p class="score-badge pending"><span class="score-num">Not scored yet</span><span class="score-of">[what is still to test]</span></p> -->
+        </div>
+        <div class="vb-body">
+          <h2 id="verdict-h">Verdict</h2>
+          <dl class="vb-facts">
+            <dt>Best for</dt><dd>[Who gets the most from it, from the tests]</dd>
+            <dt>Skip if</dt><dd>[The main reason to pass, from the tests]</dd>
+            <dt>Price</dt><dd>[Free plan or trial. Cheapest paid plan monthly, and billed yearly.]</dd>
+          </dl>
+          <p class="vb-cta"><a class="btn btn-lg" href="#" data-affiliate="TODO" rel="sponsored nofollow">Try [Tool]</a></p>
+          <p class="vb-disclosure">We may earn a commission if you buy through this link. It never changes our score. <a href="../disclosure.html">How we make money</a>.</p>
+        </div>
+        <p class="vb-verdict owner-input">[Two or three sentences after testing.]</p>
       </section>
-
-      <p><a class="btn" href="#" data-affiliate="TODO" rel="sponsored nofollow">Try [Tool]</a></p>
 
       <section class="prose" aria-labelledby="what-h">
         <h2 id="what-h">What [Tool] is</h2>
