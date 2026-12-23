@@ -148,3 +148,32 @@ thead th { background: var(--surface); }
 @media print {
   .site-nav, .nav-toggle, .draft-banner, .btn { display: none !important; }
 }
+
+/* Verdict box at the top of each review (Dec 2026 design) */
+:root { --score: #d42a1f; }
+h1 { font-family: Georgia, "Times New Roman", serif; line-height: 1.12; }
+.byline { color: var(--muted); margin: .25rem 0; }
+.verdict-box {
+  display: grid;
+  grid-template-columns: 8.5rem minmax(0, 1fr);
+  gap: 1rem 1.5rem;
+  border: 2px solid var(--text);
+  border-radius: 12px;
+  padding: 1.25rem;
+  margin: 1.25rem 0 2rem;
+  max-width: var(--read);
+}
+@media (max-width: 34rem) { .verdict-box { grid-template-columns: minmax(0, 1fr); } }
+.score-badge { margin: 0; background: var(--score); color: #fff; border-radius: 10px; padding: 1rem .5rem; text-align: center; display: grid; gap: .2rem; }
+.score-num { font-size: 2.6rem; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
+.score-of { font-size: .85rem; }
+.score-badge.pending { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+.score-badge.pending .score-num { font-size: 1.15rem; }
+.vb-body h2 { margin: 0 0 .5rem; font-size: 1.25rem; }
+.vb-facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: .35rem 1rem; margin: 0 0 1rem; }
+.vb-facts dt { font-weight: 700; }
+.vb-facts dd { margin: 0; }
+.vb-cta { margin: 0; }
+.btn-lg { font-size: 1.05rem; padding: .75rem 1.5rem; min-height: 44px; }
+.vb-disclosure { font-size: .85rem; color: var(--muted); margin: .5rem 0 0; }
+.vb-verdict { grid-column: 1 / -1; margin: 0; border-top: 1px solid var(--border); padding-top: 1rem; }
