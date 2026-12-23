@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /tools/
+Disallow: /blog-src/
 Disallow: /templates/
 
 Sitemap: https://aistackreview.ai/sitemap.xml

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>AI Stack Review blog</title>
+<link>https://aistackreview.ai/blog/</link>
+<atom:link href="https://aistackreview.ai/blog/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Roundups, how-tos and buying advice on AI tools for small teams and consultants, built only on tools we have tested hands-on.</description>
+<language>en-us</language>
+<item><title>Best AI presentation makers for small teams: 3 we tested hands-on</title><link>https://aistackreview.ai/blog/best-ai-presentation-makers-small-teams.html</link><guid>https://aistackreview.ai/blog/best-ai-presentation-makers-small-teams.html</guid><pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate><description>We ran the same client brief through Gamma, Pitch and Beautiful.ai. Which AI presentation maker a small team should pick, and what each one got wrong.</description></item>
+<item><title>Free AI presentation makers: what Gamma, Pitch and Beautiful.ai give you for free</title><link>https://aistackreview.ai/blog/free-ai-presentation-makers-what-you-get.html</link><guid>https://aistackreview.ai/blog/free-ai-presentation-makers-what-you-get.html</guid><pubDate>Wed, 23 Dec 2026 16:00:00 GMT</pubDate><description>What the free plans of Gamma, Pitch and Beautiful.ai really include: credits, exports, watermarks and team limits, from our hands-on tests in December 2026.</description></item>
+</channel>
+</rss>
