@@ -8,6 +8,7 @@
 ## Reviews
 - [ElevenLabs review](https://aistackreview.ai/reviews/elevenlabs.html): Hands-on review of ElevenLabs AI voice: plans, credits, commercial rights and test results.
 - [Murf AI review](https://aistackreview.ai/reviews/murf.html): Hands-on review of Murf AI text to speech: plans, the free plan's limits, voice cloning and test results.
+- [Fliki review](https://aistackreview.ai/reviews/fliki.html): Hands-on review of Fliki, the AI video and voiceover tool: plans, the free plan's limits, hard-word pronunciation and test results.
 - [Pitch review](https://aistackreview.ai/reviews/pitch.html): Hands-on review of Pitch, the AI presentation tool: free plan, AI credits, export limits and test results.
 - [Gamma review](https://aistackreview.ai/reviews/gamma.html): Hands-on review of Gamma, the AI presentation tool: plans, credits, limits and test results.
 
