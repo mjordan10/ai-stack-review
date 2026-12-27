@@ -3,6 +3,13 @@
   "use strict";
   document.documentElement.classList.add("js");
 
+  // Translated pages (/de/, /es/ ...) set window.I18N_STRINGS (tools/i18n.mjs); English pages keep English.
+  var I18N = window.I18N_STRINGS || {};
+  function t(s, v) {
+    var o = Object.prototype.hasOwnProperty.call(I18N, s) ? I18N[s] : s;
+    return v ? o.replace(/\{(\w+)\}/g, function (m, k) { return k in v ? v[k] : m; }) : o;
+  }
+
   // Mobile nav toggle
   var toggle = document.querySelector(".nav-toggle");
   var nav = document.getElementById("site-nav");
@@ -33,9 +40,9 @@
     var out = table.parentNode.parentNode.querySelector(".score-total");
     if (!out) return;
     if (complete && weightSum > 0) {
-      out.textContent = "Weighted score: " + (total / weightSum).toFixed(1) + " / 10";
+      out.textContent = t("Weighted score: {score} / 10", { score: (total / weightSum).toFixed(1) });
     } else {
-      out.textContent = "Not scored yet. Scores are added only after the author finishes hands-on testing.";
+      out.textContent = t("Not scored yet. Scores are added only after the author finishes hands-on testing.");
     }
   });
 })();

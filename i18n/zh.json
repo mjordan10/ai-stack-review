@@ -1,0 +1,3718 @@
+{
+ "00035195bcba": {
+  "en": "Hands-on review of Fliki, the AI video and voiceover tool: plans, the free plan's limits, hard-word pronunciation and test results.",
+  "t": "AI 视频和配音工具 Fliki 亲手实测评测：套餐、免费版的限制、难词发音和测试结果。"
+ },
+ "00691ef3274a": {
+  "en": "Murf's free plan gives you 10 minutes of voice generation in total, not per month, plus 10 projects, and Murf says no card is needed. Our three tests used 3 minutes 31 seconds of the meter.",
+  "t": "Murf 的免费版总共提供 10 分钟语音生成时长（不是每月），外加 10 个项目，Murf 表示无需绑卡。我们的三项测试用掉了计量器上的 3 分 31 秒。"
+ },
+ "015e0ab2253c": {
+  "en": "Gamma's agent applied the colors in about 2 minutes but only partly applied the fonts, and its PDF and PowerPoint exports came through intact with its badge. Pitch's agent applied the colors, Merriweather and Inter in about 70 seconds, but left the template's purple images and sample logo. Pitch's PowerPoint export needs Plus.",
+  "t": "Gamma 的智能体大约用 2 分钟套用了配色，但字体只套用了一部分，它导出的 PDF 和 PowerPoint 内容完整，带有它的标识。Pitch 的智能体大约用 70 秒套用了配色、Merriweather 和 Inter 字体，但留下了模板自带的紫色图片和示例标志。Pitch 导出 PowerPoint 需要 Plus 版。"
+ },
+ "0163072c0e02": {
+  "en": "Every review on this site follows the same method, so scores mean the same thing from tool to tool.",
+  "t": "本站的每篇评测都遵循同样的方法，所以不同工具之间的评分含义一致。"
+ },
+ "01839bb6ef6e": {
+  "en": "<a class=\"btn\" href=\"https://gamma.app/\" data-affiliate=\"pending\" rel=\"nofollow\">Try Gamma free</a>",
+  "t": "<a class=\"btn\" href=\"https://gamma.app/\" data-affiliate=\"pending\" rel=\"nofollow\">免费试用 Gamma</a>"
+ },
+ "01f5929f6a1c": {
+  "en": "Studio plans are measured in minutes of voice generation. The Free plan's meter showed 10 minutes, and it went down each time we rendered audio.",
+  "t": "Studio 套餐按语音生成分钟数计量。免费版的计量器显示为 10 分钟，每次渲染音频都会减少。"
+ },
+ "01faeca63dcb": {
+  "en": "Free to try, with 720p watermarked exports. Standard is $28 a month.",
+  "t": "可免费试用，导出 720p 带水印。Standard 每月 $28。"
+ },
+ "025c0692f056": {
+  "en": "How this site makes money",
+  "t": "本站如何盈利"
+ },
+ "0296cb9ebdad": {
+  "en": "Business features to try, but no downloads and no commercial rights",
+  "t": "可试用 Business 功能，但不能下载，无商用权"
+ },
+ "02ae115dbfa6": {
+  "en": "Workspace members billed per user",
+  "t": "工作区成员按用户计费"
+ },
+ "02ce0a2fdc78": {
+  "en": "ElevenLabs docs: billing (credits, rollover, top-ups): <a href=\"https://elevenlabs.io/docs/overview/administration/billing\">https://elevenlabs.io/docs/overview/administration/billing</a> (read December 13, 2026)",
+  "t": "ElevenLabs 文档：计费（积分、结转、充值）：<a href=\"https://elevenlabs.io/docs/overview/administration/billing\">https://elevenlabs.io/docs/overview/administration/billing</a>（读取于 2026 年 12 月 13 日）"
+ },
+ "02df079cd0fe": {
+  "en": "The agent panel is easy to steer and suggests next steps.",
+  "t": "智能体面板易于操控，还会建议下一步。"
+ },
+ "02fcff7ee28d": {
+  "en": "<a href=\"/privacy.html\">Privacy</a>",
+  "t": "<a href=\"/privacy.html\">隐私政策</a>"
+ },
+ "03a786362ee9": {
+  "en": "Voice generation",
+  "t": "语音生成"
+ },
+ "03ae1371e895": {
+  "en": "Both got the same pasted two-page operations plan. Fliki kept almost every key number, including the budget and payback period, but dropped the quarterly table and the risks, and it opened with a claim the plan doesn't make. Synthesia called the plan's 40% target \"nearly half\" and dropped most of the numbers and the whole budget, while its own script check said there were no issues.",
+  "t": "两款工具都拿到了同一份粘贴进去的两页运营计划。Fliki 几乎保留了所有关键数字，包括预算和回本周期，但删掉了季度表格和风险部分，而且开头是一个计划中并没有的说法。Synthesia 把计划中 40% 的目标说成“接近一半”，删掉了大部分数字和整个预算，而它自己的脚本检查却显示没有问题。"
+ },
+ "03cdc280d598": {
+  "en": "<strong>7 to 8:</strong> good; minor fixes.",
+  "t": "<strong>7 到 8 分：</strong>良好；需要小修小补。"
+ },
+ "03e38e3afd4b": {
+  "en": "30k",
+  "t": "3 万"
+ },
+ "0445f3b65f88": {
+  "en": "Free AI presentation makers: what you get | AI Stack Review",
+  "t": "免费 AI 演示文稿工具：能得到什么 | AI Stack Review"
+ },
+ "0462de0b2890": {
+  "en": "10k",
+  "t": "1 万"
+ },
+ "0471d767b1cd": {
+  "en": "Yes, no card needed",
+  "t": "有，无需绑卡"
+ },
+ "0472554716fa": {
+  "en": "<strong>When to pay:</strong> when you need PowerPoint files or unbranded PDFs. Plus is $15 a month, or $13 a month paid yearly (Pitch's pricing page, December 23, 2026).",
+  "t": "<strong>何时付费：</strong>当你需要 PowerPoint 文件或不带品牌标识的 PDF 时。Plus 版每月 $15，按年付费为每月 $13（Pitch 定价页面，2026 年 12 月 23 日）。"
+ },
+ "04913e6c14e3": {
+  "en": "Both tools got the same script, document and hard-words clip, following <a href=\"../how-we-test.html\">our method</a>.",
+  "t": "按照<a href=\"../how-we-test.html\">我们的方法</a>，两款工具使用了同样的脚本、文档和难词片段。"
+ },
+ "04d58f4a5af6": {
+  "en": "$15 a month, or $13 a month paid yearly",
+  "t": "每月 $15，按年付费为每月 $13"
+ },
+ "05501c603641": {
+  "en": "Who writes AI Stack Review and how AI is used in our process.",
+  "t": "介绍 AI Stack Review 的作者，以及我们在工作流程中如何使用 AI。"
+ },
+ "057c4f00d42e": {
+  "en": "Murf vs ElevenLabs, from each vendor's own pages and our accounts, December 2026",
+  "t": "Murf 与 ElevenLabs 对比，信息来自各厂商自己的页面和我们的账号，2026 年 12 月"
+ },
+ "05f175f8bc2a": {
+  "en": "Does either free plan include voice cloning?",
+  "t": "这两款免费版包含声音克隆吗？"
+ },
+ "068a2bc29d06": {
+  "en": "These are the three standard voice tasks from <a href=\"../how-we-test.html\">our method</a>. Only clone your own voice.",
+  "t": "以下是<a href=\"../how-we-test.html\">我们的方法</a>中的三项标准语音任务。只克隆你自己的声音。"
+ },
+ "069dc8bd7771": {
+  "en": "The way you try them differs too. Gamma has a Free plan with 400 credits and no credit card required. Beautiful.ai has no free plan listed; it offers a 14-day free trial of Pro or Team that needs a credit card and charges automatically if you do not cancel.",
+  "t": "试用方式也不同。Gamma 有免费版，提供 400 个积分，无需信用卡。Beautiful.ai 没有列出免费版；它提供 Pro 版或 Team 版的 14 天免费试用，需要绑定信用卡，如果你不取消就会自动扣费。"
+ },
+ "06a7d57f31d4": {
+  "en": "180 a month",
+  "t": "每月 180 个"
+ },
+ "06aeb210a901": {
+  "en": "<strong>Time taken (one run):</strong> About a minute to enter the 499-word script, then about 20 seconds to render 3 minutes of audio.",
+  "t": "<strong>耗时（单次运行）：</strong>输入 499 词的脚本大约用了一分钟，然后大约 20 秒渲染出 3 分钟的音频。"
+ },
+ "071d31087c61": {
+  "en": "Our score",
+  "t": "我们的评分"
+ },
+ "081ae3fdc403": {
+  "en": "Custom",
+  "t": "定制"
+ },
+ "0844630e2f25": {
+  "en": "Murf is a text to speech studio. You paste a script into blocks, pick a voice and a speaking style, adjust pitch, speed and pauses, and render the audio. It also sells a developer API, a dubbing product and voice agents, each with its own pricing. This review covers the Studio, which is what most small teams would use for narration.",
+  "t": "Murf 是一款文本转语音工作室。你把脚本粘贴到各个文本块中，选择声音和说话风格，调整音调、语速和停顿，然后渲染音频。它还销售开发者 API、配音产品和语音智能体，各有各的定价。本评测涵盖 Studio，这也是大多数小团队制作旁白时会用到的产品。"
+ },
+ "086054a7ae5d": {
+  "en": "Up to 10",
+  "t": "最多 10 页"
+ },
+ "08c4c3125763": {
+  "en": "Yes, with a watermark and an extra Pitch slide",
+  "t": "可以，带水印和一张额外的 Pitch 幻灯片"
+ },
+ "090da2923e14": {
+  "en": "You need commercial use on the Free plan. It has no commercial license.",
+  "t": "你需要在免费版上商用。免费版没有商业许可。"
+ },
+ "09eaeffacf61": {
+  "en": "What AI Stack Review collects and what it doesn't: no accounts, Google Analytics and Microsoft Clarity, no ad cookies, and how affiliate links work.",
+  "t": "AI Stack Review 收集什么、不收集什么：没有账号、使用 Google Analytics 和 Microsoft Clarity、没有广告 Cookie，以及联盟推广链接如何运作。"
+ },
+ "0a4470d64e9d": {
+  "en": "Skip to content",
+  "t": "跳至正文"
+ },
+ "0a4d7a1ab702": {
+  "en": "Collaboration",
+  "t": "协作"
+ },
+ "0a55f15ee563": {
+  "en": "Hands-on review of Synthesia, the AI avatar video tool: plans, the free plan's limits, pronunciation and test results.",
+  "t": "AI 数字人视频工具 Synthesia 亲手实测评测：套餐、免费版的限制、发音和测试结果。"
+ },
+ "0b12a2b2f7d7": {
+  "en": "Free to try. Starter is $6 a month, or $60 a year, for commercial use and voice cloning.",
+  "t": "可免费试用。Starter 每月 $6 或每年 $60，可商用并支持声音克隆。"
+ },
+ "0b677ba778ba": {
+  "en": "Two AI presentation tools with different pricing models: credits versus unlimited AI on a paid seat.",
+  "t": "两款定价模式不同的 AI 演示文稿工具：积分制，还是付费席位不限量使用 AI。"
+ },
+ "0b7f94583cef": {
+  "en": "<strong>Quick answer: Which free AI voice generator is best?</strong>",
+  "t": "<strong>简要回答：哪款免费 AI 语音生成器最好？</strong>"
+ },
+ "0b85f3ac280b": {
+  "en": "Choose ElevenLabs if you want your own voice or the cheapest paid plan with a commercial license. Choose Murf if you only use stock voices, you need tight control over how brand names and acronyms are said, and Creator at $29 a month, or $19 billed yearly, fits your budget.",
+  "t": "如果你想要自己的声音，或者想要带商业许可的最便宜付费套餐，就选 ElevenLabs。如果你只用预置声音、需要精确控制品牌名和缩写的读法，而且每月 $29（按年付费为每月 $19）的 Creator 符合你的预算，就选 Murf。"
+ },
+ "0b8768ab7942": {
+  "en": "Murf Free: good for picking a voice, not for keeping one",
+  "t": "Murf 免费版：适合挑选声音，不适合保留音频"
+ },
+ "0b8d0d18519b": {
+  "en": "<strong>What broke or needed fixing:</strong> Brand kits start on Standard, and Free exports only at 720p with a watermark, so this test needs a paid month. We'll update this section when we've run it.",
+  "t": "<strong>出错或需要修正的地方：</strong>品牌套件从 Standard 起提供，而免费版只能导出带水印的 720p，所以这项测试需要付费一个月。测试完成后我们会更新这一部分。"
+ },
+ "0b93ee8fa72c": {
+  "en": "ElevenLabs is an AI audio platform. Its Free plan lists Text to Speech, Speech to Text, Sound Effects, Voice Design, Music, Productions and Image, plus 3 projects in Studio. Paid plans add a commercial license, voice cloning and Dubbing Studio.",
+  "t": "ElevenLabs 是一个 AI 音频平台。它的免费版列出了 Text to Speech、Speech to Text、Sound Effects、Voice Design、Music、Productions 和 Image，外加 Studio 中的 3 个项目。付费套餐增加了商业许可、声音克隆和 Dubbing Studio。"
+ },
+ "0b973454a005": {
+  "en": "3 workspace seats, team collaboration, 3 Professional Voice Clones",
+  "t": "3 个工作区席位、团队协作、3 个专业克隆声音"
+ },
+ "0b9d2b2362bc": {
+  "en": "Blog",
+  "t": "博客"
+ },
+ "0bb0be82617d": {
+  "en": "Test 2: Own voice",
+  "t": "测试 2：你自己的声音"
+ },
+ "0bb21fcdd2d7": {
+  "en": "Voice and audio tools",
+  "t": "语音与音频工具"
+ },
+ "0bec8adcfe68": {
+  "en": "Gamma help center: Gamma pricing (plan credits and features): <a href=\"https://help.gamma.app/en/articles/8077107-gamma-pricing\">https://help.gamma.app/en/articles/8077107-gamma-pricing</a> (read December 13, 2026)",
+  "t": "Gamma 帮助中心：Gamma 定价（套餐积分和功能）：<a href=\"https://help.gamma.app/en/articles/8077107-gamma-pricing\">https://help.gamma.app/en/articles/8077107-gamma-pricing</a>（读取于 2026 年 12 月 13 日）"
+ },
+ "0c268e2a0dc8": {
+  "en": "<a href=\"disclosure.html\">Affiliate disclosure</a>",
+  "t": "<a href=\"disclosure.html\">联盟推广披露</a>"
+ },
+ "0c2eb7e9f9d8": {
+  "en": "Which one exports to PowerPoint for free?",
+  "t": "哪款可以免费导出 PowerPoint？"
+ },
+ "0c6f59bf8fc4": {
+  "en": "Synthesia's editor is quick: it turned our script into a captioned three-scene draft in under a minute and kept every word. The problem is how it looks and sounds. To the author, both the avatar and the voice came across as clearly AI rather than human. When we asked it to summarize a business plan, it rounded a 40% target to \"nearly half\" and dropped most of the numbers, while its own script check said there were no issues. The Basic plan can't download videos at all, so real use starts on Starter at $19 a month. If you want a natural voice over stock visuals, <a href=\"fliki.html\">Fliki</a> scored higher in the same tests.",
+  "t": "Synthesia 的编辑器很快：它不到一分钟就把我们的脚本变成了带字幕的三场景草稿，而且一字不差。问题在于它的外观和声音。在作者看来，数字人和声音都明显是 AI，而不像真人。我们让它总结一份商业计划时，它把 40% 的目标约略成了“接近一半”，并删掉了大部分数字，而它自己的脚本检查却显示没有问题。Basic 版完全不能下载视频，所以真正使用要从每月 $19 的 Starter 开始。如果你想要素材画面配上自然的声音，<a href=\"fliki.html\">Fliki</a> 在同样的测试中得分更高。"
+ },
+ "0d0289bd14e2": {
+  "en": "We gave Gamma, Pitch and Beautiful.ai the same brief for the same made-up client and judged the decks. Here is which one to pick for your team, and what each one invented along the way.",
+  "t": "我们给 Gamma、Pitch 和 Beautiful.ai 提供了同一个虚构客户的同一份需求，然后评判它们做出的演示文稿。下面告诉你团队该选哪一款，以及每款工具在过程中编造了哪些内容。"
+ },
+ "0d353fc6361f": {
+  "en": "Weighted score: 7.5 / 10",
+  "t": "加权得分：7.5 / 10"
+ },
+ "0d3e00b5a52d": {
+  "en": "Pitch's Free plan includes 500 AI credits that don't renew, unlimited presentations and up to 5 members in one workspace. Built-in fonts such as Merriweather and Inter worked on Free, so we could apply a client's brand without paying.",
+  "t": "Pitch 免费版包含 500 个不会续期的 AI 积分、不限数量的演示文稿，以及一个工作区最多 5 名成员。Merriweather 和 Inter 等内置字体在免费版上可以使用，所以我们不用付费就能套用客户的品牌。"
+ },
+ "0d8373a319a3": {
+  "en": "In practice, our three standard tests used most of the 400. The first deck alone, 10 slides from a brief, took 158 credits. We exported a PDF and a PowerPoint on Free without hitting a limit, but both carried the \"Made with Gamma\" badge. Free also caps you at 10 slides per prompt.",
+  "t": "实际使用中，我们的三项标准测试用掉了 400 个积分中的大部分。光是第一份演示文稿（根据需求说明生成 10 页幻灯片）就用了 158 个积分。我们在免费版上导出了 PDF 和 PowerPoint，没有碰到限制，但两者都带有“Made with Gamma”标识。免费版每次提示最多生成 10 页幻灯片。"
+ },
+ "0e10be54fe2f": {
+  "en": "Analytics and ads",
+  "t": "数据分析与广告"
+ },
+ "0e10d37299dd": {
+  "en": "400 credits, one time",
+  "t": "400 积分，一次性"
+ },
+ "0e6086a82b51": {
+  "en": "ElevenLabs scorecard, December 21, 2026 (one run per test)",
+  "t": "ElevenLabs 评分表，2026 年 12 月 21 日（每项测试运行一次）"
+ },
+ "0e7322523bb9": {
+  "en": "$60 a year",
+  "t": "每年 $60"
+ },
+ "0e8d52477d5d": {
+  "en": "Exports: the pricing page lists PDF, PPTX, PNG and Google Slides on Free, while the help center FAQ lists \"unlimited exports\" as a paid feature. On December 21, 2026 we exported a PDF and a PowerPoint on the Free plan without hitting a limit. Both carried the badge.",
+  "t": "导出：定价页面列出免费版支持 PDF、PPTX、PNG 和 Google Slides，而帮助中心的常见问题却把“unlimited exports”（无限导出）列为付费功能。2026 年 12 月 21 日，我们在免费版上导出了 PDF 和 PowerPoint，没有碰到限制。两者都带有标识。"
+ },
+ "0ec21d40a0d4": {
+  "en": "Downloads, Synthesia logo removed",
+  "t": "可下载，去除 Synthesia 标志"
+ },
+ "0f04c00b6a13": {
+  "en": "Pricing checked on December 21 and 22, 2026.",
+  "t": "价格核实于 2026 年 12 月 21 日和 22 日。"
+ },
+ "0f10d8dffc9c": {
+  "en": "<strong>Minutes used:</strong> None.",
+  "t": "<strong>消耗的分钟数：</strong>无。"
+ },
+ "0ff8660de18d": {
+  "en": "Standard: $28 a month; 1080p, no watermark, commercial rights",
+  "t": "Standard：每月 $28；1080p，无水印，有商用权"
+ },
+ "102357a4264c": {
+  "en": "Free credits barely cover three tasks, and client-ready exports need Plus.",
+  "t": "免费积分勉强够完成三项任务，能直接交给客户的导出需要 Plus 版。"
+ },
+ "1082ad18a8c3": {
+  "en": "<a class=\"btn\" href=\"https://elevenlabs.io/\" data-affiliate=\"pending\" rel=\"nofollow\">Try ElevenLabs</a>",
+  "t": "<a class=\"btn\" href=\"https://elevenlabs.io/\" data-affiliate=\"pending\" rel=\"nofollow\">试用 ElevenLabs</a>"
+ },
+ "1098e1a7f9f4": {
+  "en": "PDF export works on Free, but adds a watermark and an extra Pitch slide. PowerPoint export is greyed out.",
+  "t": "免费版可以导出 PDF，但会添加水印和一张额外的 Pitch 幻灯片。PowerPoint 导出为灰色不可用。"
+ },
+ "10a8f88ca5a5": {
+  "en": "<strong>Credits used:</strong> About 1 credit.",
+  "t": "<strong>消耗的积分：</strong>约 1 个积分。"
+ },
+ "11103a87fefc": {
+  "en": "<a class=\"btn\" href=\"https://fliki.ai/\" data-affiliate=\"pending\" rel=\"nofollow\">Try Fliki</a> <a class=\"btn\" href=\"https://www.synthesia.io/\" data-affiliate=\"pending\" rel=\"nofollow\">Try Synthesia</a>",
+  "t": "<a class=\"btn\" href=\"https://fliki.ai/\" data-affiliate=\"pending\" rel=\"nofollow\">试用 Fliki</a> <a class=\"btn\" href=\"https://www.synthesia.io/\" data-affiliate=\"pending\" rel=\"nofollow\">试用 Synthesia</a>"
+ },
+ "111870beb5b1": {
+  "en": "Professional Voice Cloning, additional credits",
+  "t": "Professional Voice Cloning（专业声音克隆）、额外积分"
+ },
+ "11334ff18478": {
+  "en": "<a href=\"compare/gamma-vs-beautiful-ai.html\">Gamma vs Beautiful.ai</a>",
+  "t": "<a href=\"compare/gamma-vs-beautiful-ai.html\">Gamma 与 Beautiful.ai 对比</a>"
+ },
+ "11884576af25": {
+  "en": "Synthesia plans as of December 25, 2026 (US dollars as shown on the pricing page)",
+  "t": "截至 2026 年 12 月 25 日的 Synthesia 套餐（以定价页面显示的美元计）"
+ },
+ "119d0bc82153": {
+  "en": "About 12 minutes a month",
+  "t": "每月约 12 分钟"
+ },
+ "11f8dcc5a756": {
+  "en": "Narration ready to publish as is; two hard words needed a fix.",
+  "t": "旁白可以直接发布；两个难词需要修正。"
+ },
+ "120678235e9b": {
+  "en": "PDF export",
+  "t": "PDF 导出"
+ },
+ "126cb9322689": {
+  "en": "Scores",
+  "t": "评分"
+ },
+ "1289cea646c8": {
+  "en": "<strong>Quick answer: What is the best AI presentation maker for a small team?</strong>",
+  "t": "<strong>简要回答：哪款 AI 演示文稿工具最适合小团队？</strong>"
+ },
+ "1320aec3e3c0": {
+  "en": "No download at all on Free. Paid plans list several audio formats and Canva or PowerPoint add-ons, which we haven't tested.",
+  "t": "免费版完全不能下载。付费套餐列出了多种音频格式以及 Canva 或 PowerPoint 插件，我们还没有测试。"
+ },
+ "137cf5105d96": {
+  "en": "Hard words",
+  "t": "难词"
+ },
+ "13d2b5081df2": {
+  "en": "Best AI presentation makers for small teams: 3 we tested hands-on",
+  "t": "适合小团队的最佳 AI 演示文稿工具：我们亲手实测的 3 款"
+ },
+ "13f968c0ac87": {
+  "en": "<strong>Time taken (one run):</strong> Audio started playing about 15 seconds after we pressed Generate. The finished narration runs 3 minutes 33 seconds.",
+  "t": "<strong>耗时（单次运行）：</strong>按下 Generate 大约 15 秒后音频开始播放。完成的旁白时长 3 分 33 秒。"
+ },
+ "14480cf28aeb": {
+  "en": "Compare: <a href=\"../compare/synthesia-vs-fliki.html\">Synthesia vs Fliki</a>, tested side by side.",
+  "t": "对比：<a href=\"../compare/synthesia-vs-fliki.html\">Synthesia 与 Fliki 对比</a>，并排实测。"
+ },
+ "14656d54e047": {
+  "en": "How we test | AI Stack Review",
+  "t": "测试方法 | AI Stack Review"
+ },
+ "14950782d26f": {
+  "en": "Hands-on review of Pitch, the AI presentation tool: free plan, AI credits, export limits and test results.",
+  "t": "AI 演示文稿工具 Pitch 亲手实测评测：免费版、AI 积分、导出限制和测试结果。"
+ },
+ "153cc8d063d2": {
+  "en": "A polished deck fast, with a team checking it",
+  "t": "快速做出精美演示文稿，并有团队负责审核"
+ },
+ "157acebee524": {
+  "en": "Both tools got identical inputs, following <a href=\"../how-we-test.html\">our method</a>: a brief, a two-page plan and a brand for a made-up client, Larkspur Home Services.",
+  "t": "按照<a href=\"../how-we-test.html\">我们的方法</a>，两款工具得到了完全相同的输入：为一个虚构客户 Larkspur Home Services 准备的需求说明、两页计划书和品牌素材。"
+ },
+ "15a440fdbd1b": {
+  "en": "1.8M",
+  "t": "180 万"
+ },
+ "16278e472ed9": {
+  "en": "96 hours a year",
+  "t": "每年 96 小时"
+ },
+ "168f6ee0cf54": {
+  "en": "AI tool reviews for small teams | AI Stack Review",
+  "t": "面向小团队的 AI 工具评测 | AI Stack Review"
+ },
+ "1766b67f2b86": {
+  "en": "Full reviews: <a href=\"../reviews/fliki.html\">Fliki review</a> and <a href=\"../reviews/synthesia.html\">Synthesia review</a>.",
+  "t": "完整评测：<a href=\"../reviews/fliki.html\">Fliki 评测</a>和<a href=\"../reviews/synthesia.html\">Synthesia 评测</a>。"
+ },
+ "17d7e5783d7f": {
+  "en": "Double-click a word and pick a pronunciation",
+  "t": "双击一个词并选择发音"
+ },
+ "17db6da4260c": {
+  "en": "If we get something wrong, we fix it and add a dated note at the bottom of the review saying what changed.",
+  "t": "如果我们出了错，我们会改正，并在评测底部添加一条注明日期的说明，写明改了什么。"
+ },
+ "17e522912506": {
+  "en": "The catch is that you can't take the audio with you. In our test, the export window listed MP3, WAV and other formats, but showed an upgrade box instead of a download button. Murf's pricing page lists the free plan with no downloads and no commercial rights. Creator, the cheapest plan with downloads and commercial rights, is $19 a month billed yearly ($228). Voice cloning isn't on any self-serve plan.",
+  "t": "问题在于你无法把音频带走。在我们的测试中，导出窗口列出了 MP3、WAV 等格式，但显示的是升级提示框，而不是下载按钮。Murf 的定价页面显示免费版不能下载，也没有商用权。Creator 是能下载并享有商用权的最便宜套餐，按年付费每月 $19（$228）。所有自助套餐都没有声音克隆。"
+ },
+ "180606445d72": {
+  "en": "Murf vs ElevenLabs: tested side by side (2026) | AI Stack Review",
+  "t": "Murf 与 ElevenLabs：并排实测对比（2026） | AI Stack Review"
+ },
+ "1815dad074ce": {
+  "en": "<strong>Time taken (one run):</strong> The author recorded 1 minute 2 seconds of himself reading in the browser. Instant Voice Cloning built the voice in about 5 seconds, and the 300-word script started playing about 12 seconds after Generate.",
+  "t": "<strong>耗时（单次运行）：</strong>作者在浏览器中录制了 1 分 2 秒自己朗读的声音。Instant Voice Cloning 大约 5 秒就生成了克隆声音，300 词的脚本在点击 Generate 大约 12 秒后开始播放。"
+ },
+ "18caa679f242": {
+  "en": "Custom font uploads, video uploads, PowerPoint export with no Pitch branding",
+  "t": "上传自定义字体、上传视频、导出不带 Pitch 品牌标识的 PowerPoint"
+ },
+ "1909f6e823bd": {
+  "en": "Free exports a real video, and Standard at $28 a month adds 1080p, commercial rights and a voice clone.",
+  "t": "免费版能导出真正的视频，每月 $28 的 Standard 增加了 1080p、商用权和一个克隆声音。"
+ },
+ "193ddb76ec3a": {
+  "en": "No PowerPoint export on Free, a watermark on Free PDFs, and Word files refused.",
+  "t": "免费版不能导出 PowerPoint，免费版 PDF 带水印，且不接受 Word 文件。"
+ },
+ "196d60a557dd": {
+  "en": "Starter: $19 a month, or $14 a month billed yearly; about 12 minutes of video a month",
+  "t": "Starter：每月 $19，按年付费为每月 $14；每月约 12 分钟视频"
+ },
+ "199fdb15bc53": {
+  "en": "Invented a whole price comparison; no free plan",
+  "t": "编造了一整张价格对比；没有免费版"
+ },
+ "19d2658edbf5": {
+  "en": "<a href=\"/reviews/fliki.html\">Fliki review</a>",
+  "t": "<a href=\"/reviews/fliki.html\">Fliki 评测</a>"
+ },
+ "19dfe9a144e8": {
+  "en": "Prices are from each vendor's pricing page on December 25, 2026. Murf's Creator was $29 month to month when we checked on December 23.",
+  "t": "价格来自各厂商 2026 年 12 月 25 日的定价页面。我们在 12 月 23 日查看时，Murf 的 Creator 按月付费为 $29。"
+ },
+ "1a2d6b39ae4f": {
+  "en": "Free accounts can earn 200 credits per referral.",
+  "t": "免费账号每推荐一人可获得 200 个积分。"
+ },
+ "1a9217a84b75": {
+  "en": "Gamma turned our one-paragraph brief into a usable 10-slide pitch deck in about four minutes. Every fact from the brief came through correctly, and it was the only tool that left prices it didn't know as bracketed placeholders and told us so.",
+  "t": "Gamma 在大约四分钟内把我们一段话的需求变成了一份可用的 10 页推介演示文稿。需求中的每一条事实都准确呈现，而且它是唯一一款把不知道的价格留作方括号占位符并明确告诉我们的工具。"
+ },
+ "1ac05d93536a": {
+  "en": "What Gamma is",
+  "t": "Gamma 是什么"
+ },
+ "1b39133f0fe8": {
+  "en": "$990 a year",
+  "t": "每年 $990"
+ },
+ "1b5fef4643d7": {
+  "en": "Pricing checked on December 25, 2026.",
+  "t": "价格核实于 2026 年 12 月 25 日。"
+ },
+ "1bbef9ed48ed": {
+  "en": "Skip if",
+  "t": "不适合"
+ },
+ "1bf4348a5e5d": {
+  "en": "Date of each test session",
+  "t": "每次测试的日期"
+ },
+ "1ca4683a102c": {
+  "en": "<strong>Time taken (one run):</strong> A few minutes to build and render the short clip.",
+  "t": "<strong>耗时（单次运行）：</strong>生成并渲染这段短片用了几分钟。"
+ },
+ "1cb449c11266": {
+  "en": "Members",
+  "t": "成员"
+ },
+ "1cd938c75c57": {
+  "en": "Fliki turns a script, a prompt or a document into a narrated video. It picks stock clips or AI images for each scene, adds a voiceover and word-by-word captions, and lets you edit scene by scene. It also has avatar videos, voiceover-only projects and a design mode. This review covers script to video and document to video, which is what most small teams would use for explainers and social clips.",
+  "t": "Fliki 能把脚本、提示或文档变成带旁白的视频。它为每个场景挑选素材片段或 AI 图片，添加配音和逐词字幕，并允许你逐个场景编辑。它还有数字人视频、纯配音项目和设计模式。本评测涵盖脚本转视频和文档转视频，这也是大多数小团队制作讲解视频和社交媒体短片时会用到的功能。"
+ },
+ "1d044fca92b4": {
+  "en": "Pitch was the fastest presentation tool we've tested. Its agent turned a one-paragraph brief into a polished 10-slide deck in under a minute and a half, and it applied a client's colors and fonts on the Free plan. The problem is what it fills in on its own. It made up per-unit prices for the client and owners for a plan's next steps, and it left the template's sample logo on the title slide. Use it if someone checks every deck before it goes out. PowerPoint export needs Plus.",
+  "t": "Pitch 是我们测试过的最快的演示文稿工具。它的智能体不到一分半钟就把一段话的需求变成了一份精美的 10 页演示文稿，并在免费版上套用了客户的配色和字体。问题在于它自行填充的内容。它为客户编造了单价，为计划的后续步骤编造了负责人，还在标题页上留下了模板自带的示例标志。如果有人会在每份演示文稿发出前检查，就可以用它。导出 PowerPoint 需要 Plus 版。"
+ },
+ "1db2ccaa08de": {
+  "en": "Buy Starter if you need a talking-presenter format for internal training or updates and your audience won't mind that it's clearly AI. Skip it if you want videos that feel human, or a free plan you can export from. For narrated explainers over stock visuals, see our <a href=\"fliki.html\">Fliki review</a>.",
+  "t": "如果你需要用主持人讲解的形式做内部培训或通报，并且观众不介意明显是 AI，就买 Starter。如果你想要有真人感的视频，或者一个可以导出的免费版，就跳过它。如果要做素材画面配旁白的讲解视频，请看我们的 <a href=\"fliki.html\">Fliki 评测</a>。"
+ },
+ "1db51a0f26de": {
+  "en": "Independence",
+  "t": "独立性"
+ },
+ "1dc7cea53e3e": {
+  "en": "<a class=\"btn\" href=\"https://fliki.ai/\" data-affiliate=\"pending\" rel=\"nofollow\">Try Fliki</a>",
+  "t": "<a class=\"btn\" href=\"https://fliki.ai/\" data-affiliate=\"pending\" rel=\"nofollow\">试用 Fliki</a>"
+ },
+ "1e240c2516ae": {
+  "en": "<a href=\"compare/synthesia-vs-fliki.html\">Synthesia vs Fliki</a>",
+  "t": "<a href=\"compare/synthesia-vs-fliki.html\">Synthesia 与 Fliki 对比</a>"
+ },
+ "1e5c2ed65e42": {
+  "en": "ElevenLabs review: AI voice for small teams and creators",
+  "t": "ElevenLabs 评测：面向小团队和创作者的 AI 语音"
+ },
+ "1e6e98a0d76d": {
+  "en": "Weighted score: 5.9 / 10",
+  "t": "加权得分：5.9 / 10"
+ },
+ "1ebbad6dd598": {
+  "en": "Unlimited advanced links and teamspaces, API",
+  "t": "不限数量的高级链接和团队空间、API"
+ },
+ "1f1a29f08c0a": {
+  "en": "Synthesia review: AI avatar videos for small teams",
+  "t": "Synthesia 评测：面向小团队的 AI 数字人视频"
+ },
+ "1f8d74507ee2": {
+  "en": "Is there a good free AI presentation maker?",
+  "t": "有好用的免费 AI 演示文稿工具吗？"
+ },
+ "1fc6e33aa9bc": {
+  "en": "Pitch plans as of December 23, 2026 (US dollars, per seat, as shown on the pricing page)",
+  "t": "截至 2026 年 12 月 23 日的 Pitch 套餐（美元，按席位计，以定价页面显示为准）"
+ },
+ "1ffb1bc0e43b": {
+  "en": "<strong>How tests run:</strong> every hands-on test runs on a real account in the author's name. Claude, an AI assistant, may carry out the steps in the author's browser while the author watches, listens and judges the results. The author decides every verdict and score, and each review says how its tests were run.",
+  "t": "<strong>测试如何进行：</strong>每一项实测都在以作者本人名义注册的真实账号上进行。AI 助手 Claude 可能会在作者的浏览器中执行操作步骤，由作者在旁观看、试听并评判结果。每个结论和评分都由作者决定，每篇评测都会说明测试是如何进行的。"
+ },
+ "1ffb2c64aa82": {
+  "en": "A captioned 47-second video in about two and a half minutes from paste to finish.",
+  "t": "从粘贴到完成，大约两分半钟就做出一段 47 秒的带字幕视频。"
+ },
+ "201819879af7": {
+  "en": "Time to first useful result for a new user, clarity of controls, and how easy it is to undo mistakes.",
+  "t": "新用户得到第一个有用结果所需的时间、控件是否清晰，以及撤销错误有多容易。"
+ },
+ "20f7c515c8b1": {
+  "en": "<a href=\"how-we-test.html\" aria-current=\"page\">How we test</a>",
+  "t": "<a href=\"how-we-test.html\" aria-current=\"page\">测试方法</a>"
+ },
+ "2103a0f552b9": {
+  "en": "500 credits, one time",
+  "t": "500 积分，一次性"
+ },
+ "215c686bd3d2": {
+  "en": "<strong>You want to start free and send real client decks:</strong> Gamma, then Plus once the badge matters.",
+  "t": "<strong>你想免费起步，并给客户发送真正的演示文稿：</strong>选 Gamma，等标识变得碍事时再升级 Plus 版。"
+ },
+ "218887269ad5": {
+  "en": "Team",
+  "t": "团队"
+ },
+ "21caa5fc111b": {
+  "en": "No commercial rights, so the Free plan is for trying voices only.",
+  "t": "没有商用权，所以免费版只能用来试听声音。"
+ },
+ "2221146ff79e": {
+  "en": "PDF, images, CSV or text; Word files refused",
+  "t": "PDF、图片、CSV 或文本；不接受 Word 文件"
+ },
+ "222935a2bd51": {
+  "en": "No. 14-day trial, card required",
+  "t": "没有。14 天试用，需绑定银行卡"
+ },
+ "224560f0aa17": {
+  "en": "Team: $40 per user a month billed annually, or $50 billed monthly; 2 to 20 seats",
+  "t": "Team：按年付费每用户每月 $40，按月付费为 $50；2 到 20 个席位"
+ },
+ "22ce6bb73052": {
+  "en": "Plan and billing period used (for example, Pro, monthly)",
+  "t": "使用的套餐和计费周期（例如 Pro 版，按月付费）"
+ },
+ "23d307b012ba": {
+  "en": "What the three tasks cost in credits or plan usage, and what a small team would pay per month to do them regularly.",
+  "t": "三项任务消耗的积分或套餐用量，以及小团队定期做这些任务每月需要支付多少钱。"
+ },
+ "24e9e226f6db": {
+  "en": "<a href=\"../disclosure.html\">Affiliate disclosure</a>",
+  "t": "<a href=\"../disclosure.html\">联盟推广披露</a>"
+ },
+ "250d7c7b89ae": {
+  "en": "Which one to pick",
+  "t": "该选哪一款"
+ },
+ "258c6ab1fd3c": {
+  "en": "What the free plans of Gamma, Pitch and Beautiful.ai really include: credits, exports, watermarks and team limits, from our hands-on tests in December 2026.",
+  "t": "Gamma、Pitch 和 Beautiful.ai 的免费版到底包含什么：积分、导出、水印和团队人数限制，来自我们 2026 年 12 月的亲手实测。"
+ },
+ "25bc96295797": {
+  "en": "Analytics",
+  "t": "数据分析"
+ },
+ "25c30f52bfeb": {
+  "en": "For the full side-by-side, including our scores and the same hard-word test on both, see <a href=\"/compare/murf-vs-elevenlabs.html\">Murf vs ElevenLabs</a>.",
+  "t": "完整的并排对比，包括我们的评分以及两款工具相同的难词测试，请看<a href=\"/compare/murf-vs-elevenlabs.html\">Murf 与 ElevenLabs 对比</a>。"
+ },
+ "25c997e8dffe": {
+  "en": "ElevenLabs gave the best results of any tool in this round. A stock voice read a 500-word script well enough to publish on the first try, and a clone built from one minute of the author's voice passed as him. Starter is the plan to buy for client work, because Free has no commercial license and no voice cloning. Check the billing option at checkout: our Starter signup went through as the $60 yearly plan rather than monthly.",
+  "t": "在这一轮测试中，ElevenLabs 的结果是所有工具中最好的。一个预置声音第一次就把一段 500 词的脚本读到了可以发布的水平，用作者一分钟声音生成的克隆声音也能以假乱真。做客户项目应该买 Starter，因为免费版没有商业许可，也没有声音克隆。结账时请检查计费选项：我们注册 Starter 时被按 $60 的年付套餐扣费，而不是按月付费。"
+ },
+ "25e15702468a": {
+  "en": "AI Stack Review blog",
+  "t": "AI Stack Review 博客"
+ },
+ "2632c73d1567": {
+  "en": "In our tests, yes. Gamma's free exports carried a Made with Gamma badge, and Pitch's free PDF export added a watermark and an extra Pitch slide.",
+  "t": "在我们的测试中，会。Gamma 免费导出的文件带有 Made with Gamma 标识，Pitch 免费导出的 PDF 会添加水印和一张额外的 Pitch 幻灯片。"
+ },
+ "26438735c363": {
+  "en": "The limits are about rights, not sound. ElevenLabs says the free plan \"cannot be used for any commercial purpose,\" and if you publish free-plan audio, it asks you to credit ElevenLabs in the title. There's no voice cloning on Free either. Starter adds a commercial license and instant voice cloning for $6 a month, or $60 a year. When we checked on December 25, the pricing page also showed a $1 first month offer ending January 12.",
+  "t": "限制在于使用权，而不在于音质。ElevenLabs 表示免费版“不得用于任何商业目的”，如果你发布免费版生成的音频，它要求你在标题中注明 ElevenLabs。免费版也没有声音克隆。Starter 增加了商业许可和即时声音克隆，价格为每月 $6 或每年 $60。我们在 12 月 25 日查看时，定价页面还显示了首月 $1 的优惠，1 月 12 日截止。"
+ },
+ "269766640bc6": {
+  "en": "These are the three standard presentation tasks from <a href=\"../how-we-test.html\">our method</a>, with the same made-up client, Larkspur Home Services, that we gave Gamma and Beautiful.ai.",
+  "t": "以下是<a href=\"../how-we-test.html\">我们的方法</a>中的三项标准演示文稿任务，使用的是我们给 Gamma 和 Beautiful.ai 的同一个虚构客户 Larkspur Home Services。"
+ },
+ "26b1f1005fed": {
+  "en": "Weighted score: 6.8 / 10",
+  "t": "加权得分：6.8 / 10"
+ },
+ "26dfbb97750f": {
+  "en": "Scoring rubric",
+  "t": "评分标准"
+ },
+ "26f7a2f09ec6": {
+  "en": "$30 a month, or $25 a month paid yearly",
+  "t": "每月 $30，按年付费为每月 $25"
+ },
+ "276654142ce7": {
+  "en": "Pricing checked on December 22, 2026.",
+  "t": "价格核实于 2026 年 12 月 22 日。"
+ },
+ "279ca379af7c": {
+  "en": "The site uses Google Analytics 4 to count visits and see which pages are useful. It is loaded through Google Tag Manager. Along with page views, it records how the site is used: which links and buttons are clicked (including store and partner links), how far you scroll, whether a signup form was sent and, on calculator pages, that a calculator was used. It never records what you type, so your numbers and your email address are not sent. It sets first-party cookies (named _ga) and sends Google the pages you view, how you arrived, your device and browser type, and your rough location (city or region). Google Analytics 4 does not store IP addresses, and we have turned off its ad features, so nothing is used to show you ads or to identify you. If you are in the EU, the UK or Switzerland, Analytics stays off until you agree. How Google uses this data is covered in <a href=\"https://policies.google.com/technologies/partner-sites\">Google’s explanation for sites that use its services</a>.",
+  "t": "本站使用 Google Analytics 4 统计访问量，了解哪些页面有用。它通过 Google Tag Manager 加载。除页面浏览外，它还会记录网站的使用情况：点击了哪些链接和按钮（包括商店和合作伙伴链接）、你滚动了多远、是否提交了注册表单，以及在计算器页面上是否使用了计算器。它从不记录你输入的内容，所以你的数字和电子邮箱地址不会被发送。它会设置第一方 Cookie（名为 _ga），并向 Google 发送你浏览的页面、你的来源、设备和浏览器类型，以及你的大致位置（城市或地区）。Google Analytics 4 不存储 IP 地址，而且我们已关闭其广告功能，因此任何数据都不会被用于向你展示广告或识别你的身份。如果你在欧盟、英国或瑞士，Analytics 会保持关闭，直到你同意为止。Google 如何使用这些数据，请参阅<a href=\"https://policies.google.com/technologies/partner-sites\">Google 对使用其服务的网站的说明</a>。"
+ },
+ "27c588908e62": {
+  "en": "Gamma took about 4 minutes of waiting for 10 slides. Pitch took about 85 seconds. Both got every fact from the brief right. Gamma left prices as placeholders and added small invented details, such as a founding year. Pitch made up a full price table ($18 to $38 per unit a month) and a walkthrough date.",
+  "t": "Gamma 生成 10 页幻灯片大约等了 4 分钟。Pitch 大约用了 85 秒。两者都准确呈现了需求中的每一条事实。Gamma 把价格留作占位符，并添加了较小的虚构细节，比如成立年份。Pitch 编造了一整张价格表（每单位每月 $18 到 $38）和一个现场考察日期。"
+ },
+ "27d2c8cafe21": {
+  "en": "Who writes the reviews",
+  "t": "评测由谁撰写"
+ },
+ "28590dc5f272": {
+  "en": "Accurate on the brief and honest about unknown prices, but it invents smaller details.",
+  "t": "需求信息准确，对未知价格也如实处理，但会编造较小的细节。"
+ },
+ "2859ff3bcd2e": {
+  "en": "Pro: $14.50 a month billed annually, 1 member. Our December 21 read of the pricing page showed Pro billed yearly only, with a separate $45 option for one-time projects",
+  "t": "Pro：按年付费每月 $14.50，1 名成员。我们在 12 月 21 日查看定价页面时，Pro 版只能按年付费，另有一个 $45 的一次性项目选项"
+ },
+ "28a725cbc5ef": {
+  "en": "No card needed. Up to 5 members can share one workspace.",
+  "t": "无需绑卡。最多 5 名成员可以共享一个工作区。"
+ },
+ "28ddfbcb7ff1": {
+  "en": "Gamma vs Beautiful.ai: tested side by side | AI Stack Review",
+  "t": "Gamma 与 Beautiful.ai：并排实测对比 | AI Stack Review"
+ },
+ "29064bb37812": {
+  "en": "Hands-on review of Murf AI text to speech: plans, the free plan's limits, voice cloning and test results.",
+  "t": "Murf AI 文本转语音亲手实测评测：套餐、免费版的限制、声音克隆和测试结果。"
+ },
+ "29557b456af5": {
+  "en": "We’d like to use Google Analytics cookies to count visits. No ads, nothing that names you.",
+  "t": "我们希望使用 Google Analytics Cookie 来统计访问量。没有广告，也不会有任何识别你身份的信息。"
+ },
+ "296e979a53c8": {
+  "en": "Trial of Pro or Team",
+  "t": "Pro 版或 Team 版试用"
+ },
+ "2987ede75b14": {
+  "en": "<a href=\"../privacy.html\">Privacy</a>",
+  "t": "<a href=\"../privacy.html\">隐私政策</a>"
+ },
+ "29aa7be7c7c5": {
+  "en": "<a class=\"btn\" href=\"/compare/murf-vs-elevenlabs.html\">Read Murf vs ElevenLabs</a>",
+  "t": "<a class=\"btn\" href=\"/compare/murf-vs-elevenlabs.html\">阅读 Murf 与 ElevenLabs 对比</a>"
+ },
+ "29c733387de4": {
+  "en": "<a href=\"/about.html\">About</a>",
+  "t": "<a href=\"/about.html\">关于我们</a>"
+ },
+ "2b211060c227": {
+  "en": "300 voices, no commercial rights, no voice cloning",
+  "t": "300 种声音，无商用权，无声音克隆"
+ },
+ "2b413cbf0f22": {
+  "en": "Criteria and weights",
+  "t": "标准与权重"
+ },
+ "2b7231e47f75": {
+  "en": "Test 3: Brand and export",
+  "t": "测试 3：品牌与导出"
+ },
+ "2b7b944e5db7": {
+  "en": "Commissions do not change scores. Scores come from our <a href=\"how-we-test.html\">published test method</a>.",
+  "t": "佣金不会改变评分。评分来自我们<a href=\"how-we-test.html\">公开的测试方法</a>。"
+ },
+ "2c27bb907bb1": {
+  "en": "<a href=\"../disclosure.html\">Disclosure</a>",
+  "t": "<a href=\"../disclosure.html\">披露声明</a>"
+ },
+ "2c48af7242a5": {
+  "en": "A first-draft pitch deck in about 4 minutes.",
+  "t": "大约 4 分钟做出推介演示文稿初稿。"
+ },
+ "2c9ef7e1d1a8": {
+  "en": "Stock-voice narration with precise pronunciation fixes",
+  "t": "预置声音旁白，发音修正精准"
+ },
+ "2ca9c85f3ad8": {
+  "en": "AI Stack Review has no accounts, no sign-up and no comment forms. We don't ask for your name, email or any other personal details.",
+  "t": "AI Stack Review 没有账号、不需要注册，也没有评论表单。我们不会询问你的姓名、电子邮箱或任何其他个人信息。"
+ },
+ "2cb6cfb0466d": {
+  "en": "Last tested: December 24 and 25, 2026, on the Basic (free) plan.",
+  "t": "最近测试：2026 年 12 月 24 日和 25 日，使用 Basic（免费）版。"
+ },
+ "2d05d0f179ce": {
+  "en": "Plus",
+  "t": "Plus"
+ },
+ "2dfa66079d9b": {
+  "en": "Standard",
+  "t": "Standard"
+ },
+ "2eb56be3c2d9": {
+  "en": "Sources",
+  "t": "资料来源"
+ },
+ "2ec6d0eedf5c": {
+  "en": "SSO, SOC 2 documents on request, the most advanced AI models, advanced data controls",
+  "t": "SSO、可应要求提供 SOC 2 文件、最先进的 AI 模型、高级数据控制"
+ },
+ "2efb4a17fa41": {
+  "en": "Plus: $15 a month, or $13 a month paid yearly; 750 credits a month",
+  "t": "Plus：每月 $15，按年付费为每月 $13；每月 750 积分"
+ },
+ "2f8c4185bed9": {
+  "en": "Pitch is a presentation tool built for teams. You start from a prompt and a template, and Pitch Agent writes the slides, swaps in photos and takes follow-up requests in a side panel. Decks are shared by link, and paid plans add analytics on who viewed what.",
+  "t": "Pitch 是一款为团队打造的演示文稿工具。你从一个提示和一个模板开始，Pitch Agent 会撰写幻灯片、替换照片，并在侧边栏中接受后续要求。演示文稿通过链接分享，付费套餐还增加了谁看了什么内容的数据分析。"
+ },
+ "2fa106a7f3b5": {
+  "en": "Gamma review 2026: tested hands-on, 7.2/10 | AI Stack Review",
+  "t": "Gamma 评测 2026：亲手实测，7.2/10 | AI Stack Review"
+ },
+ "2fb24e0f4fe9": {
+  "en": "Prices are from Synthesia's pricing page. On the day we checked, the first month of Starter was $9 and the first month of Pro was $49, as part of a promotion the page says ends on January 11, 2027.",
+  "t": "价格来自 Synthesia 的定价页面。在我们查看的那天，Starter 首月 $9，Pro 首月 $49，属于一项促销活动，页面显示该活动于 2027 年 1 月 11 日结束。"
+ },
+ "2feb91d0a80a": {
+  "en": "<strong>Brand polish matters most and you will pay after the trial:</strong> Beautiful.ai, with a fact check on every number.",
+  "t": "<strong>品牌呈现最重要，而且试用期结束后你愿意付费：</strong>选 Beautiful.ai，但每个数字都要核实。"
+ },
+ "2ff925909b8a": {
+  "en": "Buy Standard if you want quick narrated explainers or social clips with a voice that doesn't sound robotic, and you're happy to check facts and swap a few visuals. Skip it if you need a presenter on screen who looks real, or if you need a tool that summarizes documents without supervision.",
+  "t": "如果你想快速制作带旁白的讲解视频或社交媒体短片，希望声音听起来不像机器人，并且愿意核实事实、替换几张画面，就买 Standard。如果你需要一个看起来像真人的出镜主持人，或者需要一款无需监督就能总结文档的工具，就跳过它。"
+ },
+ "302a7a671503": {
+  "en": "Which free plan should you start with?",
+  "t": "你该从哪个免费版开始？"
+ },
+ "303d802fa2cc": {
+  "en": "New categories get three tasks written before the first tool in that category is tested. They are added to this page before any review that uses them goes live.",
+  "t": "新类别会在测试该类别的第一款工具之前写好三项任务。这些任务会在使用它们的任何评测上线之前添加到本页面。"
+ },
+ "307fdf25797d": {
+  "en": "Per account",
+  "t": "按账号计"
+ },
+ "30d45338e1f7": {
+  "en": "Beautiful.ai pricing page: <a href=\"https://beautiful.ai/pricing\">https://beautiful.ai/pricing</a> (read December 13 and December 21, 2026)",
+  "t": "Beautiful.ai 定价页面：<a href=\"https://beautiful.ai/pricing\">https://beautiful.ai/pricing</a>（读取于 2026 年 12 月 13 日和 12 月 21 日）"
+ },
+ "30dedea2f495": {
+  "en": "Clear steps, though there are a lot of products and menus to find your way through.",
+  "t": "步骤清晰，不过要在很多产品和菜单之间摸索。"
+ },
+ "31996c5dd279": {
+  "en": "3 a month",
+  "t": "每月 3 个"
+ },
+ "31a6667458de": {
+  "en": "Cheapest paid plan",
+  "t": "最便宜的付费套餐"
+ },
+ "31ae8111cc7e": {
+  "en": "<a href=\"/blog/best-ai-presentation-makers-small-teams.html\">Best AI presentation makers for small teams</a>",
+  "t": "<a href=\"/blog/best-ai-presentation-makers-small-teams.html\">适合小团队的最佳 AI 演示文稿工具</a>"
+ },
+ "31cb6d8f45c4": {
+  "en": "Commercial license, Instant Voice Cloning, 20 Studio projects, music commercial use, Dubbing Studio, image and video",
+  "t": "商业许可、Instant Voice Cloning（即时声音克隆）、20 个 Studio 项目、音乐商用、Dubbing Studio、图片和视频"
+ },
+ "322e69c1021a": {
+  "en": "The rule for all three",
+  "t": "三款工具通用的规则"
+ },
+ "32a617657283": {
+  "en": "We test on the plan a small team or solo consultant would actually buy, and we say which plan we used.",
+  "t": "我们使用小团队或独立顾问实际会购买的套餐进行测试，并说明使用的是哪个套餐。"
+ },
+ "32c5956fd012": {
+  "en": "The first-month promo prices were shown with a banner saying the offer ends December 15. On December 21, inside our account, Starter showed $6 a month, or $5 a month billed yearly, and the minutes listed above matched. Check the pricing page for the current offer.",
+  "t": "首月优惠价显示时附带一条横幅，说明优惠 12 月 15 日截止。12 月 21 日在我们的账号中，Starter 显示为每月 $6，按年付费为每月 $5，上面列出的分钟数也一致。当前优惠请查看定价页面。"
+ },
+ "32d453dd5094": {
+  "en": "What AI Stack Review collects and what it doesn&#x27;t: no accounts, Google Analytics and Microsoft Clarity, no ad cookies, and how affiliate links work.",
+  "t": "AI Stack Review 收集什么、不收集什么：没有账号、使用 Google Analytics 和 Microsoft Clarity、没有广告 Cookie，以及联盟推广链接如何运作。"
+ },
+ "3314bcdb240b": {
+  "en": "Test setup we record",
+  "t": "我们记录的测试环境"
+ },
+ "3320cc8636e2": {
+  "en": "<strong>Time taken (one run):</strong> About 8 seconds to render the 31-second clip. Fixing two words took about a minute, plus another 8-second render.",
+  "t": "<strong>耗时（单次运行）：</strong>渲染这段 31 秒的片段大约用了 8 秒。修正两个词大约用了一分钟，外加又一次 8 秒的渲染。"
+ },
+ "33338d1c3770": {
+  "en": "Plans and limits",
+  "t": "套餐与限制"
+ },
+ "33398b894030": {
+  "en": "Do free AI presentation plans add a watermark?",
+  "t": "免费的 AI 演示文稿套餐会加水印吗？"
+ },
+ "33a3a1c7ce2b": {
+  "en": "Which free plan to start with",
+  "t": "先从哪个免费版开始"
+ },
+ "33d0f75ca274": {
+  "en": "By <a href=\"/about.html\">Michael Jordan</a> &middot; <time datetime=\"2026-12-25\">December 25, 2026</time>",
+  "t": "作者：<a href=\"/about.html\">Michael Jordan</a> &middot; <time datetime=\"2026-12-25\">2026 年 12 月 25 日</time>"
+ },
+ "33df82b63457": {
+  "en": "Fast AI decks for teams that present from a link. Free for up to 5 members.",
+  "t": "为通过链接演示的团队快速生成 AI 演示文稿。最多 5 名成员免费。"
+ },
+ "34457ad3048a": {
+  "en": "Both tools got identical inputs, following <a href=\"../how-we-test.html\">our method</a>: a brief and a brand for a made-up client, Larkspur Home Services, a plumbing and HVAC company in Sacramento.",
+  "t": "按照<a href=\"../how-we-test.html\">我们的方法</a>，两款工具得到了完全相同的输入：为一个虚构客户 Larkspur Home Services（萨克拉门托的一家水管和暖通空调公司）准备的需求说明和品牌素材。"
+ },
+ "348d651f83f7": {
+  "en": "<strong>What broke or needed fixing:</strong> The green, sand and orange colors went onto every slide. The text logo first came out as a thin bar, and the agent noticed and fixed it. Fonts were only partly applied: Merriweather and Inter were used, but Gamma's Fraunces and Public Sans stayed on some text. The PDF had all 10 slides intact, with a \"Made with Gamma\" badge on every slide, which only Plus removes. All of the text and placeholders came through in the PowerPoint file. We haven't yet checked its layout in PowerPoint itself. Gamma warns that PowerPoint needs the fonts installed and that gradient text and frosted backgrounds fall back to simpler styles.",
+  "t": "<strong>出错或需要修正的地方：</strong>绿色、沙色和橙色应用到了每一张幻灯片上。文字标志一开始变成了一条细条，智能体发现后自行修正了。字体只套用了一部分：用上了 Merriweather 和 Inter，但部分文字仍保留着 Gamma 的 Fraunces 和 Public Sans。PDF 10 页完整，每页都带有“Made with Gamma”标识，只有 Plus 版能去除。PowerPoint 文件保留了所有文字和占位符。我们还没有在 PowerPoint 中实际检查它的版式。Gamma 提醒，PowerPoint 需要安装相应字体，渐变文字和磨砂背景会退化为更简单的样式。"
+ },
+ "35131b9f68df": {
+  "en": "Usage-based billing for overages is a legacy feature and is not available on new self-serve subscriptions.",
+  "t": "超额用量按使用量计费是一项旧功能，新的自助订阅无法使用。"
+ },
+ "352abdd66f7d": {
+  "en": "On-screen presenter",
+  "t": "出镜主持人"
+ },
+ "3537c7b4bc7d": {
+  "en": "Formats that work in the tools clients use, and how many fixes the export needed.",
+  "t": "导出格式能否在客户使用的工具中正常使用，以及导出后需要多少修正。"
+ },
+ "356d5729f495": {
+  "en": "Contact sales",
+  "t": "联系销售"
+ },
+ "35719a08652f": {
+  "en": "<span class=\"score-num\">7.5</span><span class=\"score-of\">out of 10</span>",
+  "t": "<span class=\"score-num\">7.5</span><span class=\"score-of\">满分 10 分</span>"
+ },
+ "35d09e20379f": {
+  "en": "A note on what we didn't test",
+  "t": "关于我们没有测试的内容"
+ },
+ "369cd48eaaf6": {
+  "en": "<strong>Quick answer: Is there a good free AI presentation maker?</strong>",
+  "t": "<strong>简要回答：有好用的免费 AI 演示文稿工具吗？</strong>"
+ },
+ "36badbcd3067": {
+  "en": "Choose Gamma if your clients want PowerPoint files, you'd rather the tool leave gaps than guess, and you want to try it free. Choose Pitch if speed and a polished look matter most, your team works from shared links, and someone checks every number before a deck goes out.",
+  "t": "如果你的客户需要 PowerPoint 文件、你宁愿让工具留下空白也不愿它瞎猜，并且想免费试用，就选 Gamma。如果速度和精美的外观最重要、你的团队通过共享链接工作，而且有人会在演示文稿发出前核实每个数字，就选 Pitch。"
+ },
+ "36c060507468": {
+  "en": "$99 a month, or $66 a month billed yearly ($792)",
+  "t": "每月 $99，按年付费为每月 $66（$792）"
+ },
+ "3749531ce4f5": {
+  "en": "Weighted score: 7.4 / 10",
+  "t": "加权得分：7.4 / 10"
+ },
+ "375d02f109d6": {
+  "en": "We review tools that have no affiliate program, and we say so when a tool we do earn from loses a comparison.",
+  "t": "我们也评测没有联盟推广计划的工具，而当一款能给我们带来佣金的工具在对比中落败时，我们也会如实说明。"
+ },
+ "377c38b6fb16": {
+  "en": "Full review coming",
+  "t": "完整评测即将推出"
+ },
+ "37b2470cc0f8": {
+  "en": "What ElevenLabs is",
+  "t": "ElevenLabs 是什么"
+ },
+ "37c6450daf7e": {
+  "en": "Free can't download, Creator costs $29 a month ($19 billed yearly), and voice cloning is Enterprise only.",
+  "t": "免费版不能下载，Creator 每月 $29（按年付费 $19），声音克隆仅限 Enterprise。"
+ },
+ "37f925dbbfec": {
+  "en": "Synthesia pricing page: <a href=\"https://www.synthesia.io/pricing\">https://www.synthesia.io/pricing</a> (read December 25, 2026)",
+  "t": "Synthesia 定价页面：<a href=\"https://www.synthesia.io/pricing\">https://www.synthesia.io/pricing</a>（读取于 2026 年 12 月 25 日）"
+ },
+ "3833b312f380": {
+  "en": "Credit-based; Free 400 one-time, Plus 1,500, Pro 4,000, Ultra 20,000 per month",
+  "t": "基于积分；免费版一次性 400，Plus 每月 1,500，Pro 每月 4,000，Ultra 每月 20,000"
+ },
+ "385a5b9edd32": {
+  "en": "Pricing checked on December 22 and 23, 2026.",
+  "t": "价格核实于 2026 年 12 月 22 日和 23 日。"
+ },
+ "38872a17e000": {
+  "en": "Two AI voice tools tested on the same scripts: voice cloning, pronunciation and free plans.",
+  "t": "用同样的脚本测试两款 AI 语音工具：声音克隆、发音和免费版。"
+ },
+ "38b5b5f67e9a": {
+  "en": "Advertising",
+  "t": "广告"
+ },
+ "39ab9dd91cc6": {
+  "en": "We tested the free plans of ElevenLabs and Murf AI. How many minutes each gives you, whether you can download or use the audio commercially, and when to pay.",
+  "t": "我们实测了 ElevenLabs 和 Murf AI 的免费版：各自提供多少分钟、能否下载或商用音频，以及什么时候该付费。"
+ },
+ "39b1f5c363b3": {
+  "en": "<strong>What broke or needed fixing:</strong> Nothing. In the author's words, the clone \"passes as me.\" ElevenLabs asks you to confirm that you have the rights to the voice before it saves the clone. Voice cloning isn't on the Free plan, so this test needed Starter.",
+  "t": "<strong>出错或需要修正的地方：</strong>没有。用作者的话说，这个克隆声音“能以假乱真”。ElevenLabs 在保存克隆声音前会要求你确认拥有该声音的使用权。免费版没有声音克隆，所以这项测试需要 Starter。"
+ },
+ "39ef080b774e": {
+  "en": "<a href=\"/blog/\">Blog</a> &middot; Roundups",
+  "t": "<a href=\"/blog/\">博客</a> &middot; 综合盘点"
+ },
+ "3a2186dd09a5": {
+  "en": "Ease of use",
+  "t": "易用性"
+ },
+ "3a31d7ce86fe": {
+  "en": "What is the best AI presentation maker for a small team?",
+  "t": "哪款 AI 演示文稿工具最适合小团队？"
+ },
+ "3a5a018dc6e7": {
+  "en": "Gamma makes presentations, documents, websites, social posts and images from a prompt or an imported file. Its pricing page lists imports from PDF and PPTX, and exports to PDF, PPTX, PNG and Google Slides on the Free plan.",
+  "t": "Gamma 可以根据提示或导入的文件制作演示文稿、文档、网站、社交媒体帖子和图片。它的定价页面显示，免费版支持从 PDF 和 PPTX 导入，并可导出为 PDF、PPTX、PNG 和 Google Slides。"
+ },
+ "3a65e9b6d896": {
+  "en": "The main difference on paper",
+  "t": "纸面上的主要区别"
+ },
+ "3ad0e3698278": {
+  "en": "Allow",
+  "t": "允许"
+ },
+ "3af2ff27d29b": {
+  "en": "10 minutes in total",
+  "t": "总共 10 分钟"
+ },
+ "3b798dad3ee0": {
+  "en": "An AI avatar presenter against stock visuals with a natural voice, tested on the same script and document.",
+  "t": "AI 数字人主持对决素材画面加自然声音，用同样的脚本和文档测试。"
+ },
+ "3be1fb3baba1": {
+  "en": "Fliki",
+  "t": "Fliki"
+ },
+ "3c91677463c8": {
+  "en": "A useful free plan for up to 5 people, and Plus at $15 a month, or $13 paid yearly.",
+  "t": "免费版对最多 5 人很实用，Plus 版每月 $15，按年付费为每月 $13。"
+ },
+ "3dcfa9dd35f4": {
+  "en": "Not scored yet. Scores are added only after the author finishes hands-on testing.",
+  "t": "尚未评分。作者完成亲手实测后才会添加评分。"
+ },
+ "3e5a7e0c743c": {
+  "en": "Hands-on reviews of AI tools for small teams and consultants",
+  "t": "面向小团队和顾问的 AI 工具亲手实测评测"
+ },
+ "3e8248e32edf": {
+  "en": "Price",
+  "t": "价格"
+ },
+ "3ea2b274e9fa": {
+  "en": "Tested December 21, 22 and 23, 2026, both on their Free plans.",
+  "t": "测试于 2026 年 12 月 21 日、22 日和 23 日进行，两款工具均使用免费版。"
+ },
+ "3ee82c6d292c": {
+  "en": "Output quality",
+  "t": "输出质量"
+ },
+ "3f494cd99310": {
+  "en": "<strong>Credits or minutes used:</strong> Part of the credits left after Test 2. Exports are free.",
+  "t": "<strong>消耗的积分或时长：</strong>测试 2 之后剩余积分的一部分。导出免费。"
+ },
+ "3f50a5691268": {
+  "en": "Usage is measured in credits. ElevenLabs says credits were previously called \"characters\", and that how many credits an action uses depends on the plan, the product, the model, and whether you use the website or the API. In our tests on the website with the Eleven v4 model, each character of text used one credit.",
+  "t": "用量以积分计算。ElevenLabs 表示积分以前叫作“characters”（字符），一项操作消耗多少积分取决于套餐、产品、模型，以及你使用的是网站还是 API。在我们于网站上使用 Eleven v4 模型的测试中，每个文本字符消耗一个积分。"
+ },
+ "3fad17902e74": {
+  "en": "Gamma exported a PowerPoint on its Free plan in our test, with a Made with Gamma badge. Pitch needs its Plus plan for PowerPoint export, and Beautiful.ai has no free plan.",
+  "t": "在我们的测试中，Gamma 在免费版上导出了 PowerPoint，带有 Made with Gamma 标识。Pitch 需要 Plus 版才能导出 PowerPoint，而 Beautiful.ai 没有免费版。"
+ },
+ "3fd3c363ead1": {
+  "en": "20,000 per month",
+  "t": "每月 20,000 个"
+ },
+ "3fd5b6474fad": {
+  "en": "<strong>When to pay:</strong> as soon as you send decks to clients and the badge matters. Plus removes it and adds 1,500 credits a month, for $12 a month or $9 a month billed yearly (Gamma's pricing page, December 22, 2026).",
+  "t": "<strong>何时付费：</strong>一旦你开始给客户发送演示文稿、标识变得碍事，就该付费了。Plus 版会去除标识，并每月增加 1,500 个积分，价格为每月 $12，按年付费为每月 $9（Gamma 定价页面，2026 年 12 月 22 日）。"
+ },
+ "4017f9f253c0": {
+  "en": "<a href=\"/reviews/elevenlabs.html\">ElevenLabs review</a>",
+  "t": "<a href=\"/reviews/elevenlabs.html\">ElevenLabs 评测</a>"
+ },
+ "40a71f001194": {
+  "en": "<a class=\"btn\" href=\"/reviews/gamma.html\">Read the full Gamma review</a>",
+  "t": "<a class=\"btn\" href=\"/reviews/gamma.html\">阅读完整 Gamma 评测</a>"
+ },
+ "40b1ad280a8a": {
+  "en": "<strong>Time taken (one run):</strong> Gamma: about 2 minutes for its agent to apply the brand. Beautiful.ai: about 3 minutes of setting colors by hand in its Brand Kit, which then updated every slide at once. Exports took under a minute each in both tools.",
+  "t": "<strong>耗时（单次运行）：</strong>Gamma：它的智能体大约用了 2 分钟套用品牌。Beautiful.ai：在 Brand Kit 中手动设置配色大约用了 3 分钟，之后它一次性更新了所有幻灯片。两款工具每次导出都不到一分钟。"
+ },
+ "40b5fba34c86": {
+  "en": "A captioned draft in under a minute, with about 4 minutes to render.",
+  "t": "不到一分钟出带字幕的草稿，渲染大约 4 分钟。"
+ },
+ "40d30e1df16b": {
+  "en": "Synthesia review 2026: tested hands-on, 5.9/10 | AI Stack Review",
+  "t": "Synthesia 评测 2026：亲手实测，5.9/10 | AI Stack Review"
+ },
+ "4155b06d9b14": {
+  "en": "<strong>What broke or needed fixing:</strong> 9 of the 10 hard items were right on the first pass, including Hugging Face, Nvidia GH200, Xiaomi, $349.99, Qlik, HIPAA, 1,048,576 and the date. It read \"SOC 2\" letter by letter as \"S-O-C-2\" instead of \"sock two\". We haven't tried a fix for that yet.",
+  "t": "<strong>出错或需要修正的地方：</strong>10 个难点中有 9 个第一遍就读对了，包括 Hugging Face、Nvidia GH200、Xiaomi、$349.99、Qlik、HIPAA、1,048,576 和日期。它把“SOC 2”逐个字母读成了“S-O-C-2”，而不是“sock two”。我们还没有尝试修正这一点。"
+ },
+ "418ec5d5244c": {
+  "en": "Unlimited presentations, custom templates, basic sharing links",
+  "t": "不限数量的演示文稿、自定义模板、基础分享链接"
+ },
+ "41a78d55a9cc": {
+  "en": "<a href=\"disclosure.html\" aria-current=\"page\">Disclosure</a>",
+  "t": "<a href=\"disclosure.html\" aria-current=\"page\">披露声明</a>"
+ },
+ "41a9b0c0cbce": {
+  "en": "Each task runs three times, and we report the median. Where a review says \"one run\", the task has been run once so far.",
+  "t": "每项任务运行三次，我们报告中位数。如果评测中写着“单次运行”，说明该任务目前只运行了一次。"
+ },
+ "42548530a157": {
+  "en": "Gamma pricing page: <a href=\"https://gamma.app/pricing\">https://gamma.app/pricing</a> (read December 13 and December 22, 2026)",
+  "t": "Gamma 定价页面：<a href=\"https://gamma.app/pricing\">https://gamma.app/pricing</a>（读取于 2026 年 12 月 13 日和 12 月 22 日）"
+ },
+ "430d26dcffec": {
+  "en": "Script and document to narrated video with a natural-sounding voice. Credit-based plans from Free to Enterprise.",
+  "t": "把脚本和文档变成带旁白的视频，声音听起来很自然。基于积分的套餐，从免费版到 Enterprise。"
+ },
+ "432d78b9e788": {
+  "en": "Slides per prompt",
+  "t": "每次提示的幻灯片数"
+ },
+ "436e9d0b8aae": {
+  "en": "Fliki review: AI video with a natural voice",
+  "t": "Fliki 评测：声音自然的 AI 视频"
+ },
+ "438226dccf6d": {
+  "en": "Starter",
+  "t": "Starter"
+ },
+ "43cf1b770fca": {
+  "en": "Privacy policy | AI Stack Review",
+  "t": "隐私政策 | AI Stack Review"
+ },
+ "443ed28e4e9f": {
+  "en": "ElevenLabs built a clone from about a minute of the author's recorded voice, and in his words it \"passes as me\". Murf couldn't run this test, because cloning isn't on any self-serve Studio plan.",
+  "t": "ElevenLabs 用作者大约一分钟的录音生成了一个克隆声音，用他的话说，这个声音“能以假乱真”。Murf 无法进行这项测试，因为所有自助 Studio 套餐都没有声音克隆。"
+ },
+ "443ee95bf3dd": {
+  "en": "We re-check pricing before any update and re-run tests when a tool ships a major change, or at least every six months. The review shows the date of the last test and the last pricing check.",
+  "t": "每次更新前我们都会重新核实价格，并在工具推出重大更新时重新测试，至少每六个月一次。评测会显示最近一次测试和最近一次价格核实的日期。"
+ },
+ "4479be28c4a8": {
+  "en": "Billing details that matter for teams",
+  "t": "对团队来说重要的计费细节"
+ },
+ "457bbd1dee06": {
+  "en": "24 hours a year",
+  "t": "每年 24 小时"
+ },
+ "45bbfd79b783": {
+  "en": "Who should buy it, and who should skip it",
+  "t": "谁该买，谁该跳过"
+ },
+ "460afb2d7e04": {
+  "en": "The pricing page says yearly billing saves 17%. Pitch says free trials of paid plans are available \"to some customers\" through support.",
+  "t": "定价页面称按年付费可节省 17%。Pitch 表示可通过客服为“部分客户”提供付费套餐的免费试用。"
+ },
+ "464cfbbb19b6": {
+  "en": "AI avatar presenter videos from a script or prompt. Minute-based plans from a free Basic plan to Enterprise.",
+  "t": "根据脚本或提示生成 AI 数字人主持的视频。按分钟计费的套餐，从免费的 Basic 版到 Enterprise。"
+ },
+ "465341ee886c": {
+  "en": "Beautiful.ai built its deck in about a minute after two quick questions, and its Brand Kit updated every slide's colors at once. Its PDF export came out clean, with all 10 slides and no watermark.",
+  "t": "Beautiful.ai 在问了两个简单问题后，用大约一分钟就做好了演示文稿，它的 Brand Kit 一次性更新了所有幻灯片的配色。它导出的 PDF 很干净，10 页全部都在，没有水印。"
+ },
+ "4653b1d4f8d5": {
+  "en": "<strong>Time taken (one run):</strong> About a minute and a half to import the 150-word script and pick a style. The draft was ready in under a minute, and the video took about 4 minutes to render.",
+  "t": "<strong>耗时（单次运行）：</strong>导入 150 词的脚本并选择风格大约用了一分半钟。草稿不到一分钟就准备好了，视频渲染大约用了 4 分钟。"
+ },
+ "4682816aedff": {
+  "en": "Free plan available",
+  "t": "提供免费版"
+ },
+ "478dd44ddfee": {
+  "en": "The catch is what it fills in by itself. It made up per-unit prices for the client, invented owners for a plan's next steps, and left the template's sample logo on the title slide. PDF export on Free adds a watermark and an extra Pitch slide, and PowerPoint export needs Plus, at $15 a month or $13 a month paid yearly, per Pitch's pricing page on December 23, 2026.",
+  "t": "问题在于它自行填充的内容。它为客户编造了单价，给计划的后续步骤虚构了负责人，还在标题页上留下了模板自带的示例标志。免费版导出 PDF 会添加水印和一张额外的 Pitch 幻灯片，导出 PowerPoint 需要 Plus 版。根据 Pitch 定价页面在 2026 年 12 月 23 日的信息，Plus 版每月 $15，按年付费为每月 $13。"
+ },
+ "47a647bb7fe0": {
+  "en": "If anything about how we make money is unclear, contact Michael Jordan (contact details to be added before launch).",
+  "t": "如果你对我们的盈利方式有任何不清楚的地方，请联系 Michael Jordan（联系方式将在上线前补充）。"
+ },
+ "4851fc6a4e93": {
+  "en": "Comparison: voice and audio",
+  "t": "对比：语音与音频"
+ },
+ "48b528738e98": {
+  "en": "Trust and control",
+  "t": "信任与控制"
+ },
+ "48b7711ce467": {
+  "en": "The quality was the best we've tested. A stock voice read the narration well enough to publish on the first try, and it got 9 of our 10 hard words right, including Nvidia GH200, $349.99 and HIPAA. It read \"SOC 2\" letter by letter.",
+  "t": "音质是我们测试过的最好的。一个预置声音第一次就把旁白读到了可以发布的水平，我们的 10 个难词它读对了 9 个，包括 Nvidia GH200、$349.99 和 HIPAA。它把“SOC 2”逐个字母读了出来。"
+ },
+ "48fd7802a1ac": {
+  "en": "Not on these two. ElevenLabs says its free plan can't be used for any commercial purpose, and Murf lists its free plan with no commercial rights.",
+  "t": "这两款都不行。ElevenLabs 表示其免费版不得用于任何商业目的，Murf 也将其免费版列为没有商用权。"
+ },
+ "48ff50eefd64": {
+  "en": "Synthesia makes videos with an AI presenter, called an avatar, who reads your script on screen. You pick an avatar, a voice and a visual style, then edit scene by scene in its Studio. It can also draft a video from a prompt or a pasted document. This review covers making a video from a script and from a document, which is what most small teams would use it for.",
+  "t": "Synthesia 用 AI 主持人（称为数字人）制作视频，由数字人在屏幕上朗读你的脚本。你选择数字人、声音和视觉风格，然后在它的 Studio 中逐个场景编辑。它也可以根据提示或粘贴的文档起草视频。本评测涵盖根据脚本和根据文档制作视频，这也是大多数小团队会用到的功能。"
+ },
+ "49231119cad8": {
+  "en": "<a href=\"reviews/fliki.html\">Fliki review</a>",
+  "t": "<a href=\"reviews/fliki.html\">Fliki 评测</a>"
+ },
+ "493a99be8917": {
+  "en": "AI Stack Review",
+  "t": "AI Stack Review"
+ },
+ "49a096969deb": {
+  "en": "10,000 per seat per month, plus shared workspace credits",
+  "t": "每席位每月 10,000 个，外加共享工作区积分"
+ },
+ "49c986cac672": {
+  "en": "Plans are measured in credits. The Free plan gives 3 a month, and our script and document tests used about 1 credit each.",
+  "t": "套餐以积分计量。免费版每月提供 3 个积分，我们的脚本测试和文档测试各用了大约 1 个积分。"
+ },
+ "4b20dafc97b3": {
+  "en": "Plus: $12 a month, or $9 a month billed yearly; 1,500 credits a month",
+  "t": "Plus：每月 $12，按年付费为每月 $9；每月 1,500 积分"
+ },
+ "4b3f8b993218": {
+  "en": "Murf AI scorecard, December 23, 2026 (one run per test)",
+  "t": "Murf AI 评分表，2026 年 12 月 23 日（每项测试运行一次）"
+ },
+ "4b48a7639adf": {
+  "en": "Gamma took about 3 minutes from pasted text for 9 slides. Pitch refused the Word file, then took about 65 seconds from a PDF for 9 slides. Both kept the plan's numbers. Gamma also kept the hiring table, but added a contingency line under each risk and a source line that doesn't exist. Pitch made up owners for the next steps, turned the table into plain numbers and titled the deck \"20\".",
+  "t": "Gamma 根据粘贴的文本生成 9 页幻灯片大约用了 3 分钟。Pitch 拒绝了 Word 文件，之后根据 PDF 生成 9 页幻灯片大约用了 65 秒。两者都保留了计划书中的数字。Gamma 还保留了招聘表格，但在每项风险下添加了一行应急措施，以及一行并不存在的来源。Pitch 为后续步骤编造了负责人，把表格变成了纯数字，还把演示文稿的标题定为“20”。"
+ },
+ "4b4cf77c11d8": {
+  "en": "3 Studio projects; no commercial license",
+  "t": "3 个 Studio 项目；无商业许可"
+ },
+ "4b88ce749915": {
+  "en": "Made-up prices and owners; no free PowerPoint export",
+  "t": "编造价格和负责人；免费版不能导出 PowerPoint"
+ },
+ "4c3415795cd8": {
+  "en": "AI decks, docs and simple websites from a prompt. Credit-based plans from Free to Ultra.",
+  "t": "根据提示生成 AI 演示文稿、文档和简单网站。基于积分的套餐，从免费版到 Ultra。"
+ },
+ "4ca6d4fac5bd": {
+  "en": "No card for Free, and the agent flags guessed figures, but it still puts them on the slides.",
+  "t": "免费版无需绑卡，智能体会标出猜测的数字，但仍然会把它们放到幻灯片上。"
+ },
+ "4daeec843e58": {
+  "en": "How this was tested: every test ran on a real account in Michael Jordan's name. Claude, an AI assistant, carried out the steps in his browser, and the author reviewed the results. Each test has been run once so far, so the times below are from a single run.",
+  "t": "测试方式：每项测试都在以 Michael Jordan 名义注册的真实账号上进行。AI 助手 Claude 在他的浏览器中执行操作步骤，由作者审核结果。目前每项测试只运行了一次，所以下面的耗时来自单次运行。"
+ },
+ "4dc757573d4a": {
+  "en": "Business license, emphasis and variability controls, \"Say It My Way\", PowerPoint integration, audio to text",
+  "t": "商业许可、重音和变化控制、“Say It My Way”、PowerPoint 集成、音频转文字"
+ },
+ "4e305f9481e4": {
+  "en": "These are the three standard AI video tasks from <a href=\"../how-we-test.html\">our method</a>, plus the hard-words script we gave <a href=\"elevenlabs.html\">ElevenLabs</a> and <a href=\"murf.html\">Murf</a>.",
+  "t": "以下是<a href=\"../how-we-test.html\">我们的方法</a>中的三项标准 AI 视频任务，外加我们给 <a href=\"elevenlabs.html\">ElevenLabs</a> 和 <a href=\"murf.html\">Murf</a> 用过的难词脚本。"
+ },
+ "4e5000188dd4": {
+  "en": "<strong>Minutes used:</strong> A small share of the free allowance.",
+  "t": "<strong>消耗的分钟数：</strong>免费额度中的一小部分。"
+ },
+ "4eb9bc3ef6b0": {
+  "en": "Prices and plan limits change often. We list what the vendor's own pages said on the date above. If you spot a change, tell us and we will re-check.",
+  "t": "价格和套餐限制经常变化。我们列出的是厂商自己的页面在上述日期的内容。如果你发现有变化，请告诉我们，我们会重新核实。"
+ },
+ "4ec791ebbdb1": {
+  "en": "9 of 10 right; read the date as numbers",
+  "t": "10 个读对 9 个；把日期读成了数字"
+ },
+ "4ecd974431b0": {
+  "en": "Minutes of audio ready in seconds, with no re-takes.",
+  "t": "几分钟的音频几秒内就绪，无需重录。"
+ },
+ "4f2eadfb19f8": {
+  "en": "A free plan is the easiest way to try an AI presentation tool, but the limits decide whether you can use it for real work. Here is what we hit on each free plan, and when paying starts to make sense.",
+  "t": "免费版是试用 AI 演示文稿工具最简单的方式，但它的限制决定了你能否用它做正式工作。下面是我们在每款免费版上碰到的限制，以及什么时候开始值得付费。"
+ },
+ "4f5e97820a15": {
+  "en": "$89 a month, or $59 a month billed yearly ($708)",
+  "t": "每月 $89，按年付费为每月 $59（$708）"
+ },
+ "4f9ea253cfed": {
+  "en": "Plus and up only",
+  "t": "仅限 Plus 及以上"
+ },
+ "4febf33b1609": {
+  "en": "Gamma review: AI presentations for small teams",
+  "t": "Gamma 评测：面向小团队的 AI 演示文稿"
+ },
+ "50050d5b621c": {
+  "en": "Ultra",
+  "t": "Ultra"
+ },
+ "5027da57a8ee": {
+  "en": "3 credits a month. Our first test used 1.03 credits for a 47-second video.",
+  "t": "每月 3 个积分。我们的第一项测试制作一段 47 秒的视频用了 1.03 个积分。"
+ },
+ "507fcc52b5f3": {
+  "en": "$2,990 a year",
+  "t": "每年 $2,990"
+ },
+ "50a505bc69d0": {
+  "en": "Analytics is on for this browser.",
+  "t": "此浏览器已开启数据分析。"
+ },
+ "50f013532a97": {
+  "en": "n/a",
+  "t": "不适用"
+ },
+ "51b7d9544cab": {
+  "en": "No free plan listed. 14-day free trial of Pro or Team, card required. Students with a valid .edu email get a year free",
+  "t": "未列出免费版。Pro 版或 Team 版 14 天免费试用，需绑卡。持有有效 .edu 邮箱的学生可免费使用一年"
+ },
+ "520188bdfc27": {
+  "en": "If a company gives us free access, extra credits or anything else of value, the review says so near the top.",
+  "t": "如果某家公司给了我们免费使用权、额外积分或其他任何有价值的东西，评测会在顶部附近说明。"
+ },
+ "525fe23cfe3e": {
+  "en": "<time datetime=\"2026-12-23\">December 23, 2026</time>",
+  "t": "<time datetime=\"2026-12-23\">2026 年 12 月 23 日</time>"
+ },
+ "5348e74ffd6f": {
+  "en": "Murf Studio plans as of December 23, 2026 (US dollars as shown on the pricing page)",
+  "t": "截至 2026 年 12 月 23 日的 Murf Studio 套餐（以定价页面显示的美元计）"
+ },
+ "539b24ec8bb5": {
+  "en": "How this was tested: every test ran on a real account in Michael Jordan's name. Claude, an AI assistant, carried out the steps in his browser and recorded what happened, and the author reviewed the results and set the scores. Each test has been run once so far, so the times below are from a single run.",
+  "t": "测试方式：每项测试都在以 Michael Jordan 名义注册的真实账号上进行。AI 助手 Claude 在他的浏览器中执行操作步骤并记录发生的情况，由作者审核结果并打分。目前每项测试只运行了一次，所以下面的耗时来自单次运行。"
+ },
+ "539ff56f9f72": {
+  "en": "How this was tested: every test ran on a real account in Michael Jordan's name. Claude, an AI assistant, carried out the steps in his browser while he watched and judged the results. Each test has been run once so far, so the times below are from a single run.",
+  "t": "测试方式：每项测试都在以 Michael Jordan 名义注册的真实账号上进行。AI 助手 Claude 在他的浏览器中执行操作步骤，由他在旁观看并评判结果。目前每项测试只运行了一次，所以下面的耗时来自单次运行。"
+ },
+ "53e890d5f0ff": {
+  "en": "Projects",
+  "t": "项目"
+ },
+ "544602628cd8": {
+  "en": "Fliki review 2026: tested hands-on, 7.5/10 | AI Stack Review",
+  "t": "Fliki 评测 2026：亲手实测，7.5/10 | AI Stack Review"
+ },
+ "54733d7892f2": {
+  "en": "It still added things nobody gave it, like a founding year and a made-up source line, so every slide needs a quick check. On the Free plan, three tests used most of the 400 starting credits, and every export carried a \"Made with Gamma\" badge. Plus removes the badge for $12 a month, or $9 a month billed yearly, per Gamma's pricing page on December 22, 2026.",
+  "t": "它仍然添加了一些没人提供的内容，比如成立年份和一行编造的来源，所以每张幻灯片都需要快速检查一遍。在免费版上，三次测试就用掉了 400 个初始积分中的大部分，而且每次导出都带有“Made with Gamma”标识。根据 Gamma 定价页面在 2026 年 12 月 22 日的信息，Plus 版可去除标识，价格为每月 $12，按年付费为每月 $9。"
+ },
+ "54836b963297": {
+  "en": "2. Pitch: the fastest, if you check every slide",
+  "t": "2. Pitch：速度最快，前提是你逐页检查"
+ },
+ "54dddae666bb": {
+  "en": "We also use Microsoft Clarity, loaded through Google Tag Manager, to see how pages are used: heatmaps of where people click and scroll, and replays of visits with what you type hidden. Clarity sets first-party cookies (named _clck and _clsk) and sends Microsoft your clicks, scrolling, the pages you view, your device and browser type, and your rough location. It follows the same choice as Analytics: it stays off in the EU, the UK and Switzerland until you agree, and turning analytics off above turns it off for later pages too. How Microsoft uses this data is covered in the <a href=\"https://privacy.microsoft.com/privacystatement\">Microsoft Privacy Statement</a>.",
+  "t": "我们还使用通过 Google Tag Manager 加载的 Microsoft Clarity 来了解页面的使用情况：显示用户点击和滚动位置的热图，以及隐藏了输入内容的访问回放。Clarity 会设置第一方 Cookie（名为 _clck 和 _clsk），并向 Microsoft 发送你的点击、滚动、浏览的页面、设备和浏览器类型，以及你的大致位置。它与 Analytics 遵循同样的选择：在欧盟、英国和瑞士会保持关闭，直到你同意为止；在上方关闭数据分析后，之后的页面也会将其关闭。Microsoft 如何使用这些数据，请参阅<a href=\"https://privacy.microsoft.com/privacystatement\">Microsoft 隐私声明</a>。"
+ },
+ "54e8bd77af59": {
+  "en": "<strong>What broke or needed fixing:</strong> We pasted the text of a two-page operations plan rather than uploading the file. The four-scene video called the plan's 40% target \"nearly half\". It dropped the staffing numbers, the customer stats, half of the quarterly timeline and the whole budget and payback. Its built-in script check said there were no issues, so don't rely on it to catch mistakes.",
+  "t": "<strong>出错或需要修正的地方：</strong>我们粘贴的是一份两页运营计划的文本，而不是上传文件。这段四场景的视频把计划中 40% 的目标说成“接近一半”。它删掉了人员配置数字、客户统计数据、一半的季度时间表以及整个预算和回本周期。它内置的脚本检查显示没有问题，所以不要指望它能发现错误。"
+ },
+ "554606418dcf": {
+  "en": "We record credits, minutes or other usage consumed per task, so you can estimate cost.",
+  "t": "我们记录每项任务消耗的积分、分钟数或其他用量，方便你估算成本。"
+ },
+ "558b4b72c7ca": {
+  "en": "<strong>You want audio for clients, ads or anything that earns money:</strong> neither free plan covers that. ElevenLabs Starter is the cheapest way in.",
+  "t": "<strong>你想为客户、广告或任何赚钱的用途制作音频：</strong>两款免费版都不涵盖。ElevenLabs Starter 是最便宜的入门方式。"
+ },
+ "55976434d8e9": {
+  "en": "10k credits per month.",
+  "t": "每月 1 万积分。"
+ },
+ "55ded3bb297d": {
+  "en": "You can prepay for extra credits (pay as you go). Top-up credits last 12 months.",
+  "t": "你可以预付购买额外积分（按需付费）。充值积分有效期为 12 个月。"
+ },
+ "560c287993bb": {
+  "en": "10,000 credits a month (about 10 minutes)",
+  "t": "每月 10,000 积分（约 10 分钟）"
+ },
+ "568eceac31d5": {
+  "en": "<strong>Time taken (one run):</strong> Not run.",
+  "t": "<strong>耗时（单次运行）：</strong>未运行。"
+ },
+ "57669ceeb8f9": {
+  "en": "<strong>Credits or minutes used:</strong> 1,598 credits on the Starter plan.",
+  "t": "<strong>消耗的积分或时长：</strong>Starter 套餐上用掉 1,598 个积分。"
+ },
+ "57e2994f997c": {
+  "en": "Test 2: Document to deck",
+  "t": "测试 2：把文档转成演示文稿"
+ },
+ "57f5f5efbc59": {
+  "en": "Menu",
+  "t": "菜单"
+ },
+ "58123dadc112": {
+  "en": "600 a month",
+  "t": "每月 600 个"
+ },
+ "58129bff592e": {
+  "en": "<a href=\"about.html\">About</a>",
+  "t": "<a href=\"about.html\">关于我们</a>"
+ },
+ "583b09168b84": {
+  "en": "How we measure time",
+  "t": "我们如何计时"
+ },
+ "5882808a7a56": {
+  "en": "Missed \"SOC 2\"; voice sounded clearly AI",
+  "t": "读错“SOC 2”；声音明显是 AI"
+ },
+ "58adc7440267": {
+  "en": "Pricing checked on December 13, 2026, and in our account on December 21, 2026.",
+  "t": "价格核实于 2026 年 12 月 13 日，并于 2026 年 12 月 21 日在我们的账号中查看。"
+ },
+ "5945964cbbe4": {
+  "en": "$12 a month, or $9 a month billed yearly ($108)",
+  "t": "每月 $12，按年付费为每月 $9（$108）"
+ },
+ "597e13ee0b2e": {
+  "en": "The agent asks when input is missing and fixes its own layout slips.",
+  "t": "智能体会在输入缺失时提问，并自行修正版式上的失误。"
+ },
+ "5a72202a8ab9": {
+  "en": "A clean Studio editor, but pasting cut the script short and the Download button leads to an upgrade prompt.",
+  "t": "Studio 编辑器干净，但粘贴时脚本被截断，Download 按钮会跳转到升级提示。"
+ },
+ "5a89c35c11bf": {
+  "en": "All three added details we never gave them. Gamma's were small, like a founding year, while Pitch and Beautiful.ai invented whole price tables, so every deck needs a fact check.",
+  "t": "三款工具都添加了我们从未提供的细节。Gamma 编造的内容较小，比如成立年份，而 Pitch 和 Beautiful.ai 编造了整张价格表，所以每份演示文稿都需要核实事实。"
+ },
+ "5ade276a70e4": {
+  "en": "How AI helps, and where it stops",
+  "t": "AI 帮了什么忙，又止步于何处"
+ },
+ "5c1051a712b4": {
+  "en": "<a href=\"compare/murf-vs-elevenlabs.html\">Murf vs ElevenLabs</a>",
+  "t": "<a href=\"compare/murf-vs-elevenlabs.html\">Murf 与 ElevenLabs 对比</a>"
+ },
+ "5c46623e9cbf": {
+  "en": "Re-testing",
+  "t": "重新测试"
+ },
+ "5c8283a4bacd": {
+  "en": "Criterion",
+  "t": "标准"
+ },
+ "5c923d68fa61": {
+  "en": "<a href=\"../how-we-test.html\">How we test</a>",
+  "t": "<a href=\"../how-we-test.html\">测试方法</a>"
+ },
+ "5d07a5c36873": {
+  "en": "Both tools got the same three scripts, following <a href=\"../how-we-test.html\">our method</a>.",
+  "t": "按照<a href=\"../how-we-test.html\">我们的方法</a>，两款工具使用了同样的三段脚本。"
+ },
+ "5d5aa926e6b5": {
+  "en": "The pricing models differ. Gamma charges in AI credits, with a fixed monthly allowance per plan. Beautiful.ai's Pro and Team plans list \"Unlimited AI content generation\".",
+  "t": "两者的定价模式不同。Gamma 按 AI 积分收费，每个套餐每月有固定额度。Beautiful.ai 的 Pro 版和 Team 版标注为“Unlimited AI content generation”（AI 内容生成不限量）。"
+ },
+ "5d6505154021": {
+  "en": "Starting credit balance or usage meter, and the balance after each task",
+  "t": "初始积分余额或用量计量，以及每项任务后的余额"
+ },
+ "5eda1866e789": {
+  "en": "<a class=\"btn\" href=\"https://www.beautiful.ai/\" data-affiliate=\"pending\" rel=\"nofollow\">Try Beautiful.ai</a>",
+  "t": "<a class=\"btn\" href=\"https://www.beautiful.ai/\" data-affiliate=\"pending\" rel=\"nofollow\">试用 Beautiful.ai</a>"
+ },
+ "5eed4d5f3e14": {
+  "en": "\"Unlimited AI content generation\" on Pro and Team",
+  "t": "Pro 版和 Team 版标注“Unlimited AI content generation”（AI 内容生成不限量）"
+ },
+ "5f3d739e8158": {
+  "en": "10 minutes a month",
+  "t": "每月 10 分钟"
+ },
+ "5f3d963e50a6": {
+  "en": "Can I use free AI voices commercially?",
+  "t": "免费的 AI 语音可以商用吗？"
+ },
+ "5f65cb44b228": {
+  "en": "Side by side",
+  "t": "并排对比"
+ },
+ "5f6c91795440": {
+  "en": "1,500 per month",
+  "t": "每月 1,500 个"
+ },
+ "5feb69a95ba3": {
+  "en": "The Explainer video workflow is locked on Free. Script to video and the prompt box both work.",
+  "t": "免费版无法使用 Explainer video 工作流。脚本转视频和提示框都可以用。"
+ },
+ "5fed9550dc77": {
+  "en": "No (Starter and up)",
+  "t": "否（Starter 及以上）"
+ },
+ "5ffdca165290": {
+  "en": "Synthesia vs Fliki: tested side by side (2026) | AI Stack Review",
+  "t": "Synthesia 与 Fliki：并排实测对比（2026） | AI Stack Review"
+ },
+ "605d8541e523": {
+  "en": "<a href=\"compare/gamma-vs-pitch.html\">Gamma vs Pitch</a>",
+  "t": "<a href=\"compare/gamma-vs-pitch.html\">Gamma 与 Pitch 对比</a>"
+ },
+ "60976603801b": {
+  "en": "What a commission does not buy",
+  "t": "佣金买不到什么"
+ },
+ "609b699d0279": {
+  "en": "<strong>A small team that wants to share a workspace:</strong> Pitch, with up to 5 members free.",
+  "t": "<strong>想共享工作区的小团队：</strong>选 Pitch，免费支持最多 5 名成员。"
+ },
+ "609f71722b1e": {
+  "en": "Short answer",
+  "t": "简短回答"
+ },
+ "60a435f86e23": {
+  "en": "<strong>Credits or minutes used:</strong> 47 seconds of the meter for the first render and 31 seconds for the second.",
+  "t": "<strong>消耗的积分或时长：</strong>第一次渲染用掉计量中的 47 秒，第二次用掉 31 秒。"
+ },
+ "617e51fef7b8": {
+  "en": "Gamma is the safest pick for most small teams, because it kept the facts it was given and left unknown prices as placeholders. Pitch is the fastest, and Beautiful.ai has the cleanest brand control, but both invented figures that someone would have to catch before a client saw them.",
+  "t": "对大多数小团队来说，Gamma 是最稳妥的选择，因为它保留了我们提供的事实，并把不知道的价格留作占位符。Pitch 速度最快，Beautiful.ai 的品牌控制最干净，但两者都编造了数字，必须有人在客户看到之前发现并改掉。"
+ },
+ "620924ddc02e": {
+  "en": "We may show display ads in the future. Ads are labeled and are separate from reviews. Advertisers have no say in what we write.",
+  "t": "我们将来可能会展示展示类广告。广告会有明确标注，并与评测分开。广告主无权干涉我们写什么。"
+ },
+ "62b7d8d90d0f": {
+  "en": "<strong>Speed matters most and someone reviews every deck:</strong> Pitch. See <a href=\"/compare/gamma-vs-pitch.html\">Gamma vs Pitch</a> for the head-to-head.",
+  "t": "<strong>速度最重要，而且每份演示文稿都有人审核：</strong>选 Pitch。正面对比请看<a href=\"/compare/gamma-vs-pitch.html\">Gamma 与 Pitch 对比</a>。"
+ },
+ "62bce9422ff2": {
+  "en": "Main",
+  "t": "主导航"
+ },
+ "630090041262": {
+  "en": "The limits show up at export. A free PDF adds a watermark and an extra Pitch slide, and PowerPoint export is greyed out. Uploading your own font file also needs Plus. We couldn't find a credit counter in the editor, so it's hard to tell how close you are to the 500.",
+  "t": "限制出现在导出环节。免费导出的 PDF 会添加水印和一张额外的 Pitch 幻灯片，PowerPoint 导出则是灰色不可用。上传自己的字体文件也需要 Plus 版。我们在编辑器里找不到积分计数器，所以很难知道你离 500 个积分还有多远。"
+ },
+ "63327204017a": {
+  "en": "<strong>What broke or needed fixing:</strong> Nothing in the audio. We used the stock voice Natalie (US English) in the Narration style, and the author judged it ready to publish with no re-generations. One oddity: a new project opened with a voice set to the \"Angry\" style, so check the style before you render.",
+  "t": "<strong>出错或需要修正的地方：</strong>音频本身没有问题。我们使用了预置声音 Natalie（美式英语）的 Narration 风格，作者认为无需重新生成就可以发布。有一个怪现象：新项目打开时，声音被设成了“Angry”风格，所以渲染前请检查风格设置。"
+ },
+ "636af1140f37": {
+  "en": "<a class=\"btn\" href=\"https://pitch.com/\" data-affiliate=\"pending\" rel=\"nofollow\">Try Pitch free</a>",
+  "t": "<a class=\"btn\" href=\"https://pitch.com/\" data-affiliate=\"pending\" rel=\"nofollow\">免费试用 Pitch</a>"
+ },
+ "63bed2c2a895": {
+  "en": "Review: voice and audio",
+  "t": "评测：语音与音频"
+ },
+ "63e16098f289": {
+  "en": "Enterprise add-on only",
+  "t": "仅限 Enterprise 附加功能"
+ },
+ "63e8f23af416": {
+  "en": "Three minutes of audio in about 20 seconds, and pronunciation fixes in about a minute.",
+  "t": "大约 20 秒生成三分钟的音频，发音修正大约一分钟。"
+ },
+ "649f9b953817": {
+  "en": "PDF and PPTX; we pasted text",
+  "t": "PDF 和 PPTX；我们粘贴了文本"
+ },
+ "64fd0080cbaf": {
+  "en": "Basic plan in practice",
+  "t": "Basic 版实际体验"
+ },
+ "65412a5a1719": {
+  "en": "Small invented details; badge on Free exports",
+  "t": "会编造少量细节；免费版导出带标识"
+ },
+ "656f93bb1fec": {
+  "en": "Test 1: Explainer from a script",
+  "t": "测试 1：根据脚本制作讲解视频"
+ },
+ "65e6675af5d3": {
+  "en": "Prices are the monthly prices on Fliki's pricing page. The page also advertises a discount for yearly billing on Standard and Premium, but it shows the discount in two different ways, so check it at checkout.",
+  "t": "价格为 Fliki 定价页面上的月付价格。该页面还宣传 Standard 和 Premium 按年付费有折扣，但用两种不同的方式显示折扣，所以请在结账时核实。"
+ },
+ "6660c23915b1": {
+  "en": "How we test",
+  "t": "测试方法"
+ },
+ "66992bf77722": {
+  "en": "<strong>Minutes used:</strong> Not checked.",
+  "t": "<strong>消耗的分钟数：</strong>未查看。"
+ },
+ "66d0c5e6b170": {
+  "en": "Pro",
+  "t": "Pro"
+ },
+ "66f71d7c256a": {
+  "en": "Real-time collaborative editing on Team; advanced permissions and audit logs on Enterprise",
+  "t": "Team 版支持实时协作编辑；Enterprise 版有高级权限和审计日志"
+ },
+ "675e8f8fb7c1": {
+  "en": "No (Enterprise only)",
+  "t": "否（仅限 Enterprise）"
+ },
+ "67a61301559a": {
+  "en": "Asks for consent before cloning a voice. The billing period was easy to miss.",
+  "t": "克隆声音前会征求同意。计费周期很容易被忽略。"
+ },
+ "6875b10c4545": {
+  "en": "We record <strong>active time</strong> (the person working) and <strong>wait time</strong> (the tool generating) separately.",
+  "t": "我们分别记录<strong>操作时间</strong>（人在工作的时间）和<strong>等待时间</strong>（工具生成的时间）。"
+ },
+ "68ce5e5c5f95": {
+  "en": "<strong>Narration.</strong> Narrate a 500-word explainer script with a stock voice, ready to publish.",
+  "t": "<strong>旁白。</strong>用预置声音朗读一段 500 词的讲解脚本，达到可以发布的水平。"
+ },
+ "68d3ee9a2a19": {
+  "en": "What Pitch is",
+  "t": "Pitch 是什么"
+ },
+ "6913cd89f657": {
+  "en": "If you downgrade or cancel, the change takes effect at the end of the billing cycle and unused credits do not roll over.",
+  "t": "如果你降级或取消，变更会在计费周期结束时生效，未用积分不会结转。"
+ },
+ "69c0b81540bd": {
+  "en": "Weight",
+  "t": "权重"
+ },
+ "6aebe73cebb2": {
+  "en": "<a href=\"/blog/\">Blog</a> &middot; Pricing and plans",
+  "t": "<a href=\"/blog/\">博客</a> &middot; 价格与套餐"
+ },
+ "6b18452eca35": {
+  "en": "<strong>Credits or minutes used:</strong> Tests 2 and 3 used most of the 242 credits left after Test 1. Gamma showed an \"almost out of credits\" banner after Test 3.",
+  "t": "<strong>消耗的积分或时长：</strong>测试 2 和测试 3 用掉了测试 1 之后剩下的 242 个积分中的大部分。测试 3 之后，Gamma 显示了一条“almost out of credits”（积分即将用完）的横幅。"
+ },
+ "6b1a264c6645": {
+  "en": "Affiliate commissions never change a score. We review tools whether or not they have an affiliate program.",
+  "t": "联盟佣金绝不会改变评分。无论工具有没有联盟推广计划，我们都会评测。"
+ },
+ "6b370a1b5450": {
+  "en": "Fixing pronunciation",
+  "t": "修正发音"
+ },
+ "6b4a0616bab5": {
+  "en": "The site is hosted on GitHub Pages. Like any web host, GitHub may log basic technical data such as your IP address when your browser loads a page. GitHub's privacy statement covers those logs.",
+  "t": "本站托管在 GitHub Pages 上。和任何网站托管服务一样，当你的浏览器加载页面时，GitHub 可能会记录 IP 地址等基本技术数据。这些日志受 GitHub 隐私声明的约束。"
+ },
+ "6ba1c37e14d0": {
+  "en": "All 200+ voices and styles, unlimited downloads, Canva integration, commercial rights",
+  "t": "全部 200 多种声音和风格、无限下载、Canva 集成、商用权"
+ },
+ "6bb109be12ac": {
+  "en": "<strong>Pitch has the roomiest free plan for a team. See what it got right and wrong.</strong>",
+  "t": "<strong>Pitch 的免费版对团队最宽裕。看看它做对了什么、做错了什么。</strong>"
+ },
+ "6bfbcd735845": {
+  "en": "AI Stack Review may earn a commission when you buy through links on this site. It does not change our scores. <a href=\"disclosure.html\">Read the disclosure</a>.",
+  "t": "当你通过本站链接购买时，AI Stack Review 可能会获得佣金。这不会影响我们的评分。<a href=\"disclosure.html\">阅读披露声明</a>。"
+ },
+ "6c2f2888c561": {
+  "en": "Premium",
+  "t": "Premium"
+ },
+ "6c47e8bea9d2": {
+  "en": "ElevenLabs got 9 of 10 right and spelled out \"SOC 2\". Murf got 8 of 10 right, missing \"SaaS\" and \"SOC 2\", and turned choppy after \"Xiaomi tablet\". Murf's pronunciation tool fixed both words in about a minute.",
+  "t": "ElevenLabs 读对了 10 个中的 9 个，并把“SOC 2”逐个字母读了出来。Murf 读对了 10 个中的 8 个，读错了“SaaS”和“SOC 2”，并且在“Xiaomi tablet”之后变得断断续续。Murf 的发音工具大约用一分钟修正了这两个词。"
+ },
+ "6c9359754c24": {
+  "en": "The most natural voice we've tested and 9 of 10 hard words, but the plan summary dropped facts and added a claim.",
+  "t": "我们测试过的最自然的声音，10 个难词读对 9 个，但计划摘要漏掉了事实，还添加了一个说法。"
+ },
+ "6cc9c21d306b": {
+  "en": "Hands-on reviews and comparisons of AI tools for small teams and consultants.",
+  "t": "面向小团队和顾问的 AI 工具亲手实测评测与对比。"
+ },
+ "6cca6df9f2ea": {
+  "en": "<strong>What broke or needed fixing:</strong> We pasted the text of a two-page operations plan rather than uploading the file. Fliki kept almost every key number, including the $610,000 budget and the 19-month payback. It dropped the quarterly hiring table and all three risks, and it opened with \"You're overpaying for every one-off service call\", a claim the plan doesn't make. Read the script before you render.",
+  "t": "<strong>出错或需要修正的地方：</strong>我们粘贴的是一份两页运营计划的文本，而不是上传文件。Fliki 几乎保留了所有关键数字，包括 $610,000 的预算和 19 个月的回本周期。它删掉了季度招聘表格和全部三项风险，而且开头是“You're overpaying for every one-off service call”（你每一次单独叫上门服务都多花了钱），这是计划中并没有的说法。渲染前请读一遍脚本。"
+ },
+ "6d21c8f03fc1": {
+  "en": "Pitch's free plan",
+  "t": "Pitch 免费版"
+ },
+ "6d745b302e3d": {
+  "en": "No thanks",
+  "t": "不用了"
+ },
+ "6d7ae87f78a7": {
+  "en": "Best for",
+  "t": "最适合"
+ },
+ "6e18c72b439b": {
+  "en": "We use AI assistants to speed up the research and writing. Here is exactly what that means:",
+  "t": "我们使用 AI 助手来加快调研和写作。具体来说是这样的："
+ },
+ "6e248d24a9fd": {
+  "en": "1080p, up to 15 minutes, no watermark",
+  "t": "1080p，最长 15 分钟，无水印"
+ },
+ "6e66a6edf261": {
+  "en": "Fliki read 9 of 10 correctly and missed only the date, which it read as numbers instead of January 15th. To the author, it sounded smooth and human. Synthesia got the date right but read \"SOC 2\" as just \"SOC\", and both its voice and its avatar came across as clearly AI.",
+  "t": "Fliki 读对了 10 个中的 9 个，只读错了日期：它把日期读成了数字，而不是 January 15th。在作者听来，它的声音流畅、像真人。Synthesia 读对了日期，但把“SOC 2”只读成了“SOC”，而且它的声音和数字人都明显是 AI。"
+ },
+ "6e88da7b64bb": {
+  "en": "$29 a month, or $19 a month billed yearly ($228)",
+  "t": "每月 $29，按年付费为每月 $19（$228）"
+ },
+ "6eacd87596d7": {
+  "en": "<strong>What broke or needed fixing:</strong> Murf's Studio has no voice cloning on Free, Creator or Business. The pricing page lists custom voice clones only as an Enterprise add-on. Its separate developer API includes instant voice clones, but that's a tool for building apps, not something a small team would buy for narration, so we didn't use it.",
+  "t": "<strong>出错或需要修正的地方：</strong>Murf Studio 的免费版、Creator 和 Business 都没有声音克隆。定价页面只把定制克隆声音列为 Enterprise 的附加功能。它单独的开发者 API 包含即时声音克隆，但那是用来开发应用的工具，不是小团队会为制作旁白而购买的产品，所以我们没有使用。"
+ },
+ "6edc553e8053": {
+  "en": "<a href=\"/disclosure.html\">Affiliate disclosure</a>",
+  "t": "<a href=\"/disclosure.html\">联盟推广披露</a>"
+ },
+ "6f65f22821c2": {
+  "en": "<a href=\"reviews/gamma.html\">Gamma review</a>",
+  "t": "<a href=\"reviews/gamma.html\">Gamma 评测</a>"
+ },
+ "6ff69580ff00": {
+  "en": "<strong>Our top pick for most small teams scored 7.2 out of 10. See every test.</strong>",
+  "t": "<strong>我们给大多数小团队的首选评分为 7.2 分（满分 10 分）。查看所有测试。</strong>"
+ },
+ "70f841ddaf72": {
+  "en": "None of these tools is safe to send without a read-through. In every test, the facts we supplied came through right, but each tool added confident details we never gave it. Budget five minutes per deck to check numbers, names and logos before it goes to a client.",
+  "t": "这些工具没有一款可以不经通读就直接发出去。在每次测试中，我们提供的事实都准确呈现，但每款工具都自信地添加了我们从未提供的细节。每份演示文稿发给客户前，请留出五分钟检查数字、名称和标志。"
+ },
+ "71269a94cb70": {
+  "en": "Murf's stock narration was ready to publish on the first try, and its pronunciation tool fixed the two words it got wrong in about a minute. The catch is the plan ladder. The Free plan can't download audio and has no commercial rights, so client work starts on Creator at $29 a month, or $19 a month billed yearly. Voice cloning isn't on any self-serve plan. If you need your own voice, look at ElevenLabs instead.",
+  "t": "Murf 的预置旁白第一次就可以发布，它的发音工具大约用一分钟就修正了读错的两个词。问题在于套餐阶梯。免费版不能下载音频，也没有商用权，所以客户项目要从 Creator 起步，每月 $29，按年付费为每月 $19。所有自助套餐都没有声音克隆。如果你需要自己的声音，请改看 ElevenLabs。"
+ },
+ "71bc7a688abe": {
+  "en": "Prices are from Murf's pricing page with the billing switch set each way. Yearly billing saves about a third.",
+  "t": "价格来自 Murf 的定价页面，分别切换两种计费方式查看。按年付费大约可省三分之一。"
+ },
+ "7221c7244a63": {
+  "en": "500, one time",
+  "t": "500 个，一次性"
+ },
+ "72a61ac961ca": {
+  "en": "<a href=\"/blog/free-ai-voice-generators-tested.html\">Free AI voice generators we tested: what the free plans really give you</a>",
+  "t": "<a href=\"/blog/free-ai-voice-generators-tested.html\">我们实测的免费 AI 语音生成器：免费版到底能给你什么</a>"
+ },
+ "72ddb286eefa": {
+  "en": "About 60 minutes a month",
+  "t": "每月约 60 分钟"
+ },
+ "738b5f4d96ac": {
+  "en": "Which AI presentation maker is fastest?",
+  "t": "哪款 AI 演示文稿工具最快？"
+ },
+ "73b89bec76b2": {
+  "en": "On paid plans, unused plan credits roll over up to twice the plan's monthly amount. If you are at that cap on your refresh date, that month's refill is skipped.",
+  "t": "在付费套餐上，未用完的套餐积分可以结转，上限为套餐月额度的两倍。如果你在刷新日已达到这个上限，当月的补充就会被跳过。"
+ },
+ "73e14b33dd70": {
+  "en": "Up to 200",
+  "t": "最多 200 名"
+ },
+ "74a5a5c6e1ea": {
+  "en": "We tested each tool once, on the website, with the same scripts. We didn't test API pricing, and we haven't yet downloaded and used ElevenLabs audio in another app, so that part of its review is still unscored. Plans and limits change often. We list what each vendor's own pages said on the date shown, and re-check when we re-test.",
+  "t": "我们在网站上用相同的脚本把每款工具各测试了一次。我们没有测试 API 定价，也还没有下载 ElevenLabs 的音频并在其他应用中使用，所以它评测中的这一部分仍未评分。套餐和限制经常变化。我们列出的是各厂商自己的页面在所示日期的内容，并会在重新测试时再次核实。"
+ },
+ "74d3c7027380": {
+  "en": "<a href=\"/disclosure.html\">Disclosure</a>",
+  "t": "<a href=\"/disclosure.html\">披露声明</a>"
+ },
+ "7585433a7f59": {
+  "en": "Gamma and Pitch both have free plans that can build a real deck: Gamma gives 400 one-time credits and Pitch gives 500 one-time credits for up to 5 members. Both brand or watermark what you export for free, and Beautiful.ai has no free plan, only a 14-day trial that needs a card.",
+  "t": "Gamma 和 Pitch 都有能做出真正演示文稿的免费版：Gamma 提供 400 个一次性积分，Pitch 提供 500 个一次性积分，最多支持 5 名成员。两者免费导出的内容都会带有品牌标识或水印，而 Beautiful.ai 没有免费版，只有需要绑定银行卡的 14 天试用。"
+ },
+ "75d324fbfbcb": {
+  "en": "<span class=\"score-num\">7.2</span><span class=\"score-of\">out of 10</span>",
+  "t": "<span class=\"score-num\">7.2</span><span class=\"score-of\">满分 10 分</span>"
+ },
+ "75f527181b57": {
+  "en": "Free",
+  "t": "免费版"
+ },
+ "760162e3e113": {
+  "en": "On-brand slides with clean PDFs",
+  "t": "符合品牌规范的幻灯片和干净的 PDF"
+ },
+ "7617be9fcb5c": {
+  "en": "Gamma is the safer pick for most small teams. It stuck to the facts it was given and left unknown prices as placeholders. Beautiful.ai was faster, and its brand colors and PDF export were cleaner, but it invented a whole price comparison table with made-up numbers. Pick Beautiful.ai only if someone will check every figure before a deck goes to a client.",
+  "t": "对大多数小团队来说，Gamma 是更稳妥的选择。它忠于我们提供的事实，并把不知道的价格留作占位符。Beautiful.ai 速度更快，品牌配色和 PDF 导出也更干净，但它编造了一整张价格对比表，里面全是虚构的数字。只有在有人会在演示文稿发给客户前核实每个数字时，才选 Beautiful.ai。"
+ },
+ "767f17bcbcfa": {
+  "en": "Michael Jordan is a product leader who has spent his career building products in sports and media. He also runs Jordan Digital LLC, a small software and AI development consultancy. He reviews tools by the standard of his own client work: does it help ship something real this week?",
+  "t": "Michael Jordan 是一名产品负责人，职业生涯一直在体育和媒体领域打造产品。他还经营着 Jordan Digital LLC，一家小型软件与 AI 开发咨询公司。他用自己做客户项目的标准来评测工具：它能不能帮你在这周交付真正的成果？"
+ },
+ "76daa764140a": {
+  "en": "<strong>Credits or minutes used:</strong> 2,740 credits on the Free plan, one per character.",
+  "t": "<strong>消耗的积分或时长：</strong>免费版上用掉 2,740 个积分，每个字符一个。"
+ },
+ "775602d998c2": {
+  "en": "Gamma help center: upgrading your subscription (same article, alternate address): <a href=\"https://help.gamma.app/en/articles/8077107-how-can-i-upgrade-my-gamma-subscription\">https://help.gamma.app/en/articles/8077107-how-can-i-upgrade-my-gamma-subscription</a> (read December 13, 2026)",
+  "t": "Gamma 帮助中心：升级你的订阅（同一篇文章的另一个网址）：<a href=\"https://help.gamma.app/en/articles/8077107-how-can-i-upgrade-my-gamma-subscription\">https://help.gamma.app/en/articles/8077107-how-can-i-upgrade-my-gamma-subscription</a>（读取于 2026 年 12 月 13 日）"
+ },
+ "7775fc220493": {
+  "en": "Voice cloning",
+  "t": "声音克隆"
+ },
+ "77ab77cf9c6b": {
+  "en": "<strong>1 to 3:</strong> failed the task or needed a full redo.",
+  "t": "<strong>1 到 3 分：</strong>任务失败，或需要完全重做。"
+ },
+ "77b57fc1541d": {
+  "en": "We run real client-style tasks in each tool, time them, and score the results on a published rubric. Pricing comes from each vendor's own pages, with the date we checked.",
+  "t": "我们在每款工具中运行真实的客户类任务，记录耗时，并按公开的评分标准为结果打分。价格来自各厂商自己的页面，并注明我们查看的日期。"
+ },
+ "77c839069ae0": {
+  "en": "The Download button opens an upgrade prompt for Starter, so you can only watch videos inside Synthesia.",
+  "t": "Download 按钮会打开升级到 Starter 的提示，所以你只能在 Synthesia 内观看视频。"
+ },
+ "781971fee266": {
+  "en": "Can I download audio on Murf's free plan?",
+  "t": "Murf 免费版可以下载音频吗？"
+ },
+ "782e4989cf40": {
+  "en": "PowerPoint",
+  "t": "PowerPoint"
+ },
+ "787669a0493c": {
+  "en": "Script kept word for word, but the avatar and voice read as AI, and the plan summary got numbers wrong or left them out.",
+  "t": "脚本一字不差，但数字人和声音一听就是 AI，计划摘要中的数字有错有漏。"
+ },
+ "7942b209566a": {
+  "en": "The AI Stack Review blog",
+  "t": "AI Stack Review 博客"
+ },
+ "79816bf0dfdc": {
+  "en": "Approx. TTS minutes",
+  "t": "约合 TTS 分钟数"
+ },
+ "7987a5fbe9d1": {
+  "en": "Gamma vs Beautiful.ai: which AI presentation tool fits a small team?",
+  "t": "Gamma 与 Beautiful.ai：哪款 AI 演示文稿工具适合小团队？"
+ },
+ "79bfdcea27a4": {
+  "en": "Quick narrated explainers and social clips with a natural-sounding voice",
+  "t": "快速制作带旁白的讲解视频和社交媒体短片，声音听起来很自然"
+ },
+ "7aba095ecc79": {
+  "en": "<a class=\"btn\" href=\"https://gamma.app/\" data-affiliate=\"pending\" rel=\"nofollow\">Try Gamma</a> <a class=\"btn\" href=\"https://pitch.com/\" data-affiliate=\"pending\" rel=\"nofollow\">Try Pitch</a>",
+  "t": "<a class=\"btn\" href=\"https://gamma.app/\" data-affiliate=\"pending\" rel=\"nofollow\">试用 Gamma</a> <a class=\"btn\" href=\"https://pitch.com/\" data-affiliate=\"pending\" rel=\"nofollow\">试用 Pitch</a>"
+ },
+ "7aff842af148": {
+  "en": "All paid plans include a commercial license, except for content made with Beta Services.",
+  "t": "所有付费套餐都包含商业许可，但使用 Beta Services 制作的内容除外。"
+ },
+ "7b2e8e918597": {
+  "en": "Test 2: Brand and export, both tools",
+  "t": "测试 2：品牌与导出，两款工具"
+ },
+ "7b7b7eb0013c": {
+  "en": "Collaboration, SSO, no training on your data, custom voice clones as an add-on",
+  "t": "协作、SSO、不用你的数据训练模型、定制克隆声音（附加功能）"
+ },
+ "7c39cc624e69": {
+  "en": "<a class=\"btn\" href=\"https://www.synthesia.io/\" data-affiliate=\"pending\" rel=\"nofollow\">Try Synthesia</a>",
+  "t": "<a class=\"btn\" href=\"https://www.synthesia.io/\" data-affiliate=\"pending\" rel=\"nofollow\">试用 Synthesia</a>"
+ },
+ "7c62a1424469": {
+  "en": "Available",
+  "t": "可用"
+ },
+ "7cbf300f82cf": {
+  "en": "You can't fact-check every slide. It adds details nobody gave it.",
+  "t": "你没法逐页核实事实。它会添加没人提供的细节。"
+ },
+ "7ceacdcaab4c": {
+  "en": "Privacy policy",
+  "t": "隐私政策"
+ },
+ "7d211402f8e3": {
+  "en": "<strong>Time taken (one run):</strong> About a minute to paste the plan and set a 1-minute length. The build stalled partway once, and reloading the page let it finish. The final video ran 1 minute 13 seconds.",
+  "t": "<strong>耗时（单次运行）：</strong>粘贴计划并设置 1 分钟时长大约用了一分钟。生成过程中途卡住了一次，重新加载页面后才完成。最终视频时长 1 分 13 秒。"
+ },
+ "7d255d264ed5": {
+  "en": "Synthesia vs Fliki: which AI video tool fits a small team?",
+  "t": "Synthesia 与 Fliki：哪款 AI 视频工具适合小团队？"
+ },
+ "7dd285473c81": {
+  "en": "<time datetime=\"2026-12-25\">December 25, 2026</time>",
+  "t": "<time datetime=\"2026-12-25\">2026 年 12 月 25 日</time>"
+ },
+ "7e27c9d2c77f": {
+  "en": "Quick questions",
+  "t": "常见问题"
+ },
+ "7e4febed5fbd": {
+  "en": "Pitch was the fastest in our tests: its agent wrote a 10-slide deck from a one-paragraph brief in about 85 seconds.",
+  "t": "在我们的测试中，Pitch 最快：它的智能体根据一段话的需求，在大约 85 秒内写出了一份 10 页的演示文稿。"
+ },
+ "7ee8202eaf83": {
+  "en": "Not scored yet. Export and integration is still to be tested.",
+  "t": "尚未评分。导出与集成仍有待测试。"
+ },
+ "7f451c6a59dc": {
+  "en": "Murf AI review: text to speech for small teams",
+  "t": "Murf AI 评测：面向小团队的文本转语音"
+ },
+ "7f6e5a6efab1": {
+  "en": "Verdict",
+  "t": "结论"
+ },
+ "7f8a7ca3dd61": {
+  "en": "<span class=\"score-num\">7.4</span><span class=\"score-of\">out of 10</span>",
+  "t": "<span class=\"score-num\">7.4</span><span class=\"score-of\">满分 10 分</span>"
+ },
+ "7fa97e863cda": {
+  "en": "<strong>Time taken (one run):</strong> About 2 minutes for Gamma's agent to apply the brand to the Test 1 deck, plus about a minute per export.",
+  "t": "<strong>耗时（单次运行）：</strong>Gamma 的智能体大约用 2 分钟把品牌套用到测试 1 的演示文稿上，每次导出另需大约一分钟。"
+ },
+ "7fb000611bbd": {
+  "en": "10 minutes in total, no downloads, no commercial rights",
+  "t": "总共 10 分钟，不能下载，无商用权"
+ },
+ "809aed0bf9da": {
+  "en": "<a class=\"btn btn-lg\" href=\"https://gamma.app/\" data-affiliate=\"pending\" rel=\"nofollow\">Try Gamma</a>",
+  "t": "<a class=\"btn btn-lg\" href=\"https://gamma.app/\" data-affiliate=\"pending\" rel=\"nofollow\">试用 Gamma</a>"
+ },
+ "816c52fd2bdd": {
+  "en": "No",
+  "t": "否"
+ },
+ "817b79b0af2d": {
+  "en": "Creator",
+  "t": "Creator"
+ },
+ "81f23f487246": {
+  "en": "AI avatars on every plan",
+  "t": "所有套餐都有 AI 数字人"
+ },
+ "81f92dfc45f7": {
+  "en": "How to pick",
+  "t": "如何选择"
+ },
+ "82417e357796": {
+  "en": "Imports PDF and PPTX; exports PDF, PPTX, PNG and Google Slides",
+  "t": "可导入 PDF 和 PPTX；可导出 PDF、PPTX、PNG 和 Google Slides"
+ },
+ "83b0bb885094": {
+  "en": "1080p, up to 40 minutes, no watermark",
+  "t": "1080p，最长 40 分钟，无水印"
+ },
+ "83e8c0d33e92": {
+  "en": "Roundups",
+  "t": "综合盘点"
+ },
+ "8458d1d8db07": {
+  "en": "$25 a month, or $18 a month billed yearly ($216)",
+  "t": "每月 $25，按年付费为每月 $18（$216）"
+ },
+ "848f14c2f384": {
+  "en": "Fliki plans as of December 25, 2026 (US dollars as shown on the pricing page)",
+  "t": "截至 2026 年 12 月 25 日的 Fliki 套餐（以定价页面显示的美元计）"
+ },
+ "84c51a12481c": {
+  "en": "Gamma pricing page: <a href=\"https://gamma.app/pricing\">https://gamma.app/pricing</a> (read December 22, 2026)",
+  "t": "Gamma 定价页面：<a href=\"https://gamma.app/pricing\">https://gamma.app/pricing</a>（读取于 2026 年 12 月 22 日）"
+ },
+ "85087860bf1e": {
+  "en": "Pitch was the fastest tool we tested. Its agent wrote a polished 10-slide deck in about 85 seconds and applied the client's colors and fonts on the Free plan, which allows up to 5 members.",
+  "t": "Pitch 是我们测试过的最快的工具。它的智能体在大约 85 秒内写出了一份精美的 10 页演示文稿，并在免费版上应用了客户的配色和字体。免费版最多支持 5 名成员。"
+ },
+ "85194248ce26": {
+  "en": "Extra: Hard words",
+  "t": "附加测试：难词"
+ },
+ "85299a2774d4": {
+  "en": "<a href=\"/reviews/gamma.html\">Gamma review</a>",
+  "t": "<a href=\"/reviews/gamma.html\">Gamma 评测</a>"
+ },
+ "8531ba55dd44": {
+  "en": "Murf AI",
+  "t": "Murf AI"
+ },
+ "855b396776e6": {
+  "en": "By <a href=\"../about.html\">Michael Jordan</a>. Tested hands-on on a real account. <a href=\"../how-we-test.html\">How we test</a>.",
+  "t": "作者：<a href=\"../about.html\">Michael Jordan</a>。在真实账号上亲手实测。<a href=\"../how-we-test.html\">测试方法</a>。"
+ },
+ "85b3a5c4dcfb": {
+  "en": "Affiliate links",
+  "t": "联盟推广链接"
+ },
+ "8680b2fdf54b": {
+  "en": "Text to speech, voice cloning and dubbing. Credit-based plans from Free to Business.",
+  "t": "文本转语音、声音克隆和配音。基于积分的套餐，从免费版到 Business。"
+ },
+ "8735a31fad19": {
+  "en": "ElevenLabs' free plan is the better one to try, because it gives you about 10 minutes of speech every month and produced publishable narration in our test. Neither free plan allows commercial use, so client work needs a paid plan, starting at $6 a month on ElevenLabs.",
+  "t": "ElevenLabs 的免费版更值得一试，因为它每月提供大约 10 分钟的语音，而且在我们的测试中生成了可以直接发布的旁白。两款免费版都不允许商用，所以客户项目需要付费套餐，ElevenLabs 的付费套餐每月 $6 起。"
+ },
+ "87412349e233": {
+  "en": "Synthesia vs Fliki, from each vendor's own pages and our accounts, December 2026",
+  "t": "Synthesia 与 Fliki 对比，信息来自各厂商自己的页面和我们的账号，2026 年 12 月"
+ },
+ "87540b993f31": {
+  "en": "Free to try, with no downloads. Starter is $19 a month, or $14 a month billed yearly.",
+  "t": "可免费试用，但不能下载。Starter 每月 $19，按年付费为每月 $14。"
+ },
+ "8766cde61214": {
+  "en": "Hosting",
+  "t": "网站托管"
+ },
+ "8794b8bdb392": {
+  "en": "Gamma uses AI credits. AI actions such as generating, editing with its Agent, adding cards and trying layouts use credits. Manual edits, moving content, theme and font changes, and exports do not. Failed actions, errors and clarifying questions are not charged. The cost of an action depends on the action, the AI model and the length of the output.",
+  "t": "Gamma 使用 AI 积分。生成内容、用它的 Agent 编辑、添加卡片和尝试版式等 AI 操作会消耗积分。手动编辑、移动内容、更换主题和字体以及导出则不会。失败的操作、错误和澄清性提问不收费。一项操作的消耗取决于操作类型、AI 模型和输出长度。"
+ },
+ "879cc15f9659": {
+  "en": "500 AI credits, one time, up to 5 members, no card",
+  "t": "500 AI 积分，一次性，最多 5 名成员，无需绑卡"
+ },
+ "88035d01ae58": {
+  "en": "There are no display ads yet. This page will be updated before any are added.",
+  "t": "目前还没有展示类广告。在添加任何广告之前，本页面会先行更新。"
+ },
+ "8852029a9052": {
+  "en": "Starter: $6 a month, about 30 minutes a month",
+  "t": "Starter：每月 $6，每月约 30 分钟"
+ },
+ "8859b42e212e": {
+  "en": "Accuracy against speed: two AI presentation tools on the same brief, document and brand.",
+  "t": "准确性与速度之争：两款 AI 演示文稿工具处理同一份需求说明、文档和品牌素材。"
+ },
+ "88614b34656c": {
+  "en": "You can change your choice for this browser at any time:",
+  "t": "你可以随时更改此浏览器的设置："
+ },
+ "892155fb5b92": {
+  "en": "See the method in action",
+  "t": "看看这套方法的实际应用"
+ },
+ "8978cd4128c0": {
+  "en": "AI presentation tools all promise a finished deck from a prompt. For a small team, the real questions are simpler: how close is the first draft, how much do you have to fix, and what will it cost to send decks to clients?",
+  "t": "AI 演示文稿工具都承诺输入一句提示就能生成完整的演示文稿。对小团队来说，真正的问题更简单：初稿有多接近成品，你需要改多少，以及用它给客户发演示文稿要花多少钱？"
+ },
+ "899f1ade9fa2": {
+  "en": "<a href=\"reviews/synthesia.html\">Synthesia review</a>",
+  "t": "<a href=\"reviews/synthesia.html\">Synthesia 评测</a>"
+ },
+ "89dd177a20d4": {
+  "en": "AI credits",
+  "t": "AI 积分"
+ },
+ "89f8341d358f": {
+  "en": "Cheapest commercial plan",
+  "t": "最便宜的商用套餐"
+ },
+ "89f83ea42b9e": {
+  "en": "Not run on either tool yet, because branding and full exports need a paid plan. On the free plans, Fliki exports a 720p MP4 with a watermark, and Synthesia's Download button leads to an upgrade prompt.",
+  "t": "这项测试在两款工具上都还没有进行，因为品牌设置和完整导出需要付费套餐。在免费版上，Fliki 可以导出带水印的 720p MP4，而 Synthesia 的 Download 按钮会跳转到升级提示。"
+ },
+ "8a8399b0d82c": {
+  "en": "<strong>Credits or minutes used:</strong> None.",
+  "t": "<strong>消耗的积分或时长：</strong>无。"
+ },
+ "8aa57de6dce6": {
+  "en": "Changes",
+  "t": "变更"
+ },
+ "8b0b3fcf740a": {
+  "en": "Gamma vs Beautiful.ai, from each vendor's own pages, December 21 and 22, 2026",
+  "t": "Gamma 与 Beautiful.ai 对比，信息来自各厂商自己的页面，2026 年 12 月 21 日和 22 日"
+ },
+ "8b19bb4e0f5a": {
+  "en": "You need a realistic on-screen presenter, or summaries you don't have to fact-check",
+  "t": "你需要逼真的出镜主持人，或者不用核实事实的摘要"
+ },
+ "8b2ab079a3c1": {
+  "en": "$100 a month, or $90 a month billed yearly ($1,080)",
+  "t": "每月 $100，按年付费为每月 $90（$1,080）"
+ },
+ "8b6cbd74a73b": {
+  "en": "<a class=\"btn btn-lg\" href=\"https://murf.ai/\" data-affiliate=\"pending\" rel=\"nofollow\">Try Murf AI</a>",
+  "t": "<a class=\"btn btn-lg\" href=\"https://murf.ai/\" data-affiliate=\"pending\" rel=\"nofollow\">试用 Murf AI</a>"
+ },
+ "8bb5d152430f": {
+  "en": "<a href=\"/reviews/elevenlabs.html\">ElevenLabs Free</a>",
+  "t": "<a href=\"/reviews/elevenlabs.html\">ElevenLabs 免费版</a>"
+ },
+ "8c177f2d16d7": {
+  "en": "These are the three standard voice tasks from <a href=\"../how-we-test.html\">our method</a>, with the same scripts we gave ElevenLabs.",
+  "t": "以下是<a href=\"../how-we-test.html\">我们的方法</a>中的三项标准语音任务，使用的脚本与我们给 ElevenLabs 的相同。"
+ },
+ "8cd03aafd3da": {
+  "en": "Teams who want a polished deck fast and check every deck before it goes out",
+  "t": "想快速做出精美演示文稿，并且每份演示文稿发出前都会检查的团队"
+ },
+ "8cdfc8dd3f47": {
+  "en": "What Murf AI is",
+  "t": "Murf AI 是什么"
+ },
+ "8d1d9ae17e18": {
+  "en": "Polished slides with the facts right, but made-up prices and owners, and leftover template art.",
+  "t": "幻灯片精美，事实准确，但有编造的价格和负责人，还残留着模板图片。"
+ },
+ "8d8306c0bb7b": {
+  "en": "<strong>Time taken (one run):</strong> Gamma: about 4 minutes of waiting for 10 slides. Beautiful.ai: about 1 minute, after two quick multiple-choice questions, with the outline in about 10 seconds.",
+  "t": "<strong>耗时（单次运行）：</strong>Gamma：生成 10 页幻灯片大约等了 4 分钟。Beautiful.ai：在回答两个简单的选择题后大约 1 分钟，大纲大约 10 秒就出来了。"
+ },
+ "8d9cab83dd78": {
+  "en": "Best AI presentation makers for small teams | AI Stack Review",
+  "t": "适合小团队的最佳 AI 演示文稿工具 | AI Stack Review"
+ },
+ "8da8266ac780": {
+  "en": "Custom branding and styling on Pro; custom branded themes and shared asset library on Team; brand guardrails on Enterprise",
+  "t": "Pro 版可自定义品牌和样式；Team 版有自定义品牌主题和共享素材库；Enterprise 版有品牌规范管控"
+ },
+ "8db6bb9df707": {
+  "en": "<strong>Time taken (one run):</strong> About 3 minutes of waiting: an outline in about 40 seconds and a 9-slide deck in about two and a half minutes. We pasted the document's text into Gamma rather than uploading the file.",
+  "t": "<strong>耗时（单次运行）：</strong>大约等了 3 分钟：大约 40 秒出大纲，大约两分半钟生成 9 页的演示文稿。我们把文档的文本粘贴进 Gamma，而不是上传文件。"
+ },
+ "8dd0d1ef7b1f": {
+  "en": "Turn analytics on",
+  "t": "开启数据分析"
+ },
+ "8dd4324376fc": {
+  "en": "Placeholders for unknown prices, but made-up details and a mislabeled photo slip in.",
+  "t": "未知价格用占位符处理，但混入了编造的细节和一张标注错误的照片。"
+ },
+ "8e34dfbd29fc": {
+  "en": "5 personal avatars, branded video pages, interactive videos, custom fonts",
+  "t": "5 个个人数字人、品牌视频页面、互动视频、自定义字体"
+ },
+ "8e3c63d055e8": {
+  "en": "$19 a month, or $14 a month billed yearly ($168)",
+  "t": "每月 $19，按年付费为每月 $14（$168）"
+ },
+ "8f232960761b": {
+  "en": "<a href=\"/reviews/synthesia.html\">Synthesia review</a>",
+  "t": "<a href=\"/reviews/synthesia.html\">Synthesia 评测</a>"
+ },
+ "8f515a15a49b": {
+  "en": "Hands-on review of ElevenLabs AI voice: plans, credits, commercial rights and test results.",
+  "t": "ElevenLabs AI 语音亲手实测评测：套餐、积分、商用权和测试结果。"
+ },
+ "8fc26d42fa1a": {
+  "en": "Notable features",
+  "t": "主要功能"
+ },
+ "8fdc21866f68": {
+  "en": "The tasks",
+  "t": "测试任务"
+ },
+ "902bc8a4cbd5": {
+  "en": "Both were ready to publish with no re-generations. ElevenLabs started playing about 15 seconds after Generate, for a 3 minute 33 second read. Murf rendered 3 minutes of audio in about 20 seconds. Murf's new project opened in an \"Angry\" style, which we switched to Narration first.",
+  "t": "两款工具都无需重新生成就可以发布。ElevenLabs 在点击 Generate 后大约 15 秒开始播放，朗读时长 3 分 33 秒。Murf 大约用 20 秒渲染出 3 分钟的音频。Murf 的新项目默认打开的是“Angry”风格，我们先把它切换成了 Narration。"
+ },
+ "9109b3b308ad": {
+  "en": "If something could not be confirmed from an official source, it is marked for checking and is not published until it is verified or removed.",
+  "t": "如果某项信息无法通过官方来源确认，就会被标记为待核实，在核实或删除之前不会发布。"
+ },
+ "91473af1cd90": {
+  "en": "Beautiful.ai: trial only",
+  "t": "Beautiful.ai：只有试用"
+ },
+ "9181cab9a9b2": {
+  "en": "<strong>Our side-by-side of the two voice tools, with the same scripts and the same hard words.</strong>",
+  "t": "<strong>我们对这两款语音工具的并排对比，使用相同的脚本和相同的难词。</strong>"
+ },
+ "919519c2ce9a": {
+  "en": "Every tool gets the same three tasks for its category. We time each run, note what broke, and score six criteria with fixed weights. AI helps us research, draft and run the steps; the author judges every result. <a href=\"how-we-test.html\">Read the full method</a>.",
+  "t": "每款工具都要完成所属类别的同样三项任务。我们为每次运行计时，记录出错的地方，并按固定权重对六项标准评分。AI 帮助我们调研、起草和执行操作步骤；每个结果都由作者评判。<a href=\"how-we-test.html\">阅读完整方法</a>。"
+ },
+ "91a2d1db728a": {
+  "en": "About | AI Stack Review",
+  "t": "关于我们 | AI Stack Review"
+ },
+ "91fed35b2e2b": {
+  "en": "Each criterion is scored from 1 to 10. The weighted score is the sum of each score times its weight.",
+  "t": "每项标准按 1 到 10 分评分。加权得分是每项得分乘以其权重后的总和。"
+ },
+ "925410da573b": {
+  "en": "PowerPoint export",
+  "t": "PowerPoint 导出"
+ },
+ "9273ae93acb1": {
+  "en": "Synthesia watermark, no downloads",
+  "t": "带 Synthesia 水印，不能下载"
+ },
+ "929b3d50d63b": {
+  "en": "<strong>Time taken (one run):</strong> About a minute to paste the plan into the prompt box and pick the short length. The outline was ready in about 20 seconds, and the render took several minutes.",
+  "t": "<strong>耗时（单次运行）：</strong>把计划粘贴到提示框并选择短时长大约用了一分钟。大约 20 秒出大纲，渲染用了好几分钟。"
+ },
+ "92b8bcebd580": {
+  "en": "Premium image models, custom branding, API access, password protection, detailed analytics, custom domains for up to 10 multi-page sites",
+  "t": "高级图像模型、自定义品牌、API 访问、密码保护、详细数据分析，最多 10 个多页网站可用自定义域名"
+ },
+ "92b8d265679e": {
+  "en": "Gamma help center: how credits work: <a href=\"https://help.gamma.app/en/articles/7834324-how-do-credits-work-in-gamma\">https://help.gamma.app/en/articles/7834324-how-do-credits-work-in-gamma</a> (read December 13, 2026)",
+  "t": "Gamma 帮助中心：积分如何使用：<a href=\"https://help.gamma.app/en/articles/7834324-how-do-credits-work-in-gamma\">https://help.gamma.app/en/articles/7834324-how-do-credits-work-in-gamma</a>（读取于 2026 年 12 月 13 日）"
+ },
+ "92d22f5f0741": {
+  "en": "These are the three standard AI video tasks from <a href=\"../how-we-test.html\">our method</a>, plus the hard-words script we gave <a href=\"elevenlabs.html\">ElevenLabs</a>, <a href=\"murf.html\">Murf</a> and <a href=\"fliki.html\">Fliki</a>.",
+  "t": "以下是<a href=\"../how-we-test.html\">我们的方法</a>中的三项标准 AI 视频任务，外加我们给 <a href=\"elevenlabs.html\">ElevenLabs</a>、<a href=\"murf.html\">Murf</a> 和 <a href=\"fliki.html\">Fliki</a> 用过的难词脚本。"
+ },
+ "9334db609996": {
+  "en": "Test 1: Client pitch from a brief",
+  "t": "测试 1：根据需求说明制作客户推介"
+ },
+ "937395bace05": {
+  "en": "<a href=\"index.html\" aria-current=\"page\">Home</a>",
+  "t": "<a href=\"index.html\" aria-current=\"page\">首页</a>"
+ },
+ "937f7e2203a8": {
+  "en": "<strong>One person trying AI decks for the first time:</strong> Gamma. It's the most careful with facts, and the free credits cover a few real decks.",
+  "t": "<strong>个人第一次尝试用 AI 做演示文稿：</strong>选 Gamma。它对事实最谨慎，免费积分够做几份真正的演示文稿。"
+ },
+ "93c345235735": {
+  "en": "<strong>Credits used:</strong> A small share of the free allowance.",
+  "t": "<strong>消耗的积分：</strong>免费额度中的一小部分。"
+ },
+ "93d413825b6a": {
+  "en": "<strong>Own voice.</strong> Clone the author's own voice (never anyone else's) and read a 300-word script.",
+  "t": "<strong>你自己的声音。</strong>克隆作者本人的声音（绝不克隆其他任何人的声音），并朗读一段 300 词的脚本。"
+ },
+ "93f755e8099a": {
+  "en": "Up to 100",
+  "t": "最多 100 页"
+ },
+ "941dffc6e054": {
+  "en": "Our testing method: fixed tasks, measured time and a weighted scoring rubric.",
+  "t": "我们的测试方法：固定任务、计时测量和加权评分标准。"
+ },
+ "943d30f02b3a": {
+  "en": "Median active time per task, compared with doing the same task by hand.",
+  "t": "每项任务的操作时间中位数，与手动完成同样任务相比较。"
+ },
+ "947920285e32": {
+  "en": "Yes, with watermark and extra slide",
+  "t": "可以，带水印和额外幻灯片"
+ },
+ "947d4749b1d4": {
+  "en": "<strong>You already know you'll pay and want the best brand control:</strong> the Beautiful.ai trial, with a calendar reminder.",
+  "t": "<strong>你已经确定会付费，并且想要最好的品牌控制：</strong>试用 Beautiful.ai，并设好日历提醒。"
+ },
+ "953d401f72ba": {
+  "en": "<a class=\"btn btn-lg\" href=\"https://pitch.com/\" data-affiliate=\"pending\" rel=\"nofollow\">Try Pitch</a>",
+  "t": "<a class=\"btn btn-lg\" href=\"https://pitch.com/\" data-affiliate=\"pending\" rel=\"nofollow\">试用 Pitch</a>"
+ },
+ "957a9dc5ad60": {
+  "en": "<a href=\"reviews/pitch.html\">Pitch review</a>",
+  "t": "<a href=\"reviews/pitch.html\">Pitch 评测</a>"
+ },
+ "957bf8be5805": {
+  "en": "Free exports 720p MP4 with a watermark. 1080p and brand kits are on paid plans, which we haven't tested.",
+  "t": "免费版导出带水印的 720p MP4。1080p 和品牌套件在付费套餐中提供，我们还没有测试。"
+ },
+ "96072a4813cc": {
+  "en": "Do AI presentation makers make things up?",
+  "t": "AI 演示文稿工具会编造内容吗？"
+ },
+ "96589764524a": {
+  "en": "Pitch help center: paid plans: <a href=\"https://help.pitch.com/en/articles/9364636-pitch-s-paid-plans\">https://help.pitch.com/en/articles/9364636-pitch-s-paid-plans</a> (read December 23, 2026)",
+  "t": "Pitch 帮助中心：付费套餐：<a href=\"https://help.pitch.com/en/articles/9364636-pitch-s-paid-plans\">https://help.pitch.com/en/articles/9364636-pitch-s-paid-plans</a>（读取于 2026 年 12 月 23 日）"
+ },
+ "9724a575f13f": {
+  "en": "Credits, rollover and top-ups",
+  "t": "积分、结转和充值"
+ },
+ "97268380eebf": {
+  "en": "No download at all on Basic. Paid exports and brand kits haven't been tested yet.",
+  "t": "Basic 版完全不能下载。付费导出和品牌套件尚未测试。"
+ },
+ "9726b13c2378": {
+  "en": "Choose Gamma if you want a free way to start, you often turn documents into decks, and you'd rather the tool leave gaps than fill them with guesses. Choose Beautiful.ai if you want polished, on-brand slides quickly, you're ready to pay for Pro after the trial, and someone on the team checks every number before a deck goes out.",
+  "t": "如果你想免费起步、经常把文档转成演示文稿，并且宁愿让工具留下空白也不愿它用猜测填补，就选 Gamma。如果你想快速做出精美且符合品牌规范的幻灯片、愿意在试用期结束后为 Pro 版付费，而且团队里有人会在演示文稿发出前核实每个数字，就选 Beautiful.ai。"
+ },
+ "973b47bc288b": {
+  "en": "These are the three standard presentation tasks from <a href=\"../how-we-test.html\">our method</a>, run with a made-up client, Larkspur Home Services, a plumbing and HVAC company in Sacramento.",
+  "t": "以下是<a href=\"../how-we-test.html\">我们的方法</a>中的三项标准演示文稿任务，使用的是一个虚构客户 Larkspur Home Services（萨克拉门托的一家水管和暖通空调公司）。"
+ },
+ "9753f5654b86": {
+  "en": "Keep reading",
+  "t": "继续阅读"
+ },
+ "977f07c2fab4": {
+  "en": "PowerPoint import and export",
+  "t": "PowerPoint 导入和导出"
+ },
+ "97dce2a0a0f9": {
+  "en": "Creator: $29 a month, or $19 a month billed yearly; 24 hours of voice a year on yearly billing",
+  "t": "Creator：每月 $29，按年付费为每月 $19；按年付费每年 24 小时语音"
+ },
+ "97df7bb77c1a": {
+  "en": "Fliki pricing page: <a href=\"https://fliki.ai/pricing\">https://fliki.ai/pricing</a> (read December 25, 2026)",
+  "t": "Fliki 定价页面：<a href=\"https://fliki.ai/pricing\">https://fliki.ai/pricing</a>（读取于 2026 年 12 月 25 日）"
+ },
+ "989d36235f10": {
+  "en": "When this policy changes, the date at the top changes with it.",
+  "t": "本政策变更时，顶部的日期也会随之更新。"
+ },
+ "98c924357cfd": {
+  "en": "121k",
+  "t": "12.1 万"
+ },
+ "995f829304ac": {
+  "en": "Review: presentations",
+  "t": "评测：演示文稿"
+ },
+ "996275741efb": {
+  "en": "Can a team share a free plan?",
+  "t": "团队可以共享一个免费版吗？"
+ },
+ "99b39d89518f": {
+  "en": "Free AI voice generators we tested: what the free plans really give you",
+  "t": "我们实测的免费 AI 语音生成器：免费版到底能给你什么"
+ },
+ "99ce6d96fa04": {
+  "en": "192kbps audio, 44.1kHz PCM output via API",
+  "t": "通过 API 输出 192kbps 音频、44.1kHz PCM"
+ },
+ "99cf49956396": {
+  "en": "Affiliate disclosure | AI Stack Review",
+  "t": "联盟推广披露 | AI Stack Review"
+ },
+ "9a05f1dd7bba": {
+  "en": "What AI Stack Review collects, and what it doesn't. Last updated December 23, 2026.",
+  "t": "AI Stack Review 收集什么、不收集什么。最后更新于 2026 年 12 月 23 日。"
+ },
+ "9a1fc1731f62": {
+  "en": "Questions",
+  "t": "问题"
+ },
+ "9a59a32e3eca": {
+  "en": "Commercial use",
+  "t": "商用"
+ },
+ "9a81aa1602c0": {
+  "en": "Gamma is the safer pick for client decks. It left prices it didn't know as placeholders and exports to PowerPoint even on its Free plan. Pitch was much faster and handled fonts better, but it filled gaps with made-up prices and owners. Pick Pitch if your team presents from a shared link and checks every figure before a deck goes out.",
+  "t": "做客户演示文稿，Gamma 是更稳妥的选择。它把不知道的价格留作占位符，即使在免费版上也能导出 PowerPoint。Pitch 快得多，字体处理得也更好，但它用编造的价格和负责人来填补空白。如果你的团队通过共享链接演示，并且会在演示文稿发出前核实每个数字，就选 Pitch。"
+ },
+ "9a830c714bb2": {
+  "en": "Tool",
+  "t": "工具"
+ },
+ "9b07277a8eea": {
+  "en": "We may earn a commission if you buy through this link. It never changes our score. <a href=\"../disclosure.html\">How we make money</a>.",
+  "t": "如果你通过此链接购买，我们可能会获得佣金。这绝不会改变我们的评分。<a href=\"../disclosure.html\">我们如何盈利</a>。"
+ },
+ "9b4c571d9287": {
+  "en": "Head-to-head tests",
+  "t": "正面对比测试"
+ },
+ "9b775fc0c0ad": {
+  "en": "Every review and comparison has a short disclosure near the top, and every page links here in the footer. We place the disclosure before any affiliate link, not hidden at the bottom.",
+  "t": "每篇评测和对比的顶部附近都有一段简短的披露声明，每个页面的页脚都有指向这里的链接。我们把披露声明放在所有联盟推广链接之前，而不是藏在页面底部。"
+ },
+ "9b778dacc504": {
+  "en": "The price you pay is the same whether or not you use our link.",
+  "t": "无论你是否使用我们的链接，你支付的价格都一样。"
+ },
+ "9b82f3253f8a": {
+  "en": "<a href=\"/blog/\">Blog</a>",
+  "t": "<a href=\"/blog/\">博客</a>"
+ },
+ "9bad638fd824": {
+  "en": "3. Beautiful.ai: the best brand control, with a big catch",
+  "t": "3. Beautiful.ai：品牌控制最好，但有一个大问题"
+ },
+ "9bd798cebd51": {
+  "en": "Not listed on the pricing page",
+  "t": "定价页面未列出"
+ },
+ "9c23f04c65fd": {
+  "en": "How much speech do the free plans give you?",
+  "t": "免费版能给你多少语音时长？"
+ },
+ "9c4e5d4e7055": {
+  "en": "<span class=\"score-num\">6.8</span><span class=\"score-of\">out of 10</span>",
+  "t": "<span class=\"score-num\">6.8</span><span class=\"score-of\">满分 10 分</span>"
+ },
+ "9c805a395ff7": {
+  "en": "600k",
+  "t": "60 万"
+ },
+ "9caffdc20b90": {
+  "en": "X vs Y: voice and audio",
+  "t": "X 与 Y 对比：语音与音频"
+ },
+ "9ce41b82f9a9": {
+  "en": "Why (author notes)",
+  "t": "理由（作者备注）"
+ },
+ "9ceb0f2d71c8": {
+  "en": "Purchased credits do not expire while you are on a paid plan and do not count toward the rollover cap.",
+  "t": "只要你在付费套餐上，购买的积分就不会过期，也不计入结转上限。"
+ },
+ "9d102d14e49a": {
+  "en": "<strong>Time taken (one run):</strong> About 65 seconds for a 9-slide deck, after we re-saved the document as a PDF.",
+  "t": "<strong>耗时（单次运行）：</strong>我们把文档另存为 PDF 后，生成一份 9 页的演示文稿大约用了 65 秒。"
+ },
+ "9d5c1f63ead1": {
+  "en": "Unlimited AI on Pro (trial)",
+  "t": "Pro 版（试用）AI 不限量"
+ },
+ "9e0b6eb4fcc3": {
+  "en": "<a class=\"btn\" href=\"https://www.beautiful.ai/\" data-affiliate=\"pending\" rel=\"nofollow\">Start a Beautiful.ai trial</a>",
+  "t": "<a class=\"btn\" href=\"https://www.beautiful.ai/\" data-affiliate=\"pending\" rel=\"nofollow\">开始 Beautiful.ai 试用</a>"
+ },
+ "9e3a83876d7f": {
+  "en": "Not tested yet",
+  "t": "尚未测试"
+ },
+ "9e7d86806638": {
+  "en": "<a class=\"btn\" href=\"https://gamma.app/\" data-affiliate=\"pending\" rel=\"nofollow\">Try Gamma</a> <a class=\"btn\" href=\"https://www.beautiful.ai/\" data-affiliate=\"pending\" rel=\"nofollow\">Try Beautiful.ai</a>",
+  "t": "<a class=\"btn\" href=\"https://gamma.app/\" data-affiliate=\"pending\" rel=\"nofollow\">试用 Gamma</a> <a class=\"btn\" href=\"https://www.beautiful.ai/\" data-affiliate=\"pending\" rel=\"nofollow\">试用 Beautiful.ai</a>"
+ },
+ "9e94fa40cdb7": {
+  "en": "Export and integration",
+  "t": "导出与集成"
+ },
+ "9f15a7e4a45a": {
+  "en": "<strong>What broke or needed fixing:</strong> Pitch refused the Word file, so we exported it to PDF first. From the PDF it kept every number: the growth from 22 to 30 technicians, 2.6 against 1.1 jobs a year, 9% against 34% cancellations, the quarterly hires, the Roseville drive times and the $610,000 budget, which it turned into a chart. It made up an owner for each next step (\"Operations\", \"Hiring\", \"Sales\"), mixed good news and an invented \"mitigation\" into the Risks slide, and named the deck \"20\".",
+  "t": "<strong>出错或需要修正的地方：</strong>Pitch 拒绝了 Word 文件，所以我们先把它导出为 PDF。根据 PDF，它保留了每一个数字：技术人员从 22 名增加到 30 名、每年 2.6 次对比 1.1 次上门、9% 对比 34% 的取消率、各季度招聘人数、到 Roseville 的车程，以及 $610,000 的预算，它还把预算做成了一张图表。它为每个后续步骤编造了负责人（“Operations”“Hiring”“Sales”），在风险页中混入了利好消息和一条虚构的“mitigation”（缓解措施），还把演示文稿命名为“20”。"
+ },
+ "9f651f71c725": {
+  "en": "400 credits at signup, no refresh, no card",
+  "t": "注册时送 400 积分，不刷新，无需绑卡"
+ },
+ "9fe2e6f54e7b": {
+  "en": "<strong>Hard words.</strong> Read a script with 10 brand names, acronyms and numbers. Count mispronunciations and time spent fixing them.",
+  "t": "<strong>难词。</strong>朗读一段包含 10 个品牌名、缩写和数字的脚本。统计读错的次数和修正所花的时间。"
+ },
+ "a0277af7aca1": {
+  "en": "<strong>Brand and export.</strong> Apply a client's colors, fonts and logo, then export to PowerPoint and PDF. Open the export in PowerPoint or Google Slides and count slides that need layout fixes.",
+  "t": "<strong>品牌与导出。</strong>套用客户的配色、字体和标志，然后导出为 PowerPoint 和 PDF。在 PowerPoint 或 Google Slides 中打开导出文件，统计需要修正版式的幻灯片数量。"
+ },
+ "a056505b1f6a": {
+  "en": "Stock-voice narration with fine pronunciation control. Minute-based plans from Free to Enterprise.",
+  "t": "预置声音旁白，发音控制精细。按分钟计费的套餐，从免费版到 Enterprise。"
+ },
+ "a06f8689385b": {
+  "en": "Buy Creator if you want clean stock-voice narration for client videos, courses or explainers and you like fine control over pronunciation. Skip it if you need your own cloned voice or want to download audio for free. ElevenLabs does both on cheaper plans; see <a href=\"../compare/murf-vs-elevenlabs.html\">Murf vs ElevenLabs</a>.",
+  "t": "如果你想为客户视频、课程或讲解视频制作干净的预置声音旁白，并且喜欢精细控制发音，就买 Creator。如果你需要克隆自己的声音，或者想免费下载音频，就跳过它。ElevenLabs 用更便宜的套餐就能做到这两点；请看<a href=\"../compare/murf-vs-elevenlabs.html\">Murf 与 ElevenLabs 对比</a>。"
+ },
+ "a0873b9f8754": {
+  "en": "<a href=\"/reviews/murf.html\">Murf AI review</a>",
+  "t": "<a href=\"/reviews/murf.html\">Murf AI 评测</a>"
+ },
+ "a0d4fc580866": {
+  "en": "<strong>Brand and export.</strong> Apply a client's colors and logo, add captions, then export MP4 at 1080p plus a caption file. Open both outside the tool and count fixes needed.",
+  "t": "<strong>品牌与导出。</strong>套用客户的配色和标志，添加字幕，然后导出 1080p 的 MP4 和字幕文件。在工具之外打开两个文件，统计需要修正的地方。"
+ },
+ "a10bad840ed1": {
+  "en": "By <a href=\"/about.html\">Michael Jordan</a> &middot; <time datetime=\"2026-12-23\">December 23, 2026</time>",
+  "t": "作者：<a href=\"/about.html\">Michael Jordan</a> &middot; <time datetime=\"2026-12-23\">2026 年 12 月 23 日</time>"
+ },
+ "a13ae2c8fd4d": {
+  "en": "Importing a document",
+  "t": "导入文档"
+ },
+ "a1ec4f2342bd": {
+  "en": "$220 a year",
+  "t": "每年 $220"
+ },
+ "a209f8d8e178": {
+  "en": "AI Stack Review blog: AI tools for small teams, tested",
+  "t": "AI Stack Review 博客：为小团队实测的 AI 工具"
+ },
+ "a27b9b1a4182": {
+  "en": "Billed yearly",
+  "t": "按年付费"
+ },
+ "a29f0256272e": {
+  "en": "Scale",
+  "t": "Scale"
+ },
+ "a2ad067b8210": {
+  "en": "Gamma gives 400 AI credits when you sign up, with no time limit and no card. Those credits don't refresh. AI actions like generating slides spend them, while manual edits, theme changes and exports don't.",
+  "t": "注册 Gamma 时会获得 400 个 AI 积分，没有时间限制，也无需绑卡。这些积分不会刷新。生成幻灯片等 AI 操作会消耗积分，而手动编辑、更换主题和导出则不会。"
+ },
+ "a337bb15e7a6": {
+  "en": "Advanced text, image and video models, custom fonts, custom domains for up to 100 multi-page sites, early access to new features",
+  "t": "高级文本、图像和视频模型、自定义字体，最多 100 个多页网站可用自定义域名，抢先体验新功能"
+ },
+ "a34586cdaa55": {
+  "en": "Roundups, how-tos and buying advice on AI tools for small teams and consultants, built only on tools we have tested hands-on.",
+  "t": "面向小团队和顾问的 AI 工具盘点、操作指南和购买建议，只基于我们亲手实测过的工具。"
+ },
+ "a46c1e99076a": {
+  "en": "Comparison: AI video",
+  "t": "对比：AI 视频"
+ },
+ "a47e8fd68665": {
+  "en": "3 voice clones, 3 brand kits, API access",
+  "t": "3 个克隆声音、3 个品牌套件、API 访问"
+ },
+ "a4854deee305": {
+  "en": "Pricing checked on December 23, 2026.",
+  "t": "价格核实于 2026 年 12 月 23 日。"
+ },
+ "a4b902ad7fa5": {
+  "en": "Yes, with the badge on each slide",
+  "t": "可以，每页都带标识"
+ },
+ "a4e2b576e899": {
+  "en": "Murf vs ElevenLabs: which AI voice tool fits a small team?",
+  "t": "Murf 与 ElevenLabs：哪款 AI 语音工具适合小团队？"
+ },
+ "a5199c408742": {
+  "en": "Free AI voice generators tested: what you get | AI Stack Review",
+  "t": "免费 AI 语音生成器实测：能得到什么 | AI Stack Review"
+ },
+ "a524ccd09a25": {
+  "en": "<strong>What broke or needed fixing:</strong> The miss the author flagged was \"SOC 2\", which the avatar read as just \"SOC\". It read the date correctly as January 15th, 2027, which Fliki got wrong. The bigger issue was the delivery: to the author, the voice sounded clearly AI, and the avatar didn't look natural.",
+  "t": "<strong>出错或需要修正的地方：</strong>作者指出的读错之处是“SOC 2”，数字人只读成了“SOC”。它把日期正确地读作 January 15th, 2027，这一点 Fliki 读错了。更大的问题是语音表现：在作者听来，声音明显是 AI，数字人看起来也不自然。"
+ },
+ "a590c9043fb5": {
+  "en": "<strong>What broke or needed fixing:</strong> Both got every fact from the brief right. Gamma left prices as placeholders and added smaller invented details, such as a founding year. Beautiful.ai added a \"Value Comparison\" slide with made-up prices ($1,200 against $1,500 a month, $28,800 over 24 months, 20 to 27% savings) that contradict the brief's 12% figure. It also added tier perks and services the brief never mentioned, and its AI photos put an invented Larkspur logo on technicians' caps.",
+  "t": "<strong>出错或需要修正的地方：</strong>两者都准确呈现了需求中的每一条事实。Gamma 把价格留作占位符，并添加了较小的虚构细节，比如成立年份。Beautiful.ai 添加了一张“Value Comparison”幻灯片，上面是编造的价格（每月 $1,200 对比 $1,500，24 个月 $28,800，节省 20% 到 27%），与需求中 12% 的数字相矛盾。它还添加了需求中从未提到的会员等级权益和服务，它的 AI 照片还在技术人员的帽子上放了一个虚构的 Larkspur 标志。"
+ },
+ "a5f2a7ebeab4": {
+  "en": "3 credits a month, 720p export with a watermark, no commercial rights",
+  "t": "每月 3 积分，导出 720p 带水印，无商用权"
+ },
+ "a624cbed77c1": {
+  "en": "We tested three tools with the same inputs: a brief and a brand for a made-up client, Larkspur Home Services, a plumbing and HVAC company in Sacramento. Each test ran once, on a real account, following our <a href=\"/how-we-test.html\">testing method</a>.",
+  "t": "我们用相同的输入测试了三款工具：为一个虚构客户 Larkspur Home Services（萨克拉门托的一家水管和暖通空调公司）准备的需求说明和品牌素材。每项测试都在真实账号上运行一次，遵循我们的<a href=\"/how-we-test.html\">测试方法</a>。"
+ },
+ "a62ec99ca266": {
+  "en": "<strong>Client pitch from a brief.</strong> Turn a one-paragraph client brief into a 10-slide pitch deck.",
+  "t": "<strong>根据需求说明制作客户推介。</strong>把一段话的客户需求变成一份 10 页的推介演示文稿。"
+ },
+ "a6912e6e149e": {
+  "en": "Screenshots are our own. We do not use vendor marketing images as test evidence.",
+  "t": "截图均由我们自己截取。我们不使用厂商的营销图片作为测试证据。"
+ },
+ "a69454afb18c": {
+  "en": "Speech included",
+  "t": "包含的语音时长"
+ },
+ "a6c2d09a48fe": {
+  "en": "Pitch",
+  "t": "Pitch"
+ },
+ "a6c618b8600e": {
+  "en": "Clear meter and no card for Free, but no commercial rights on Free and \"no training on your data\" only on Enterprise.",
+  "t": "计量清晰，免费版无需绑卡，但免费版没有商用权，“不用你的数据训练模型”也只限 Enterprise。"
+ },
+ "a6f151883b73": {
+  "en": "10 minutes",
+  "t": "10 分钟"
+ },
+ "a777c7eb5c32": {
+  "en": "PDF export on Free",
+  "t": "免费版 PDF 导出"
+ },
+ "a791b92e0b89": {
+  "en": "Tested December 24 and 25, 2026, on each tool's free plan.",
+  "t": "测试于 2026 年 12 月 24 日和 25 日进行，均使用各工具的免费版。"
+ },
+ "a85c30ee78ab": {
+  "en": "Gamma plans as of December 22, 2026 (US dollars)",
+  "t": "截至 2026 年 12 月 22 日的 Gamma 套餐（美元）"
+ },
+ "a862c2b21b5e": {
+  "en": "Downloads",
+  "t": "下载"
+ },
+ "a871873751d0": {
+  "en": "7.5 out of 10",
+  "t": "7.5 分（满分 10 分）"
+ },
+ "a87a48da60ac": {
+  "en": "Websites",
+  "t": "网站"
+ },
+ "a9039cd24940": {
+  "en": "Last tested: December 21, 2026, on the Free plan.",
+  "t": "最近测试：2026 年 12 月 21 日，使用免费版。"
+ },
+ "a906603ebe7e": {
+  "en": "<a href=\"/reviews/pitch.html\">Pitch review</a>",
+  "t": "<a href=\"/reviews/pitch.html\">Pitch 评测</a>"
+ },
+ "a9440cfda57b": {
+  "en": "Narration usable as is, and the voice clone passed as the author.",
+  "t": "旁白可以直接使用，克隆声音也能以假乱真。"
+ },
+ "a96d1333a7c8": {
+  "en": "4,000 per month",
+  "t": "每月 4,000 个"
+ },
+ "a9a6815e54ae": {
+  "en": "Other categories",
+  "t": "其他类别"
+ },
+ "aa2c96dacf00": {
+  "en": "Basic",
+  "t": "Basic"
+ },
+ "ab23193afbbf": {
+  "en": "Entry paid plan",
+  "t": "入门付费套餐"
+ },
+ "ab2c2452e1ba": {
+  "en": "<a href=\"reviews/elevenlabs.html\">ElevenLabs review</a>",
+  "t": "<a href=\"reviews/elevenlabs.html\">ElevenLabs 评测</a>"
+ },
+ "ab5544041c38": {
+  "en": "<strong>Credits or minutes used:</strong> Gamma: 158 of 400 Free credits. Beautiful.ai: no credits to count, because Pro lists unlimited AI generation.",
+  "t": "<strong>消耗的积分或时长：</strong>Gamma：用掉 400 个免费积分中的 158 个。Beautiful.ai：无积分可计，因为 Pro 版标注 AI 生成不限量。"
+ },
+ "ab59df330d3c": {
+  "en": "Gamma vs Pitch, from each vendor's own pages, December 22 and 23, 2026",
+  "t": "Gamma 与 Pitch 对比，信息来自各厂商自己的页面，2026 年 12 月 22 日和 23 日"
+ },
+ "ab809b02e719": {
+  "en": "Analytics is off for this browser.",
+  "t": "此浏览器已关闭数据分析。"
+ },
+ "ab902ab4bab4": {
+  "en": "ElevenLabs gives you 10,000 credits a month on Free, and they reset monthly. On the website with its Eleven v4 model, each character of text used one credit in our test. Our 500-word narration script used 2,740 credits and came out at 3 minutes 33 seconds, so a free month covers a few short scripts.",
+  "t": "ElevenLabs 免费版每月提供 10,000 个积分，每月重置。在我们的测试中，在网站上使用 Eleven v4 模型时，每个文本字符消耗一个积分。我们 500 词的旁白脚本用掉了 2,740 个积分，生成的音频时长 3 分 33 秒，所以一个月的免费额度够几段短脚本使用。"
+ },
+ "ab9ea404121e": {
+  "en": "10 minutes a month, watermark, no downloads",
+  "t": "每月 10 分钟，带水印，不能下载"
+ },
+ "abbd27adef17": {
+  "en": "We ran the same client brief through Gamma, Pitch and Beautiful.ai. Which AI presentation maker a small team should pick, and what each one got wrong.",
+  "t": "我们用同一份客户需求测试了 Gamma、Pitch 和 Beautiful.ai。小团队该选哪款 AI 演示文稿工具，每款又在哪里出了错。"
+ },
+ "acd37e70625d": {
+  "en": "ElevenLabs is the better pick for most small teams. Both read our 500-word script well enough to publish on the first try, but ElevenLabs clones your own voice from $6 a month, and its cheapest plan for client work costs less. Murf has no voice cloning outside Enterprise and no downloads on Free. Pick Murf if you only need stock voices and want the easiest way to fix how individual words are said.",
+  "t": "对大多数小团队来说，ElevenLabs 是更好的选择。两款工具第一次就把我们 500 词的脚本读到了可以发布的水平，但 ElevenLabs 每月 $6 起就能克隆你自己的声音，而且它用于客户项目的最便宜套餐价格更低。Murf 除 Enterprise 外没有声音克隆，免费版也不能下载。如果你只需要预置声音，并且想用最简单的方式修正个别词的读法，就选 Murf。"
+ },
+ "ad2ecdcb9ef0": {
+  "en": "400 credits at signup with no time limit and no credit card required. Free credits do not refresh.",
+  "t": "注册时送 400 积分，没有时间限制，无需信用卡。免费积分不会刷新。"
+ },
+ "ad41929a7d27": {
+  "en": "<a href=\"/reviews/gamma.html\">Gamma</a>",
+  "t": "<a href=\"/reviews/gamma.html\">Gamma</a>"
+ },
+ "ada6cf5516dc": {
+  "en": "Free to try. Plus is $12 a month, or $9 a month billed yearly.",
+  "t": "可免费试用。Plus 版每月 $12，按年付费为每月 $9。"
+ },
+ "ae20c716b085": {
+  "en": "Murf AI review 2026: tested hands-on, 7.4/10 | AI Stack Review",
+  "t": "Murf AI 评测 2026：亲手实测，7.4/10 | AI Stack Review"
+ },
+ "ae2f98a099fe": {
+  "en": "Plan",
+  "t": "套餐"
+ },
+ "ae7a37906bf1": {
+  "en": "Weighted score: 7.2 / 10",
+  "t": "加权得分：7.2 / 10"
+ },
+ "b10da9d46d70": {
+  "en": "Subscriptions are per user. Each extra workspace member is billed at the same rate.",
+  "t": "订阅按用户计费。每增加一名工作区成员，都按相同费率计费。"
+ },
+ "b18e00a22f39": {
+  "en": "Up to 5 members",
+  "t": "最多 5 名成员"
+ },
+ "b2155570fa2e": {
+  "en": "Free plan: 400 credits at signup, no refresh, no card required, up to 10 slides per prompt",
+  "t": "免费版：注册时送 400 积分，不刷新，无需绑卡，每次提示最多 10 页幻灯片"
+ },
+ "b2a82ee02f46": {
+  "en": "Gamma vs Pitch: which AI presentation tool fits a small team?",
+  "t": "Gamma 与 Pitch：哪款 AI 演示文稿工具适合小团队？"
+ },
+ "b2b3a2dc6142": {
+  "en": "Fliki's voice is the most natural we've heard on this site so far. It read 9 of our 10 hard words correctly, and it turned a 150-word script into a captioned video in about two and a half minutes. The weak spot is summarizing: when we gave it a business plan, it kept the key numbers but dropped the risks and the quarterly table, and it opened with a claim the plan never made. Check every fact before you post. Free is enough to try it, but client work needs Standard at $28 a month for 1080p, no watermark and commercial rights.",
+  "t": "Fliki 的声音是本站目前听过的最自然的。我们的 10 个难词它读对了 9 个，它还用大约两分半钟把一段 150 词的脚本变成了带字幕的视频。它的弱点是总结：我们给它一份商业计划时，它保留了关键数字，但删掉了风险和季度表格，而且开头是一个计划中从未提出的说法。发布前请核实每一条事实。免费版足够试用，但客户项目需要每月 $28 的 Standard，才能获得 1080p、无水印和商用权。"
+ },
+ "b35da63e1225": {
+  "en": "<a class=\"btn\" href=\"https://murf.ai/\" data-affiliate=\"pending\" rel=\"nofollow\">Try Murf AI</a>",
+  "t": "<a class=\"btn\" href=\"https://murf.ai/\" data-affiliate=\"pending\" rel=\"nofollow\">试用 Murf AI</a>"
+ },
+ "b39d26638ce0": {
+  "en": "Test 1: Narration",
+  "t": "测试 1：旁白"
+ },
+ "b3b0ae131ce9": {
+  "en": "<strong>9 to 10:</strong> best we have tested; little or no fixing needed.",
+  "t": "<strong>9 到 10 分：</strong>我们测试过的最佳水平；几乎不需要修正。"
+ },
+ "b3bb88a840b8": {
+  "en": "Prices and plan limits change often. We list what each vendor's own pricing page said on the date shown, and re-check when we re-test.",
+  "t": "价格和套餐限制经常变化。我们列出的是各厂商自己的定价页面在所示日期的内容，并会在重新测试时再次核实。"
+ },
+ "b3ca373b023b": {
+  "en": "Viewer analytics on Pro; viewer and slide analytics on Team",
+  "t": "Pro 版提供观看者分析；Team 版提供观看者和幻灯片分析"
+ },
+ "b3fddb342ce3": {
+  "en": "Gamma vs Pitch for small teams: free plans, AI credits, PowerPoint export and the same three presentation tests.",
+  "t": "面向小团队的 Gamma 与 Pitch 对比：免费版、AI 积分、PowerPoint 导出，以及同样的三项演示文稿测试。"
+ },
+ "b43bd4d8400a": {
+  "en": "<strong>Document to deck.</strong> Convert an existing two-page document into a presentation.",
+  "t": "<strong>把文档转成演示文稿。</strong>把一份现成的两页文档转换成演示文稿。"
+ },
+ "b4a8cc0a17e8": {
+  "en": "Brand kits are a paid feature.",
+  "t": "品牌套件是付费功能。"
+ },
+ "b4ab89023f34": {
+  "en": "Branding removal from Plus; custom branding from Pro; custom fonts on Ultra",
+  "t": "Plus 起可去除品牌标识；Pro 起可自定义品牌；Ultra 可使用自定义字体"
+ },
+ "b4afff317fb1": {
+  "en": "Enterprise",
+  "t": "Enterprise"
+ },
+ "b5740cb6c896": {
+  "en": "<a href=\"how-we-test.html\">How we test</a>",
+  "t": "<a href=\"how-we-test.html\">测试方法</a>"
+ },
+ "b58ccdeaf48f": {
+  "en": "Gamma help center: Gamma pricing: <a href=\"https://help.gamma.app/en/articles/8077107-gamma-pricing\">https://help.gamma.app/en/articles/8077107-gamma-pricing</a> (read December 13, 2026)",
+  "t": "Gamma 帮助中心：Gamma 定价：<a href=\"https://help.gamma.app/en/articles/8077107-gamma-pricing\">https://help.gamma.app/en/articles/8077107-gamma-pricing</a>（读取于 2026 年 12 月 13 日）"
+ },
+ "b5ad2789526c": {
+  "en": "<a href=\"privacy.html\">Privacy</a>",
+  "t": "<a href=\"privacy.html\">隐私政策</a>"
+ },
+ "b68c4ebfa173": {
+  "en": "The site is written for adults and does not knowingly collect personal information from children.",
+  "t": "本站面向成年人编写，不会在知情的情况下收集儿童的个人信息。"
+ },
+ "b6c804839607": {
+  "en": "Pricing checked on December 13, 21 and 23, 2026.",
+  "t": "价格核实于 2026 年 12 月 13 日、21 日和 23 日。"
+ },
+ "b6f3914956f5": {
+  "en": "X vs Y: presentations",
+  "t": "X 与 Y 对比：演示文稿"
+ },
+ "b78ebb44dfd7": {
+  "en": "6M",
+  "t": "600 万"
+ },
+ "b79cdd88f865": {
+  "en": "<strong>Time taken (one run):</strong> The 28-second clip started playing about 10 seconds after Generate.",
+  "t": "<strong>耗时（单次运行）：</strong>这段 28 秒的音频在点击 Generate 大约 10 秒后开始播放。"
+ },
+ "b83c60568423": {
+  "en": "Hands-on review of Gamma, the AI presentation tool: plans, credits, limits and test results.",
+  "t": "AI 演示文稿工具 Gamma 亲手实测评测：套餐、积分、限制和测试结果。"
+ },
+ "b858cec82e24": {
+  "en": "Comparison: presentations",
+  "t": "对比：演示文稿"
+ },
+ "b8617479a30c": {
+  "en": "<strong>You want to hear how your script sounds:</strong> either one. Murf's pronunciation fixes make it the nicer place to test tricky words.",
+  "t": "<strong>你想听听脚本读出来是什么效果：</strong>哪款都行。Murf 的发音修正功能让它更适合测试难读的词。"
+ },
+ "b869cf1256a1": {
+  "en": "Removes the \"Made with Gamma\" badge on shared and exported content; basic and advanced image models",
+  "t": "去除分享和导出内容上的“Made with Gamma”标识；基础和高级图像模型"
+ },
+ "b8bef37b7153": {
+  "en": "Unlimited",
+  "t": "不限"
+ },
+ "b95493c1241f": {
+  "en": "PDF and PowerPoint came through intact, with the badge on Free and fonts only partly matched.",
+  "t": "PDF 和 PowerPoint 内容完整，免费版带标识，字体只部分匹配。"
+ },
+ "b966231dc69a": {
+  "en": "Beautiful.ai lists no free plan. It offers a 14-day free trial of Pro or Team that needs a credit card and charges automatically if you don't cancel, so set a reminder before you start. Students with a valid .edu email get a year free, per its pricing page.",
+  "t": "Beautiful.ai 没有列出免费版。它提供 Pro 版或 Team 版的 14 天免费试用，需要绑定信用卡，如果你不取消就会自动扣费，所以开始前请设个提醒。根据其定价页面，持有有效 .edu 邮箱的学生可免费使用一年。"
+ },
+ "b96bb013effc": {
+  "en": "<strong>You want your own voice cloned:</strong> ElevenLabs Starter. Murf keeps cloning for Enterprise.",
+  "t": "<strong>你想克隆自己的声音：</strong>选 ElevenLabs Starter。Murf 的声音克隆仅限 Enterprise。"
+ },
+ "b97ebf69fe3b": {
+  "en": "$22 (promo: $11 first month)",
+  "t": "$22（优惠：首月 $11）"
+ },
+ "b9bd122981ca": {
+  "en": "If you cancel, plan credits reset to the Free allotment of 400. Purchased credits remain for one year.",
+  "t": "如果你取消订阅，套餐积分会重置为免费版的 400 个。购买的积分保留一年。"
+ },
+ "b9d9f722222b": {
+  "en": "<a class=\"btn\" href=\"/reviews/pitch.html\">Read the full Pitch review</a>",
+  "t": "<a class=\"btn\" href=\"/reviews/pitch.html\">阅读完整 Pitch 评测</a>"
+ },
+ "baa64d1c5c00": {
+  "en": "Up to 5",
+  "t": "最多 5 名"
+ },
+ "bab8692ca7ed": {
+  "en": "Each criterion is scored 1 to 10 under <a href=\"../how-we-test.html\">our method</a>. A criterion stays blank until it has been tested, and the weighted score only shows once every criterion has a score.",
+  "t": "按照<a href=\"../how-we-test.html\">我们的方法</a>，每项标准按 1 到 10 分评分。一项标准在测试之前保持空白，只有每项标准都有分数后才会显示加权得分。"
+ },
+ "bbda53b49038": {
+  "en": "Free plan",
+  "t": "免费版"
+ },
+ "bc17c1f0179a": {
+  "en": "Video",
+  "t": "视频"
+ },
+ "bcdfbe14803b": {
+  "en": "400 credits at signup, no monthly refresh; can hold up to 2,000",
+  "t": "注册时送 400 积分，每月不刷新；最多可持有 2,000 个"
+ },
+ "bcea184b126e": {
+  "en": "$40 per seat a month, billed yearly ($480 per seat)",
+  "t": "每席位每月 $40，按年付费（每席位 $480）"
+ },
+ "bd1f395a6c13": {
+  "en": "About AI Stack Review",
+  "t": "关于 AI Stack Review"
+ },
+ "bd4328add75f": {
+  "en": "Test 1: Same brief, both tools",
+  "t": "测试 1：同一份需求，两款工具"
+ },
+ "bdd071a51418": {
+  "en": "<strong>Document to video.</strong> Turn a two-page operations plan into a 60 to 90 second summary video. Check whether the headings, numbers and hiring table came through correctly, and whether anything was dropped or made up.",
+  "t": "<strong>把文档转成视频。</strong>把一份两页的运营计划变成一段 60 到 90 秒的摘要视频。检查标题、数字和招聘表格是否准确呈现，以及是否有内容被删掉或编造。"
+ },
+ "be2f64200fcd": {
+  "en": "Narration you can publish on the first try, and cloning your own voice",
+  "t": "第一次就能发布的旁白，以及克隆你自己的声音"
+ },
+ "be5feafeb513": {
+  "en": "Score (1-10)",
+  "t": "得分（1-10）"
+ },
+ "be9e6f147090": {
+  "en": "Mostly stock clips and AI images",
+  "t": "主要是素材片段和 AI 图片"
+ },
+ "bea954806083": {
+  "en": "<a href=\"disclosure.html\">Disclosure</a>",
+  "t": "<a href=\"disclosure.html\">披露声明</a>"
+ },
+ "bf17feb77858": {
+  "en": "10 workspace seats, 10 Professional Voice Clones, low-latency TTS from 5 cents a minute",
+  "t": "10 个工作区席位、10 个专业克隆声音、低延迟 TTS 每分钟 5 美分起"
+ },
+ "bf2a1a439619": {
+  "en": "Time saved",
+  "t": "节省的时间"
+ },
+ "bf3eff5eaf5c": {
+  "en": "10k credits a month (about 10 minutes), no commercial license, credit required if you publish",
+  "t": "每月 1 万积分（约 10 分钟），无商业许可，发布时须注明出处"
+ },
+ "bf69ff9abfd9": {
+  "en": "The Export window lists MP3, WAV, FLAC and other formats, but on Free it shows an upgrade box instead of a download button.",
+  "t": "Export 窗口列出了 MP3、WAV、FLAC 等格式，但在免费版上显示的是升级提示框，而不是下载按钮。"
+ },
+ "bfac50d6424b": {
+  "en": "Credits",
+  "t": "积分"
+ },
+ "c10c8ab4d33d": {
+  "en": "Free for up to 5 members. Plus is $15 a month, or $13 a month paid yearly.",
+  "t": "最多 5 名成员免费。Plus 版每月 $15，按年付费为每月 $13。"
+ },
+ "c12e11ad1a3a": {
+  "en": "Credits per month",
+  "t": "每月积分"
+ },
+ "c137e8ec7be9": {
+  "en": "Gamma vs Beautiful.ai for small teams: pricing models, free options, export and branding compared.",
+  "t": "面向小团队的 Gamma 与 Beautiful.ai 对比：定价模式、免费方案、导出和品牌功能一一比较。"
+ },
+ "c14ca19c243e": {
+  "en": "Last tested: December 23, 2026, on the Free plan.",
+  "t": "最近测试：2026 年 12 月 23 日，使用免费版。"
+ },
+ "c1c1a3f9e1fa": {
+  "en": "Full review: <a href=\"../reviews/gamma.html\">Gamma review</a>. A full Beautiful.ai review is on our list.",
+  "t": "完整评测：<a href=\"../reviews/gamma.html\">Gamma 评测</a>。Beautiful.ai 的完整评测已在我们的计划中。"
+ },
+ "c1cb8de0ee45": {
+  "en": "720p, up to 5 minutes, Fliki watermark",
+  "t": "720p，最长 5 分钟，带 Fliki 水印"
+ },
+ "c205d683e2f0": {
+  "en": "Its script check missed a wrong figure, and every free video carries a Synthesia logo.",
+  "t": "它的脚本检查漏掉了一个错误数字，而且每个免费视频都带有 Synthesia 标志。"
+ },
+ "c2236c90207a": {
+  "en": "Pitch review: AI presentations with a generous free plan",
+  "t": "Pitch 评测：免费版很大方的 AI 演示文稿工具"
+ },
+ "c2966b7b4f35": {
+  "en": "ElevenLabs self-serve plans as of December 13, 2026 (US dollars as shown on the pricing page)",
+  "t": "截至 2026 年 12 月 13 日的 ElevenLabs 自助套餐（以定价页面显示的美元计）"
+ },
+ "c31c0ca02a50": {
+  "en": "No commercial license: ElevenLabs says the free plan \"cannot be used for any commercial purpose.\"",
+  "t": "无商业许可：ElevenLabs 表示免费版“不得用于任何商业目的”。"
+ },
+ "c324cf791798": {
+  "en": "Up to 10 slides per prompt, and 50k input tokens for the first generation.",
+  "t": "每次提示最多 10 页幻灯片，首次生成的输入上限为 5 万 token。"
+ },
+ "c36480d55783": {
+  "en": "<a class=\"btn btn-lg\" href=\"https://elevenlabs.io/\" data-affiliate=\"pending\" rel=\"nofollow\">Try ElevenLabs</a>",
+  "t": "<a class=\"btn btn-lg\" href=\"https://elevenlabs.io/\" data-affiliate=\"pending\" rel=\"nofollow\">试用 ElevenLabs</a>"
+ },
+ "c37878db0f86": {
+  "en": "5.9 out of 10",
+  "t": "5.9 分（满分 10 分）"
+ },
+ "c3ab7fb4b6a4": {
+  "en": "Yes, with badge",
+  "t": "可以，带标识"
+ },
+ "c3caf5cf3cf5": {
+  "en": "Test 2: Document to video",
+  "t": "测试 2：把文档转成视频"
+ },
+ "c3dfd59367a2": {
+  "en": "Available on Free",
+  "t": "免费版可用"
+ },
+ "c42aece19de1": {
+  "en": "What we look at",
+  "t": "我们关注什么"
+ },
+ "c48bd6a126a1": {
+  "en": "AI actions use credits. The Free plan includes 500 credits that don't renew, and paid plans get 750 a month shared across the team. Extra credits cost $0.004 each. We couldn't find a credit counter in the editor during our tests.",
+  "t": "AI 操作会消耗积分。免费版包含 500 个不会续期的积分，付费套餐每月有 750 个积分，由团队共享。额外积分每个 $0.004。我们测试期间在编辑器里找不到积分计数器。"
+ },
+ "c4aea12e7045": {
+  "en": "What Synthesia is",
+  "t": "Synthesia 是什么"
+ },
+ "c4c6fc82938a": {
+  "en": "<strong>Credits used:</strong> 1.03 of the Free plan's 3.",
+  "t": "<strong>消耗的积分：</strong>免费版 3 个积分中的 1.03 个。"
+ },
+ "c4f7437408df": {
+  "en": "ElevenLabs help center: can I publish the content I generate: <a href=\"https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform\">https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform</a> (read December 13, 2026)",
+  "t": "ElevenLabs 帮助中心：我可以发布生成的内容吗：<a href=\"https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform\">https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform</a>（读取于 2026 年 12 月 13 日）"
+ },
+ "c5b62bd9870e": {
+  "en": "Murf AI vs ElevenLabs for small teams: free plans, voice cloning, pronunciation and the same three voice tests.",
+  "t": "面向小团队的 Murf AI 与 ElevenLabs 对比：免费版、声音克隆、发音，以及同样的三项语音测试。"
+ },
+ "c64d3bfd1073": {
+  "en": "$0, no card required",
+  "t": "$0，无需绑卡"
+ },
+ "c64f7144d96d": {
+  "en": "Synthesia vs Fliki for small teams: free plans, avatars vs stock visuals, pronunciation and the same AI video tests.",
+  "t": "面向小团队的 Synthesia 与 Fliki 对比：免费版、数字人与素材画面、发音，以及同样的 AI 视频测试。"
+ },
+ "c6d975615b1e": {
+  "en": "<strong>Time taken (one run):</strong> One request to Pitch Agent, done in about 70 seconds.",
+  "t": "<strong>耗时（单次运行）：</strong>向 Pitch Agent 发出一次请求，大约 70 秒完成。"
+ },
+ "c6fce1f0ebfb": {
+  "en": "<a href=\"/blog/best-ai-presentation-makers-small-teams.html\">Best AI presentation makers for small teams: 3 we tested hands-on</a>",
+  "t": "<a href=\"/blog/best-ai-presentation-makers-small-teams.html\">适合小团队的最佳 AI 演示文稿工具：我们亲手实测的 3 款</a>"
+ },
+ "c6ff24a7374a": {
+  "en": "AI video tools",
+  "t": "AI 视频工具"
+ },
+ "c75df770eef3": {
+  "en": "We may earn a commission if you buy through links on this page. It never changes our scores. <a href=\"/disclosure.html\">How we make money</a>.",
+  "t": "如果你通过本页链接购买，我们可能会获得佣金。这绝不会改变我们的评分。<a href=\"/disclosure.html\">我们如何盈利</a>。"
+ },
+ "c7a09a8fa25c": {
+  "en": "Where you will see this",
+  "t": "你会在哪里看到这项声明"
+ },
+ "c7dbe84cfc8f": {
+  "en": "Advanced links with view tracking, 3 teamspaces, shared pitch rooms",
+  "t": "带浏览追踪的高级链接、3 个团队空间、共享推介室"
+ },
+ "c8e1fb0d2c0e": {
+  "en": "Export works, but only as a 720p MP4 with a Fliki watermark.",
+  "t": "可以导出，但只能导出带 Fliki 水印的 720p MP4。"
+ },
+ "c918d300b5d1": {
+  "en": "Plus: $12 a month, or $9 a month billed yearly; 1,500 credits per month; removes Gamma branding",
+  "t": "Plus：每月 $12，按年付费为每月 $9；每月 1,500 积分；去除 Gamma 品牌标识"
+ },
+ "c935c520ee81": {
+  "en": "Watch out for",
+  "t": "注意事项"
+ },
+ "ca04de974833": {
+  "en": "ElevenLabs pricing page: <a href=\"https://elevenlabs.io/pricing\">https://elevenlabs.io/pricing</a> (read December 13, 2026, and in our account December 21, 2026)",
+  "t": "ElevenLabs 定价页面：<a href=\"https://elevenlabs.io/pricing\">https://elevenlabs.io/pricing</a>（读取于 2026 年 12 月 13 日，并于 2026 年 12 月 21 日在我们的账号中查看）"
+ },
+ "ca2cb116b5c3": {
+  "en": "Free access and gifts",
+  "t": "免费使用权和礼品"
+ },
+ "ca74e6cf88ad": {
+  "en": "Full selection",
+  "t": "全部可选"
+ },
+ "caada8e9bc0e": {
+  "en": "Pitch scorecard, December 23, 2026 (one run per test)",
+  "t": "Pitch 评分表，2026 年 12 月 23 日（每项测试运行一次）"
+ },
+ "cab9be6a8eb3": {
+  "en": "Key additions",
+  "t": "主要新增功能"
+ },
+ "cad4fa508566": {
+  "en": "Synthesia",
+  "t": "Synthesia"
+ },
+ "cae439eecdf5": {
+  "en": "Simple scene editor, though one build stalled until we reloaded and the Explainer workflow is locked on Free.",
+  "t": "场景编辑器简单，不过有一次生成卡住了，重新加载后才好，而且免费版无法使用 Explainer 工作流。"
+ },
+ "cb3c9661a428": {
+  "en": "How this was tested: every test ran on a real account in Michael Jordan's name, on a Mac in Chrome. Claude, an AI assistant, carried out the steps in his browser while he watched, listened and judged the results. Each test has been run once so far, so the times below are from a single run.",
+  "t": "测试方式：每项测试都在以 Michael Jordan 名义注册的真实账号上进行，使用 Mac 上的 Chrome。AI 助手 Claude 在他的浏览器中执行操作步骤，由他在旁观看、试听并评判结果。目前每项测试只运行了一次，所以下面的耗时来自单次运行。"
+ },
+ "cb65ae5e43c9": {
+  "en": "Up to 25",
+  "t": "最多 25 名"
+ },
+ "cba508b12182": {
+  "en": "Gamma",
+  "t": "Gamma"
+ },
+ "cbbc11c41d55": {
+  "en": "Every test runs on a real account in the author's name. Some steps are carried out by Claude, an AI assistant, in the author's browser while the author watches and judges the results, and each review says so. No review is published with blank test notes.",
+  "t": "每项测试都在以作者本人名义注册的真实账号上进行。部分步骤由 AI 助手 Claude 在作者的浏览器中执行，由作者在旁观看并评判结果，每篇评测都会说明这一点。测试记录为空的评测一律不发布。"
+ },
+ "cbd0ea7210f6": {
+  "en": "Clear block editor and a good pronunciation tool, though a new project started in the \"Angry\" style.",
+  "t": "文本块编辑器清晰，发音工具好用，不过新项目默认是“Angry”风格。"
+ },
+ "cbdb1a10fd00": {
+  "en": "<a href=\"/how-we-test.html\">How we test</a>",
+  "t": "<a href=\"/how-we-test.html\">测试方法</a>"
+ },
+ "cbf667640157": {
+  "en": "ElevenLabs gives 10,000 credits a month, which it lists as about 10 minutes. Murf gives 10 minutes of voice generation in total, and our three tests used 3 minutes 31 seconds of it.",
+  "t": "ElevenLabs 每月提供 10,000 个积分，官方列为约 10 分钟。Murf 总共提供 10 分钟语音生成时长，我们的三项测试用掉了其中的 3 分 31 秒。"
+ },
+ "cc0e7c1fc248": {
+  "en": "Commercial use rights, data and privacy terms, account controls, and how clearly billing works.",
+  "t": "商用权、数据和隐私条款、账号控制，以及计费方式是否清晰。"
+ },
+ "cc1f44d00a02": {
+  "en": "<strong>Time taken (one run):</strong> About 4 minutes of waiting: Gamma's agent drafted an outline in about 45 seconds and the 10 slides in about a minute and a half, then tidied the layout on its own. About 3 minutes of active time.",
+  "t": "<strong>耗时（单次运行）：</strong>大约等了 4 分钟：Gamma 的智能体大约用 45 秒起草了大纲，大约一分半钟生成了 10 页幻灯片，然后自行整理了版式。操作时间大约 3 分钟。"
+ },
+ "cc23703f40f6": {
+  "en": "<strong>What broke or needed fixing:</strong> Every fact from the brief came through correctly: 22 technicians, 1,400 units, 4.8 stars from 900 reviews, 31 years, 12% below the regional average, the 2-hour response time and one monthly invoice. It left the tier prices, contact details and date as bracketed placeholders and said so. It also added details the brief never gave, including \"since 1995\", \"900+ verified\" reviews, central chiller loops, 100°F heat waves, staging hubs across Sacramento, and extra perks in each pricing tier.",
+  "t": "<strong>出错或需要修正的地方：</strong>需求中的每一条事实都准确呈现：22 名技术人员、1,400 个单元、900 条评价 4.8 星、31 年、比地区平均水平低 12%、2 小时响应时间和每月一张发票。它把各档价格、联系方式和日期留作方括号占位符，并说明了这一点。它还添加了需求中从未提供的细节，包括“since 1995”（始于 1995 年）、“900+ verified”（900 多条已验证）评价、中央冷水机组循环、100°F 热浪、遍布萨克拉门托的调度中心，以及每个价格档位中额外的权益。"
+ },
+ "cc5b45f1ea66": {
+  "en": "Affiliate disclosure",
+  "t": "联盟推广披露"
+ },
+ "cc6086378b93": {
+  "en": "Both ElevenLabs and Murf AI let you start free, and both read our test scripts well. The difference is what you're allowed to do with the audio once it's made.",
+  "t": "ElevenLabs 和 Murf AI 都可以免费起步，也都把我们的测试脚本读得很好。区别在于音频生成之后你被允许拿它做什么。"
+ },
+ "cc783742ca46": {
+  "en": "<strong>What broke or needed fixing:</strong> Gamma applied the colors, fixed its own logo slip and only partly applied the fonts. Its PDF had all 10 slides intact, with a \"Made with Gamma\" badge on each, and its PowerPoint kept all the text. Beautiful.ai applied the colors cleanly, but Merriweather isn't one of its built-in fonts, and both the font and the logo need a file upload, which we didn't test. Its PDF had all 10 slides intact with no watermark. Its default PowerPoint export saves each slide as a picture with no editable text, and the separate editable export is still to be checked. Gamma needs Plus to remove the badge. Beautiful.ai has no free plan, so this needed Pro ($14.50 a month, billed yearly).",
+  "t": "<strong>出错或需要修正的地方：</strong>Gamma 套用了配色，修正了自己在标志上的失误，但字体只套用了一部分。它的 PDF 10 页完整，每页都带有“Made with Gamma”标识，它的 PowerPoint 保留了所有文字。Beautiful.ai 干净地套用了配色，但 Merriweather 不在它的内置字体中，字体和标志都需要上传文件，这一点我们没有测试。它的 PDF 10 页完整，没有水印。它默认的 PowerPoint 导出会把每张幻灯片存成一张图片，文字无法编辑，另一个可编辑的导出选项还有待核实。Gamma 需要 Plus 版才能去除标识。Beautiful.ai 没有免费版，所以这项测试需要 Pro 版（按年付费每月 $14.50）。"
+ },
+ "ccaef19f8dcf": {
+  "en": "No. ElevenLabs adds voice cloning on Starter, and Murf doesn't offer cloning on any self-serve plan.",
+  "t": "不包含。ElevenLabs 在 Starter 套餐中提供声音克隆，而 Murf 的所有自助套餐都不提供克隆。"
+ },
+ "ccbbc13389f6": {
+  "en": "\"Free AI voice generator\" can mean very different things. Some free plans let you try voices but not keep the audio. Others let you download but not use it for anything that earns money. We tested two popular tools, ElevenLabs and Murf AI, on real accounts following our <a href=\"/how-we-test.html\">testing method</a>, and checked what each free plan actually lets you do.",
+  "t": "“免费 AI 语音生成器”可能意味着截然不同的东西。有些免费版让你试听声音，但不能保留音频；有些允许下载，但不能用于任何赚钱的用途。我们按照<a href=\"/how-we-test.html\">测试方法</a>，在真实账号上测试了两款热门工具 ElevenLabs 和 Murf AI，并核实了每款免费版实际允许你做什么。"
+ },
+ "ccc70f2dc6b5": {
+  "en": "Corrections",
+  "t": "更正"
+ },
+ "cd271d8637e1": {
+  "en": "But it added a \"Value Comparison\" slide with prices that contradicted the brief, and its AI photos put an invented logo on technicians' caps. There is no free plan: we tested on the 14-day Pro trial, which needs a card. Pro was listed at $14.50 a month billed annually on December 21, 2026. Our <a href=\"/compare/gamma-vs-beautiful-ai.html\">Gamma vs Beautiful.ai comparison</a> has the full side-by-side.",
+  "t": "但它添加了一张“Value Comparison”幻灯片，上面的价格与需求说明相矛盾，它的 AI 照片还在技术人员的帽子上放了一个虚构的标志。它没有免费版：我们是在需要绑定银行卡的 14 天 Pro 试用期内测试的。2026 年 12 月 21 日，Pro 版标价为按年付费每月 $14.50。我们的<a href=\"/compare/gamma-vs-beautiful-ai.html\">Gamma 与 Beautiful.ai 对比</a>有完整的并排比较。"
+ },
+ "cd4829b15373": {
+  "en": "Gamma's free plan",
+  "t": "Gamma 免费版"
+ },
+ "cd90caf05620": {
+  "en": "Ground rules",
+  "t": "基本原则"
+ },
+ "cee53954396e": {
+  "en": "Tested December 21 and 22, 2026: Gamma on its Free plan, Beautiful.ai on its 14-day Pro trial.",
+  "t": "测试于 2026 年 12 月 21 日和 22 日进行：Gamma 使用免费版，Beautiful.ai 使用 14 天 Pro 试用。"
+ },
+ "cf1c942e2222": {
+  "en": "You want your own voice cloned. No self-serve plan includes it.",
+  "t": "你想克隆自己的声音。所有自助套餐都不包含这项功能。"
+ },
+ "cf3a2e1154e8": {
+  "en": "<strong>What broke or needed fixing:</strong> 9 of the 10 hard items were right on the first pass, including Hugging Face, Nvidia GH200, Xiaomi, $349.99, SaaS, Qlik, HIPAA, SOC 2 and 1,048,576. The one miss was the date: it read 1/15/2027 as numbers instead of saying January 15th. The author found the delivery smooth and natural, like a person talking. For comparison, <a href=\"murf.html\">Murf</a> got 8 of 10 before fixes.",
+  "t": "<strong>出错或需要修正的地方：</strong>10 个难点中有 9 个第一遍就读对了，包括 Hugging Face、Nvidia GH200、Xiaomi、$349.99、SaaS、Qlik、HIPAA、SOC 2 和 1,048,576。唯一读错的是日期：它把 1/15/2027 读成了数字，而不是读作 January 15th。作者觉得它的语音流畅自然，就像真人在说话。作为对比，<a href=\"murf.html\">Murf</a> 在修正前读对了 10 个中的 8 个。"
+ },
+ "cf9916812886": {
+  "en": "A 10-slide first draft in under a minute and a half.",
+  "t": "不到一分半钟做出 10 页初稿。"
+ },
+ "cfd4d497a18c": {
+  "en": "Full reviews: <a href=\"../reviews/elevenlabs.html\">ElevenLabs review</a> and <a href=\"../reviews/murf.html\">Murf AI review</a>.",
+  "t": "完整评测：<a href=\"../reviews/elevenlabs.html\">ElevenLabs 评测</a>和<a href=\"../reviews/murf.html\">Murf AI 评测</a>。"
+ },
+ "cff7f086e8ef": {
+  "en": "Some links to AI tools are affiliate links. When you click one, the tool&#x27;s maker or its affiliate network can set cookies and knows you came from this site.",
+  "t": "部分指向 AI 工具的链接是联盟推广链接。当你点击这类链接时，工具开发商或其联盟推广网络可以设置 Cookie，并知道你是从本站过去的。"
+ },
+ "d04bbe375774": {
+  "en": "Free plan in practice",
+  "t": "免费版实际体验"
+ },
+ "d06067f50a56": {
+  "en": "Each AI video tool also reads the same hard-words script as the voice tools, so pronunciation scores line up across both categories.",
+  "t": "每款 AI 视频工具也会朗读与语音工具相同的难词脚本，这样两个类别的发音评分可以相互对照。"
+ },
+ "d0db39b34ae2": {
+  "en": "AI Stack Review reviews AI tools from the point of view of small teams and consultants who need to deliver client work, not demos.",
+  "t": "AI Stack Review 从小团队和顾问的角度评测 AI 工具。他们需要的是交付客户项目，而不是做演示。"
+ },
+ "d0dc5cb5112e": {
+  "en": "Presentation tools",
+  "t": "演示文稿工具"
+ },
+ "d119fc8105c0": {
+  "en": "How many decks can I make on Gamma's free plan?",
+  "t": "Gamma 免费版能做多少份演示文稿？"
+ },
+ "d17dc3843de8": {
+  "en": "Branding",
+  "t": "品牌"
+ },
+ "d185f6b9e5c4": {
+  "en": "Needs Plus",
+  "t": "需要 Plus 版"
+ },
+ "d26d3cc4fbb8": {
+  "en": "Custom, billed yearly",
+  "t": "定制，按年付费"
+ },
+ "d273d64841ae": {
+  "en": "Turn analytics off",
+  "t": "关闭数据分析"
+ },
+ "d2875d8ed89a": {
+  "en": "Gamma scorecard, December 21, 2026 (one run per test)",
+  "t": "Gamma 评分表，2026 年 12 月 21 日（每项测试运行一次）"
+ },
+ "d2f4162d64ad": {
+  "en": "Hands-on tests",
+  "t": "亲手实测"
+ },
+ "d31edb7b8a94": {
+  "en": "Monthly",
+  "t": "按月付费"
+ },
+ "d3c866d1972c": {
+  "en": "We earn affiliate commissions from some tools we review. That never changes a score. <a href=\"disclosure.html\">Read the full disclosure</a> and <a href=\"how-we-test.html\">our test method</a>.",
+  "t": "我们会从部分评测过的工具获得联盟佣金，但这绝不会改变评分。<a href=\"disclosure.html\">阅读完整披露声明</a>和<a href=\"how-we-test.html\">我们的测试方法</a>。"
+ },
+ "d413ac398a59": {
+  "en": "Built-in fonts such as Merriweather and Inter worked on Free. Uploading your own font file needs Plus.",
+  "t": "Merriweather 和 Inter 等内置字体在免费版上可以使用。上传自己的字体文件需要 Plus 版。"
+ },
+ "d475599c6e0d": {
+  "en": "Starter, $6 a month",
+  "t": "Starter，每月 $6"
+ },
+ "d4f9fc8a289b": {
+  "en": "Detailed analytics on Pro and Ultra",
+  "t": "Pro 版和 Ultra 版提供详细数据分析"
+ },
+ "d601bb0a1b2e": {
+  "en": "$88 a user a month",
+  "t": "每用户每月 $88"
+ },
+ "d6663dda5fe9": {
+  "en": "Business",
+  "t": "Business"
+ },
+ "d6ad6edc6e3a": {
+  "en": "<a class=\"btn\" href=\"https://murf.ai/\" data-affiliate=\"pending\" rel=\"nofollow\">Try Murf</a>",
+  "t": "<a class=\"btn\" href=\"https://murf.ai/\" data-affiliate=\"pending\" rel=\"nofollow\">试用 Murf</a>"
+ },
+ "d6e5e9bac732": {
+  "en": "<strong>What broke or needed fixing:</strong> 8 of the 10 hard items were right on the first pass, including Hugging Face, Nvidia GH200, Xiaomi, $349.99, Qlik, HIPAA, 1,048,576 and the date, which it read as January 15th, 2027. It got \"SaaS\" wrong and spelled out \"SOC 2\" letter by letter. The delivery also turned choppy after \"Xiaomi tablet\". In pronunciation mode you double-click a word and pick from suggested pronunciations, and choosing \"sass\" and \"sock\" fixed both on the next render.",
+  "t": "<strong>出错或需要修正的地方：</strong>10 个难点中有 8 个第一遍就读对了，包括 Hugging Face、Nvidia GH200、Xiaomi、$349.99、Qlik、HIPAA、1,048,576 和日期，日期它读作 January 15th, 2027。它读错了“SaaS”，并把“SOC 2”逐个字母读了出来。在“Xiaomi tablet”之后，朗读也变得断断续续。在发音模式下，你双击一个词，从建议的发音中选择，选了“sass”和“sock”之后，下一次渲染两个词都读对了。"
+ },
+ "d6e94e1dba55": {
+  "en": "<strong>4 to 6:</strong> usable with real effort.",
+  "t": "<strong>4 到 6 分：</strong>可以用，但要花不少功夫。"
+ },
+ "d733df7d1284": {
+  "en": "Full reviews: <a href=\"../reviews/gamma.html\">Gamma review</a> and <a href=\"../reviews/pitch.html\">Pitch review</a>.",
+  "t": "完整评测：<a href=\"../reviews/gamma.html\">Gamma 评测</a>和<a href=\"../reviews/pitch.html\">Pitch 评测</a>。"
+ },
+ "d77dd02051b8": {
+  "en": "<strong>Credits or minutes used:</strong> Not shown in the editor.",
+  "t": "<strong>消耗的积分或时长：</strong>编辑器中未显示。"
+ },
+ "d780497ecdf2": {
+  "en": "You need PowerPoint export for free, or no time to catch made-up details.",
+  "t": "你需要免费导出 PowerPoint，或者没时间去发现编造的细节。"
+ },
+ "d7a70800a845": {
+  "en": "Custom DPA and SLA terms, BAAs for HIPAA customers, custom SSO, priority support",
+  "t": "定制 DPA 和 SLA 条款、为 HIPAA 客户提供 BAA、定制 SSO、优先支持"
+ },
+ "d7f2fbb2c612": {
+  "en": "<a href=\"../index.html\">Home</a>",
+  "t": "<a href=\"../index.html\">首页</a>"
+ },
+ "d8331c58a88b": {
+  "en": "Tested December 21 and 23, 2026: ElevenLabs on its Free and Starter plans, Murf on its Free plan.",
+  "t": "测试于 2026 年 12 月 21 日和 23 日进行：ElevenLabs 使用免费版和 Starter 套餐，Murf 使用免费版。"
+ },
+ "d850a387b896": {
+  "en": "AI allowance",
+  "t": "AI 额度"
+ },
+ "d86698eec172": {
+  "en": "ElevenLabs Free: the most usable free plan",
+  "t": "ElevenLabs 免费版：最实用的免费版"
+ },
+ "d8b218049c6a": {
+  "en": "The voices were good. Murf's stock narration was ready to publish on the first try, and it got 8 of our 10 hard words right. Its pronunciation tool fixed the two it missed (\"SaaS\" and \"SOC 2\") in about a minute, which is the easiest fix we've seen.",
+  "t": "声音效果不错。Murf 的预置旁白第一次就可以发布，我们的 10 个难词它读对了 8 个。它的发音工具在大约一分钟内修正了读错的两个（“SaaS”和“SOC 2”），这是我们见过最容易的修正方式。"
+ },
+ "d8b2fd267c48": {
+  "en": "You want a presenter and voice that pass for human, or a free plan you can download from",
+  "t": "你想要一个能以假乱真的主持人和声音，或者一个可以下载视频的免费版"
+ },
+ "d8bb19c76cdb": {
+  "en": "$23 a month, or $19 a month paid yearly",
+  "t": "每月 $23，按年付费为每月 $19"
+ },
+ "d930d80533f6": {
+  "en": "<a class=\"btn\" href=\"https://pitch.com/\" data-affiliate=\"pending\" rel=\"nofollow\">Try Pitch</a>",
+  "t": "<a class=\"btn\" href=\"https://pitch.com/\" data-affiliate=\"pending\" rel=\"nofollow\">试用 Pitch</a>"
+ },
+ "d9a6fbd40ce4": {
+  "en": "<a class=\"btn\" href=\"https://gamma.app/\" data-affiliate=\"pending\" rel=\"nofollow\">Try Gamma</a>",
+  "t": "<a class=\"btn\" href=\"https://gamma.app/\" data-affiliate=\"pending\" rel=\"nofollow\">试用 Gamma</a>"
+ },
+ "d9d95d99c2fe": {
+  "en": "<a href=\"index.html\">Home</a>",
+  "t": "<a href=\"index.html\">首页</a>"
+ },
+ "da0613fb693a": {
+  "en": "AI Stack Review may earn a commission when you buy through links on this site. It does not change our scores. <a href=\"../disclosure.html\">Read the disclosure</a>.",
+  "t": "当你通过本站链接购买时，AI Stack Review 可能会获得佣金。这不会影响我们的评分。<a href=\"../disclosure.html\">阅读披露声明</a>。"
+ },
+ "da82087dec10": {
+  "en": "750 a month",
+  "t": "每月 750 个"
+ },
+ "db3f6995260b": {
+  "en": "<span class=\"score-num\">Not scored yet</span><span class=\"score-of\">one criterion still to test</span>",
+  "t": "<span class=\"score-num\">尚未评分</span><span class=\"score-of\">还有一项标准待测试</span>"
+ },
+ "db5a249d66ca": {
+  "en": "Cookie choice",
+  "t": "Cookie 设置"
+ },
+ "dbc91fe207dd": {
+  "en": "<a href=\"/reviews/murf.html\">Murf Free</a>",
+  "t": "<a href=\"/reviews/murf.html\">Murf 免费版</a>"
+ },
+ "dbe27c198547": {
+  "en": "It depends on the decks. Our three standard tests used most of the 400 starting credits, and free credits don't refresh.",
+  "t": "这取决于演示文稿的内容。我们的三项标准测试用掉了 400 个初始积分中的大部分，而且免费积分不会刷新。"
+ },
+ "dc923ef18a2c": {
+  "en": "<strong>Time taken (one run):</strong> About 30 seconds to enter the brief and pick a template, then about 85 seconds for Pitch Agent to write 10 slides and swap the template's placeholder screenshots for service photos.",
+  "t": "<strong>耗时（单次运行）：</strong>输入需求并选择模板大约用了 30 秒，然后 Pitch Agent 大约用 85 秒写出 10 页幻灯片，并把模板中的占位截图换成了服务照片。"
+ },
+ "dcdb1c1d9dcf": {
+  "en": "Test 3: Hard words",
+  "t": "测试 3：难词"
+ },
+ "dce8c227de03": {
+  "en": "<strong>Credits or minutes used:</strong> 2 minutes 13 seconds of the Free plan's 10-minute meter.",
+  "t": "<strong>消耗的积分或时长：</strong>免费版 10 分钟计量中的 2 分 13 秒。"
+ },
+ "dcf75191c585": {
+  "en": "Children",
+  "t": "儿童"
+ },
+ "dd8894a81cdd": {
+  "en": "Everything below comes from our own tests in December 2026 and the vendors' pricing pages on the dates shown. Our full reviews have the details for <a href=\"/reviews/gamma.html\">Gamma</a> and <a href=\"/reviews/pitch.html\">Pitch</a>.",
+  "t": "以下所有内容均来自我们 2026 年 12 月的实测，以及各厂商在所示日期的定价页面。我们的完整评测里有 <a href=\"/reviews/gamma.html\">Gamma</a> 和 <a href=\"/reviews/pitch.html\">Pitch</a> 的详细信息。"
+ },
+ "de4aa4bdd9b3": {
+  "en": "<a href=\"../about.html\">About</a>",
+  "t": "<a href=\"../about.html\">关于我们</a>"
+ },
+ "de772e6b13ee": {
+  "en": "$6 (promo: $1 first month)",
+  "t": "$6（优惠：首月 $1）"
+ },
+ "df3114b96ed1": {
+  "en": "Which free AI voice generator is best?",
+  "t": "哪款免费 AI 语音生成器最好？"
+ },
+ "df3aa77ae320": {
+  "en": "Plans are measured in minutes of video. The Basic plan gives 10 minutes a month.",
+  "t": "套餐按视频分钟数计量。Basic 版每月提供 10 分钟。"
+ },
+ "dfa447d43196": {
+  "en": "Last tested: December 21, 2026, on the Free plan (Tests 1 and 3) and the Starter plan (Test 2).",
+  "t": "最近测试：2026 年 12 月 21 日，使用免费版（测试 1 和 3）和 Starter 套餐（测试 2）。"
+ },
+ "dfbc010751e3": {
+  "en": "Synthesia scorecard, December 25, 2026 (one run per test)",
+  "t": "Synthesia 评分表，2026 年 12 月 25 日（每项测试运行一次）"
+ },
+ "dfcbaa0bfc67": {
+  "en": "Pitch pricing page: <a href=\"https://pitch.com/pricing\">https://pitch.com/pricing</a> (read December 23, 2026)",
+  "t": "Pitch 定价页面：<a href=\"https://pitch.com/pricing\">https://pitch.com/pricing</a>（读取于 2026 年 12 月 23 日）"
+ },
+ "e007769ccd3b": {
+  "en": "<a class=\"btn btn-lg\" href=\"https://www.synthesia.io/\" data-affiliate=\"pending\" rel=\"nofollow\">Try Synthesia</a>",
+  "t": "<a class=\"btn btn-lg\" href=\"https://www.synthesia.io/\" data-affiliate=\"pending\" rel=\"nofollow\">试用 Synthesia</a>"
+ },
+ "e0a52b157fae": {
+  "en": "No. In our test, Murf's export window showed an upgrade box instead of a download button on the free plan, and its pricing page lists the free plan as having no downloads.",
+  "t": "不可以。在我们的测试中，Murf 免费版的导出窗口显示的是升级提示框，而不是下载按钮，其定价页面也将免费版列为不能下载。"
+ },
+ "e0d6577fe981": {
+  "en": "No commercial rights, so the Free plan is for trying Fliki only.",
+  "t": "没有商用权，所以免费版只能用来试用 Fliki。"
+ },
+ "e22d075143a1": {
+  "en": "Fliki scorecard, December 25, 2026 (one run per test)",
+  "t": "Fliki 评分表，2026 年 12 月 25 日（每项测试运行一次）"
+ },
+ "e2e8a987341c": {
+  "en": "Gamma turned a one-paragraph brief into a usable 10-slide pitch deck in about four minutes, and it was the only tool in this round that left prices it didn't know as placeholders. The Free plan is enough to try it, but three tests used most of its 400 credits and every export carries a \"Made with Gamma\" badge, so anyone sending decks to clients will want Plus. What annoyed us most: it still adds confident details nobody gave it, like a founding year and a made-up source line, so every slide needs a fact check.",
+  "t": "Gamma 在大约四分钟内把一段话的需求变成了一份可用的 10 页推介演示文稿，它也是这一轮中唯一一款把不知道的价格留作占位符的工具。免费版足够试用，但三次测试就用掉了它 400 个积分中的大部分，而且每次导出都带有“Made with Gamma”标识，所以要给客户发送演示文稿的人会需要 Plus 版。最让我们头疼的是：它仍然会自信地添加没人提供的细节，比如成立年份和一行编造的来源，所以每张幻灯片都需要核实事实。"
+ },
+ "e303c3a32a32": {
+  "en": "Latest reviews",
+  "t": "最新评测"
+ },
+ "e327184e17b8": {
+  "en": "$9,900 a year",
+  "t": "每年 $9,900"
+ },
+ "e33d77bdc538": {
+  "en": "What Fliki is",
+  "t": "Fliki 是什么"
+ },
+ "e384f807689a": {
+  "en": "Disclosure: if you buy through a link on this page, we may earn a commission at no extra cost to you. Vendors do not see or approve our reviews before they go live. <a href=\"../disclosure.html\">How we make money</a>.",
+  "t": "披露：如果你通过本页链接购买，我们可能会获得佣金，你无需支付额外费用。厂商在评测上线前看不到、也不能审批我们的评测。<a href=\"../disclosure.html\">我们如何盈利</a>。"
+ },
+ "e3e460a65860": {
+  "en": "How AI Stack Review makes money, in plain words.",
+  "t": "用通俗的话说明 AI Stack Review 如何盈利。"
+ },
+ "e45efbf30243": {
+  "en": "<strong>Time taken (one run):</strong> About a minute to paste the 150-word script and pick settings, then about a minute and a half to build the video.",
+  "t": "<strong>耗时（单次运行）：</strong>粘贴 150 词的脚本并选择设置大约用了一分钟，之后生成视频大约用了一分半钟。"
+ },
+ "e46ee00fde40": {
+  "en": "Comparisons",
+  "t": "对比"
+ },
+ "e4d0817cabff": {
+  "en": "Clean on the trial",
+  "t": "试用期内无水印"
+ },
+ "e53d3cee40de": {
+  "en": "Team pricing",
+  "t": "团队定价"
+ },
+ "e563239da273": {
+  "en": "A first-draft client deck in minutes",
+  "t": "几分钟内做出客户演示文稿初稿"
+ },
+ "e5d9346f1200": {
+  "en": "No card for Free, but no commercial rights on Free, and AI visuals and summaries can invent details.",
+  "t": "免费版无需绑卡，但没有商用权，而且 AI 画面和摘要可能会编造细节。"
+ },
+ "e5ea2f216059": {
+  "en": "$28 a user a month",
+  "t": "每用户每月 $28"
+ },
+ "e68a3071162e": {
+  "en": "Pitch suits small teams that present from a shared link and want fast, good-looking first drafts, as long as someone checks every number. Skip it if your clients expect PowerPoint files and you don't want to pay, or if you need a tool that leaves unknown figures blank. Gamma did that better; see <a href=\"../compare/gamma-vs-pitch.html\">Gamma vs Pitch</a>.",
+  "t": "Pitch 适合通过共享链接演示、想要快速做出好看初稿的小团队，前提是有人核实每个数字。如果你的客户需要 PowerPoint 文件而你又不想付费，或者你需要一款把未知数字留空的工具，就跳过它。Gamma 在这方面做得更好；请看<a href=\"../compare/gamma-vs-pitch.html\">Gamma 与 Pitch 对比</a>。"
+ },
+ "e6c44470091f": {
+  "en": "<strong>Explainer from a script.</strong> Turn a 150-word explainer script (about 60 seconds spoken) into a captioned video with a stock avatar or stock visuals and a stock US English voice, ready to post.",
+  "t": "<strong>根据脚本制作讲解视频。</strong>把一段 150 词的讲解脚本（朗读约 60 秒）变成一段带字幕的视频，使用预置数字人或素材画面以及预置的美式英语声音，达到可以直接发布的水平。"
+ },
+ "e6dda08dddf1": {
+  "en": "10 minutes of voice generation in total. Our three tests used 3 minutes 31 seconds of it.",
+  "t": "总共 10 分钟语音生成时长。我们的三项测试用掉了其中的 3 分 31 秒。"
+ },
+ "e70c7e2dd3eb": {
+  "en": "Cheapest plan for client work",
+  "t": "用于客户项目的最便宜套餐"
+ },
+ "e72c2d1d1d3f": {
+  "en": "Basic image models; Gamma branding stays on",
+  "t": "基础图像模型；保留 Gamma 品牌标识"
+ },
+ "e7c82c500f5c": {
+  "en": "<strong>Not allowed:</strong> invented results or timings, made-up quotes, or screenshots we did not take ourselves.",
+  "t": "<strong>不允许：</strong>编造结果或耗时、捏造引语，或使用不是我们自己截取的截图。"
+ },
+ "e81c92c9fd18": {
+  "en": "Gamma vs Pitch: tested side by side (2026) | AI Stack Review",
+  "t": "Gamma 与 Pitch：并排实测对比（2026） | AI Stack Review"
+ },
+ "e8344fe3b18c": {
+  "en": "Some links and buttons on AI Stack Review are affiliate links. If you click one and later buy a plan, the company may pay us a commission. Some programs pay a share of your subscription for a set period, such as your first year.",
+  "t": "AI Stack Review 上的部分链接和按钮是联盟推广链接。如果你点击后购买了套餐，相关公司可能会向我们支付佣金。有些推广计划会在一段固定时间内（比如你的第一年）按你订阅费用的一定比例付给我们。"
+ },
+ "e84bbde5f2a6": {
+  "en": "<a href=\"/blog/free-ai-presentation-makers-what-you-get.html\">Free AI presentation makers: what Gamma, Pitch and Beautiful.ai give you for free</a>",
+  "t": "<a href=\"/blog/free-ai-presentation-makers-what-you-get.html\">免费 AI 演示文稿工具：Gamma、Pitch 和 Beautiful.ai 免费能给你什么</a>"
+ },
+ "e85522ceb6cb": {
+  "en": "<strong>Time taken (one run):</strong> About a minute to build the 24-second clip.",
+  "t": "<strong>耗时（单次运行）：</strong>生成这段 24 秒的片段大约用了一分钟。"
+ },
+ "e879cd4f80f1": {
+  "en": "<strong>You want audio files for a personal project:</strong> start with ElevenLabs, since Murf Free doesn't download. We haven't tested ElevenLabs downloads on Free yet, and it asks you to credit it if you publish.",
+  "t": "<strong>你想为个人项目获取音频文件：</strong>从 ElevenLabs 开始，因为 Murf 免费版不能下载。我们还没有测试 ElevenLabs 免费版的下载功能，而且如果你发布音频，它要求你注明出处。"
+ },
+ "e8c08a93f76b": {
+  "en": "Pricing and plans",
+  "t": "价格与套餐"
+ },
+ "e8cd19ddc4a6": {
+  "en": "Small teams who need a first-draft client deck in minutes",
+  "t": "需要在几分钟内做出客户演示文稿初稿的小团队"
+ },
+ "e91afee0fe9b": {
+  "en": "Whichever you pick, read every slide before it goes out. All three tools added details we never gave them. Our <a href=\"/blog/best-ai-presentation-makers-small-teams.html\">roundup of the three</a> covers what each one got wrong.",
+  "t": "无论选哪款，都要在发出前逐页阅读。三款工具都添加了我们从未提供的细节。我们的<a href=\"/blog/best-ai-presentation-makers-small-teams.html\">三款工具盘点</a>介绍了每款工具出错的地方。"
+ },
+ "ea0b935a53fb": {
+  "en": "Device, operating system and browser",
+  "t": "设备、操作系统和浏览器"
+ },
+ "ea1202799e85": {
+  "en": "Fliki is the better pick for most small teams. Its voice sounded natural to the author, it read 9 of our 10 hard words correctly, and its free plan exports a real video. Synthesia's avatar and voice came across as clearly AI, and its free plan can't download anything. Pick Synthesia only if you specifically need a talking presenter on screen and your audience won't mind that it's AI. Check the facts with either tool: both made mistakes when we asked them to summarize a business plan.",
+  "t": "对大多数小团队来说，Fliki 是更好的选择。在作者听来，它的声音很自然，我们的 10 个难词它读对了 9 个，而且它的免费版能导出真正的视频。Synthesia 的数字人和声音明显是 AI，而且它的免费版什么都不能下载。只有在你确实需要一个出镜讲解的主持人、并且观众不介意那是 AI 时，才选 Synthesia。无论用哪款工具都要核实事实：我们让它们总结一份商业计划时，两者都出了错。"
+ },
+ "ebb6b8a90d05": {
+  "en": "Annual plans include the same monthly credits as monthly plans, at a 28% discount.",
+  "t": "年付套餐每月的积分与月付套餐相同，但享受 28% 的折扣。"
+ },
+ "ebc97c4c6854": {
+  "en": "X vs Y: AI video",
+  "t": "X 与 Y 对比：AI 视频"
+ },
+ "ec82d9967ee7": {
+  "en": "Pitch review 2026: tested hands-on, 6.8/10 | AI Stack Review",
+  "t": "Pitch 评测 2026：亲手实测，6.8/10 | AI Stack Review"
+ },
+ "ec993405f734": {
+  "en": "<strong>What broke or needed fixing:</strong> It kept the section headings, the hiring table and every number exactly, and turned the budget into a correct chart. It also reordered the next steps, added a \"contingency\" line under each risk that the document didn't have, and added a source line, \"Larkspur Operations financial model\", that doesn't exist. The AI cover photo showed a van painted with a different company's name.",
+  "t": "<strong>出错或需要修正的地方：</strong>它准确保留了各节标题、招聘表格和每一个数字，并把预算变成了一张正确的图表。它还调整了后续步骤的顺序，在每项风险下添加了一行文档中没有的“contingency”（应急措施），并添加了一行并不存在的来源“Larkspur Operations financial model”。AI 生成的封面照片上是一辆漆着另一家公司名称的面包车。"
+ },
+ "ecb74869afda": {
+  "en": "What we collect today",
+  "t": "我们目前收集的信息"
+ },
+ "ecefa08d83ee": {
+  "en": "<a class=\"btn\" href=\"https://elevenlabs.io/\" data-affiliate=\"pending\" rel=\"nofollow\">Try ElevenLabs</a> <a class=\"btn\" href=\"https://murf.ai/\" data-affiliate=\"pending\" rel=\"nofollow\">Try Murf AI</a>",
+  "t": "<a class=\"btn\" href=\"https://elevenlabs.io/\" data-affiliate=\"pending\" rel=\"nofollow\">试用 ElevenLabs</a> <a class=\"btn\" href=\"https://murf.ai/\" data-affiliate=\"pending\" rel=\"nofollow\">试用 Murf AI</a>"
+ },
+ "ed27003b7994": {
+  "en": "10 minutes of video a month, with a Synthesia logo on every video.",
+  "t": "每月 10 分钟视频，每个视频上都有 Synthesia 标志。"
+ },
+ "edc1500cf56d": {
+  "en": "AI generation",
+  "t": "AI 生成"
+ },
+ "eddb8895c186": {
+  "en": "<strong>What broke or needed fixing:</strong> The Basic plan can't download videos, and brand kits and logo removal are paid, so this test needs a paid month. We'll update this section when we've run it.",
+  "t": "<strong>出错或需要修正的地方：</strong>Basic 版不能下载视频，品牌套件和去除标志都需要付费，所以这项测试需要付费一个月。测试完成后我们会更新这一部分。"
+ },
+ "edf159862941": {
+  "en": "<strong>Credits or minutes used:</strong> 335 credits on the Free plan.",
+  "t": "<strong>消耗的积分或时长：</strong>免费版上用掉 335 个积分。"
+ },
+ "ee04af1af973": {
+  "en": "<a href=\"/reviews/pitch.html\">Pitch</a>",
+  "t": "<a href=\"/reviews/pitch.html\">Pitch</a>"
+ },
+ "eeb8480a3dbc": {
+  "en": "Not tested yet: we haven't downloaded or used the audio files elsewhere.",
+  "t": "尚未测试：我们还没有下载音频文件或在其他地方使用。"
+ },
+ "ef992062d14b": {
+  "en": "ElevenLabs review 2026: tested hands-on | AI Stack Review",
+  "t": "ElevenLabs 评测 2026：亲手实测 | AI Stack Review"
+ },
+ "efa8de7b6177": {
+  "en": "Would a client accept the result? Accuracy, layout or audio quality, and how much manual fixing it needed.",
+  "t": "客户会接受这个结果吗？准确性、版式或音质，以及需要多少手动修正。"
+ },
+ "efb975574db7": {
+  "en": "Your own voice",
+  "t": "你自己的声音"
+ },
+ "f0a30651ec59": {
+  "en": "<strong>Credits used:</strong> None.",
+  "t": "<strong>消耗的积分：</strong>无。"
+ },
+ "f12d1d8a3b5e": {
+  "en": "<strong>What broke or needed fixing:</strong> The green, sand and orange colors went onto every slide, headings switched to Merriweather and body text to Inter, and it built the text logo in a green square on the title slide. The template's purple and yellow 3D images stayed; the agent said it can't recolor images. The template's sample company logo also stayed on the title slide, although the agent said it had removed the old logo. On Free, PowerPoint export is a premium feature and PDFs carry a watermark and an extra Pitch slide, so we didn't export.",
+  "t": "<strong>出错或需要修正的地方：</strong>绿色、沙色和橙色应用到了每一张幻灯片上，标题换成了 Merriweather，正文换成了 Inter，它还在标题页上把文字标志做成了一个绿色方块。模板中紫色和黄色的 3D 图片保留了下来；智能体说它无法给图片重新上色。模板自带的示例公司标志也留在了标题页上，尽管智能体说它已经删除了旧标志。在免费版上，PowerPoint 导出是高级功能，PDF 会带有水印和一张额外的 Pitch 幻灯片，所以我们没有导出。"
+ },
+ "f19bb329b719": {
+  "en": "<span class=\"score-num\">5.9</span><span class=\"score-of\">out of 10</span>",
+  "t": "<span class=\"score-num\">5.9</span><span class=\"score-of\">满分 10 分</span>"
+ },
+ "f20f0fd2e4a4": {
+  "en": "Self-serve monthly and annual plans get a set number of credits each month, which reset monthly.",
+  "t": "自助的月付和年付套餐每月获得固定数量的积分，每月重置。"
+ },
+ "f29e9f962a90": {
+  "en": "<a href=\"/blog/feed.xml\">RSS feed</a>",
+  "t": "<a href=\"/blog/feed.xml\">RSS 订阅</a>"
+ },
+ "f2cbe6a9e5df": {
+  "en": "How this was tested: every test ran on a real account in Michael Jordan's name. Claude, an AI assistant, carried out the steps in his browser while he listened and judged the results. Each test has been run once so far, so the times below are from a single run.",
+  "t": "测试方式：每项测试都在以 Michael Jordan 名义注册的真实账号上进行。AI 助手 Claude 在他的浏览器中执行操作步骤，由他在旁试听并评判结果。目前每项测试只运行了一次，所以下面的耗时来自单次运行。"
+ },
+ "f365b6e82092": {
+  "en": "For client work, that means the Free plan is for evaluation only. Starter is the lowest plan with a commercial license.",
+  "t": "对客户项目来说，这意味着免费版只能用于评估。Starter 是带商业许可的最低套餐。"
+ },
+ "f3822b044e4c": {
+  "en": "<strong>What broke or needed fixing:</strong> Every fact from the brief was right: 22 technicians, 1,400 units, the 2-hour response time, one invoice per property, 4.8 stars from 900 reviews, 31 years and the 12% saving. But it made up a pricing table ($18, $26 and $38 per unit a month), a January walkthrough and a 30-day start. The agent did offer \"Update pricing with real figures\" as a next step. The feature slide used the template's decorative 3D chart shapes as icons, and every footer said 2026.",
+  "t": "<strong>出错或需要修正的地方：</strong>需求中的每一条事实都正确：22 名技术人员、1,400 个单元、2 小时响应时间、每处物业一张发票、900 条评价 4.8 星、31 年和 12% 的节省。但它编造了一张价格表（每单位每月 $18、$26 和 $38）、一次 1 月的现场考察和 30 天内启动。智能体确实提供了“Update pricing with real figures”（用真实数字更新价格）作为下一步建议。功能介绍页用模板里装饰性的 3D 图表形状当作图标，而且每个页脚都写着 2026。"
+ },
+ "f38b0672286f": {
+  "en": "On the trial, its PDF export was clean, with no watermark. Its default PowerPoint export saved each slide as a picture with no editable text, so check which export option you pick. After the trial, Pro was $14.50 a month billed annually on December 21, 2026.",
+  "t": "试用期间，它导出的 PDF 很干净，没有水印。它默认的 PowerPoint 导出会把每张幻灯片存成一张图片，文字无法编辑，所以要注意你选择的导出选项。试用期结束后，Pro 版在 2026 年 12 月 21 日的价格为按年付费每月 $14.50。"
+ },
+ "f39343931ab9": {
+  "en": "Pitch's Free plan allows up to 5 members in one workspace. Gamma bills paid plans per user, and its free credits belong to each account.",
+  "t": "Pitch 免费版允许一个工作区最多 5 名成员。Gamma 的付费套餐按用户计费，免费积分归各个账号所有。"
+ },
+ "f3c1566b40d6": {
+  "en": "Roundups and how-tos built on our own hands-on tests. Every tool named here has a full review on the site.",
+  "t": "基于我们亲手实测的盘点和操作指南。这里提到的每款工具在本站都有完整评测。"
+ },
+ "f3c9969dc53b": {
+  "en": "Each category has three fixed tasks based on work small teams and consultants actually do. The inputs (briefs, scripts, documents) are saved and reused, so every tool in a category gets identical inputs.",
+  "t": "每个类别有三项固定任务，基于小团队和顾问实际在做的工作。输入材料（需求说明、脚本、文档）都会保存并重复使用，所以同一类别中的每款工具得到的输入完全相同。"
+ },
+ "f3e4fadb9e37": {
+  "en": "Export",
+  "t": "导出"
+ },
+ "f41ba759b70f": {
+  "en": "Professional voice cloning, account manager",
+  "t": "专业声音克隆、客户经理"
+ },
+ "f49f120b0cfa": {
+  "en": "Instant Voice Cloning from Starter",
+  "t": "Starter 起提供即时声音克隆（Instant Voice Cloning）"
+ },
+ "f4a378e87b67": {
+  "en": "Prices come from Gamma's pricing page, read on December 22, 2026. Credits and limits come from Gamma's pricing page and help center.",
+  "t": "价格来自 Gamma 的定价页面，读取于 2026 年 12 月 22 日。积分和限制来自 Gamma 的定价页面和帮助中心。"
+ },
+ "f5382b315084": {
+  "en": "How this was tested: every test ran on a real account in Michael Jordan's name, on a Mac in Chrome. Claude, an AI assistant, carried out the steps in his browser while he watched, listened and judged the results. Each test has been run once so far.",
+  "t": "测试方式：每项测试都在以 Michael Jordan 名义注册的真实账号上进行，使用 Mac 上的 Chrome。AI 助手 Claude 在他的浏览器中执行操作步骤，由他在旁观看、试听并评判结果。目前每项测试只运行了一次。"
+ },
+ "f59e7cfb2f71": {
+  "en": "<strong>What broke or needed fixing:</strong> Nothing. We used the Eleven v4 model and the stock voice \"Max - Elearning and Documentary\". ElevenLabs makes two versions at a time, and the author picked the first one as ready to publish with no re-generations.",
+  "t": "<strong>出错或需要修正的地方：</strong>没有。我们使用了 Eleven v4 模型和预置声音“Max - Elearning and Documentary”。ElevenLabs 每次生成两个版本，作者选了第一个，无需重新生成就可以发布。"
+ },
+ "f5c610676450": {
+  "en": "What the numbers mean",
+  "t": "分数代表什么"
+ },
+ "f617d0566344": {
+  "en": "Worked in our test, with badge",
+  "t": "我们测试时可用，带标识"
+ },
+ "f62ae8ac7400": {
+  "en": "Not listed",
+  "t": "未列出"
+ },
+ "f7dd5c66e939": {
+  "en": "The short version",
+  "t": "简短结论"
+ },
+ "f7e0b730433c": {
+  "en": "Buy Starter if you need narration, explainer voiceovers or your own cloned voice for commercial work. It's the lowest plan with a commercial license and Instant Voice Cloning. Skip paying if you only need audio now and then for personal, non-commercial use. The Free plan covers about 10 minutes a month, as long as you credit ElevenLabs.",
+  "t": "如果你需要旁白、讲解配音，或者用自己的克隆声音做商业项目，就买 Starter。它是带商业许可和 Instant Voice Cloning 的最低套餐。如果你只是偶尔需要音频，用于个人非商业用途，就不必付费。免费版每月大约提供 10 分钟，前提是你注明 ElevenLabs。"
+ },
+ "f7fceacf7fc4": {
+  "en": "<a href=\"about.html\" aria-current=\"page\">About</a>",
+  "t": "<a href=\"about.html\" aria-current=\"page\">关于我们</a>"
+ },
+ "f826b2bc2f02": {
+  "en": "If you publish free-plan content, you must credit ElevenLabs by including \"elevenlabs.io\" or \"11.ai\" in the title. Eleven Music content must reference \"Eleven Music\".",
+  "t": "如果你发布免费版生成的内容，必须在标题中包含“elevenlabs.io”或“11.ai”以注明 ElevenLabs。Eleven Music 生成的内容必须注明“Eleven Music”。"
+ },
+ "f83cbf8b3b93": {
+  "en": "<strong>Credits or minutes used:</strong> 158 of the Free plan's 400 credits.",
+  "t": "<strong>消耗的积分或时长：</strong>免费版 400 个积分中的 158 个。"
+ },
+ "f845dc4dbe6c": {
+  "en": "Commercial rights, 1 voice clone, 1 brand kit, 1,000 standard and 500 ultra-realistic voices",
+  "t": "商用权、1 个克隆声音、1 个品牌套件、1,000 种标准声音和 500 种超逼真声音"
+ },
+ "f84dbff2e59c": {
+  "en": "Basic can't download, and Starter gives about 12 minutes of video a month for $19.",
+  "t": "Basic 版不能下载，Starter 每月 $19，提供大约 12 分钟视频。"
+ },
+ "f87c8df6cc0a": {
+  "en": "Starter is cheap, but Free has no commercial license, and our checkout billed a full year.",
+  "t": "Starter 很便宜，但免费版没有商业许可，而且我们结账时被扣了一整年的费用。"
+ },
+ "f88439a08c40": {
+  "en": "ElevenLabs pricing page: <a href=\"https://elevenlabs.io/pricing\">https://elevenlabs.io/pricing</a> (read December 13, 2026)",
+  "t": "ElevenLabs 定价页面：<a href=\"https://elevenlabs.io/pricing\">https://elevenlabs.io/pricing</a>（读取于 2026 年 12 月 13 日）"
+ },
+ "f8bf692cd70e": {
+  "en": "Review: AI video",
+  "t": "评测：AI 视频"
+ },
+ "f8f7d41b8f6e": {
+  "en": "Free to try, with no downloads. Creator is $29 a month, or $19 a month billed yearly.",
+  "t": "可免费试用，但不能下载。Creator 每月 $29，按年付费为每月 $19。"
+ },
+ "f9f31f09ce04": {
+  "en": "Both kept our 150-word script word for word. Fliki built a 47-second video with 11 scenes and word-by-word captions in about a minute and a half. Synthesia drafted three captioned avatar scenes in under a minute, then took about 4 minutes to render. Pasting into Synthesia cut the script off at the first blank line, and one of Fliki's AI images showed a made-up invoice amount.",
+  "t": "两款工具都一字不差地保留了我们 150 词的脚本。Fliki 大约用一分半钟做出了一段 47 秒的视频，包含 11 个场景和逐词字幕。Synthesia 不到一分钟就起草了三个带字幕的数字人场景，然后大约用了 4 分钟渲染。粘贴到 Synthesia 时，脚本在第一个空行处被截断了，而 Fliki 的一张 AI 图片上显示了一个编造的发票金额。"
+ },
+ "f9faf2c771a0": {
+  "en": "Companies do not pay for reviews, and they do not see or approve a review before it goes live.",
+  "t": "公司不会为评测付费，也不会在评测上线前看到或审批评测。"
+ },
+ "fa3e5dbfe93b": {
+  "en": "Free option",
+  "t": "免费方案"
+ },
+ "fa4d4a58efb5": {
+  "en": "Choose Fliki for narrated explainers, social clips and anything where a natural voice matters, and budget for Standard at $28 a month once you need commercial rights. Choose Synthesia if a talking presenter is the point, for example internal training, and you're fine with a look that's clearly AI. With either tool, read the script before you render.",
+  "t": "如果要做带旁白的讲解视频、社交媒体短片，以及任何需要自然声音的内容，就选 Fliki，等需要商用权时，预留每月 $28 的 Standard 预算。如果出镜主持人才是重点（比如内部培训），而且你不介意明显的 AI 外观，就选 Synthesia。无论用哪款工具，渲染前都要读一遍脚本。"
+ },
+ "fa6e379a8902": {
+  "en": "AI Stack Review may earn a commission when you buy through links on this site. It does not change our scores. <a href=\"/disclosure.html\">Read the disclosure</a>.",
+  "t": "当你通过本站链接购买时，AI Stack Review 可能会获得佣金。这不会影响我们的评分。<a href=\"/disclosure.html\">阅读披露声明</a>。"
+ },
+ "faae36af75d8": {
+  "en": "Beautiful.ai",
+  "t": "Beautiful.ai"
+ },
+ "faaed1380971": {
+  "en": "Prices come from the vendor's own pricing page, with the date we checked it.",
+  "t": "价格来自厂商自己的定价页面，并注明我们查看的日期。"
+ },
+ "fabe52d49b51": {
+  "en": "<strong>Credits or minutes used:</strong> Gamma: part of its remaining Free credits. Beautiful.ai: none.",
+  "t": "<strong>消耗的积分或时长：</strong>Gamma：用掉了部分剩余的免费积分。Beautiful.ai：无。"
+ },
+ "faf6633388bd": {
+  "en": "Free AI presentation makers: what Gamma, Pitch and Beautiful.ai give you for free",
+  "t": "免费 AI 演示文稿工具：Gamma、Pitch 和 Beautiful.ai 免费能给你什么"
+ },
+ "fb70e4441917": {
+  "en": "Disclosure: if you buy through a link on this page, we may earn a commission at no extra cost to you. Vendors do not see or approve our reviews before they go live. <a href=\"disclosure.html\">How we make money</a>.",
+  "t": "披露：如果你通过本页链接购买，我们可能会获得佣金，你无需支付额外费用。厂商在评测上线前看不到、也不能审批我们的评测。<a href=\"disclosure.html\">我们如何盈利</a>。"
+ },
+ "fbaa21aadd4f": {
+  "en": "SAML SSO and SCIM, invoiced billing",
+  "t": "SAML SSO 和 SCIM、开票付款"
+ },
+ "fc022ebccbe9": {
+  "en": "Avatars",
+  "t": "数字人"
+ },
+ "fc0e09408dd9": {
+  "en": "1. Gamma: the safest first draft",
+  "t": "1. Gamma：最稳妥的初稿"
+ },
+ "fc10f2cc1149": {
+  "en": "Turning a finished script into a presenter-style video quickly",
+  "t": "快速把写好的脚本变成主持人讲解风格的视频"
+ },
+ "fc5c4933efe2": {
+  "en": "Per user, same rate per member. Business is $40 per seat a month, billed yearly",
+  "t": "按用户计费，每名成员费率相同。Business 版按年付费每席位每月 $40"
+ },
+ "fc64b48ce78e": {
+  "en": "ElevenLabs",
+  "t": "ElevenLabs"
+ },
+ "fce96986662d": {
+  "en": "Creator, $19 a month billed yearly",
+  "t": "Creator，按年付费每月 $19"
+ },
+ "fcedf630f4ad": {
+  "en": "Websites included; custom domains for up to 10 sites on Pro, up to 100 on Ultra",
+  "t": "包含网站功能；Pro 版最多 10 个网站可用自定义域名，Ultra 版最多 100 个"
+ },
+ "fd22be0fa7c0": {
+  "en": "Tested December 2026",
+  "t": "测试于 2026 年 12 月"
+ },
+ "fd2b6a7ce4bb": {
+  "en": "Value for money",
+  "t": "性价比"
+ },
+ "fdb9a3108b22": {
+  "en": "<a class=\"btn btn-lg\" href=\"https://fliki.ai/\" data-affiliate=\"pending\" rel=\"nofollow\">Try Fliki</a>",
+  "t": "<a class=\"btn btn-lg\" href=\"https://fliki.ai/\" data-affiliate=\"pending\" rel=\"nofollow\">试用 Fliki</a>"
+ },
+ "fdc30dfb8a4e": {
+  "en": "We haven't tested a fix yet",
+  "t": "我们还没有测试修正功能"
+ },
+ "fddbf99faec9": {
+  "en": "<strong>What broke or needed fixing:</strong> Synthesia kept the script word for word across three scenes, with captions on and a stock avatar in the Crimson style. Pasting the script cut it off at the first blank line, so the third paragraph had to be typed in again.",
+  "t": "<strong>出错或需要修正的地方：</strong>Synthesia 在三个场景中一字不差地保留了脚本，开启了字幕，使用 Crimson 风格的预置数字人。粘贴脚本时，脚本在第一个空行处被截断，所以第三段只好重新输入。"
+ },
+ "fe0a2a63560d": {
+  "en": "Buy Gamma if you build a lot of first-draft decks from notes or documents and you're happy to fact-check them. Plus is the plan most small teams will need, because it removes the badge from shared and exported decks. Skip it if exact brand control matters more than speed. Custom fonts are only on Ultra, and Beautiful.ai applied our brand colors across a deck faster in <a href=\"../compare/gamma-vs-beautiful-ai.html\">our head-to-head test</a>.",
+  "t": "如果你经常根据笔记或文档制作演示文稿初稿，并且愿意核实事实，就买 Gamma。大多数小团队需要的是 Plus 版，因为它能去除分享和导出的演示文稿上的标识。如果精确的品牌控制比速度更重要，就跳过它。自定义字体只有 Ultra 版才有，而在<a href=\"../compare/gamma-vs-beautiful-ai.html\">我们的正面对比测试</a>中，Beautiful.ai 把我们的品牌配色套用到整份演示文稿上更快。"
+ },
+ "fe2e83d75eea": {
+  "en": "<strong>AI helps with:</strong> collecting pricing and plan details from each vendor's own pages, drafting page structure, and first drafts of descriptive sections. Every fact it collects is linked to its source with the date it was read.",
+  "t": "<strong>AI 协助的部分：</strong>从各厂商自己的页面收集价格和套餐信息、起草页面结构，以及撰写描述性段落的初稿。它收集的每一条事实都会链接到来源，并注明读取日期。"
+ },
+ "fe4cdc16d229": {
+  "en": "Murf AI pricing page: <a href=\"https://murf.ai/pricing\">https://murf.ai/pricing</a> (read December 23, 2026)",
+  "t": "Murf AI 定价页面：<a href=\"https://murf.ai/pricing\">https://murf.ai/pricing</a>（读取于 2026 年 12 月 23 日）"
+ },
+ "fe4d50cf4554": {
+  "en": "<a href=\"reviews/murf.html\">Murf AI review</a>",
+  "t": "<a href=\"reviews/murf.html\">Murf AI 评测</a>"
+ },
+ "fe5c557dc829": {
+  "en": "We use a stopwatch, starting at the first prompt or upload and stopping when the result is ready to send to a client without embarrassment.",
+  "t": "我们使用秒表，从第一次输入提示或上传开始计时，到结果可以毫不尴尬地发给客户时停止。"
+ },
+ "fe6c1124b08c": {
+  "en": "Free plans are where most small teams start. They're also where tools set their limits most carefully, so it pays to know what you'll hit before you build a client deck on one.",
+  "t": "大多数小团队都是从免费版开始的。这也是工具厂商设置限制最用心的地方，所以在用免费版做客户演示文稿之前，最好先知道你会碰到哪些限制。"
+ },
+ "fefa83287858": {
+  "en": "<strong>What broke or needed fixing:</strong> The script came through word for word as a 47-second video with 11 scenes of stock and AI visuals and word-by-word captions, using Fliki's automatic US English voice. One AI image showed a made-up invoice with a dollar amount that isn't in the script, so swap any AI image that shows numbers.",
+  "t": "<strong>出错或需要修正的地方：</strong>脚本一字不差地变成了一段 47 秒的视频，包含 11 个由素材和 AI 画面组成的场景以及逐词字幕，使用的是 Fliki 自动选择的美式英语声音。有一张 AI 图片显示了一张编造的发票，上面的金额脚本中并没有，所以凡是显示数字的 AI 图片都要替换掉。"
+ },
+ "ff04580c9597": {
+  "en": "The short version: some links on this site pay us a commission if you buy. You do not pay more. It does not change what we say.",
+  "t": "简单来说：本站的部分链接会在你购买时向我们支付佣金。你不会因此多付钱。这也不会改变我们的评价。"
+ },
+ "ff98718b8fa9": {
+  "en": "<a href=\"/index.html\">Home</a>",
+  "t": "<a href=\"/index.html\">首页</a>"
+ },
+ "ffd13f793e45": {
+  "en": "Up to two months' worth of unused credits can roll over to the next month.",
+  "t": "最多两个月的未用积分可以结转到下个月。"
+ },
+ "ffdca7a99fef": {
+  "en": "Last tested: December 24 and 25, 2026, on the Free plan.",
+  "t": "最近测试：2026 年 12 月 24 日和 25 日，使用免费版。"
+ },
+ "fff0da4490b7": {
+  "en": "Weighted score: {score} / 10",
+  "t": "加权得分：{score} / 10"
+ },
+ "fff8fea33dfb": {
+  "en": "Files you attach to a prompt can be PDF, PNG, JPG, SVG, CSV or text. Word files are refused.",
+  "t": "附加到提示中的文件可以是 PDF、PNG、JPG、SVG、CSV 或文本。不接受 Word 文件。"
+ }
+}

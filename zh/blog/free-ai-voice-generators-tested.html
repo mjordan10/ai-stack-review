@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+<!-- Google tag (GA4). Consent first in the EU, UK and Switzerland. ?notrack=1 stops counting this browser. -->
+<script>(function(w,d){var ID='GTM-TNQBN2FD',K='ga_consent',N='notrack';try{var q=new URLSearchParams(location.search).get(N);if(q!==null)localStorage.setItem(N,q==='0'?'0':'1');if(localStorage.getItem(N)==='1'){w.siteNoTrack=1;return}}catch(e){}if(navigator.webdriver){w.siteNoTrack=1;return}w.dataLayer=w.dataLayer||[];function g(){dataLayer.push(arguments)}w.gtag=g;var c=null;try{c=localStorage.getItem(K)}catch(e){}g('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});g('consent','default',{analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH'],wait_for_update:500});if(c==='granted'||c==='denied')g('consent','update',{analytics_storage:c});dataLayer.push({'site_name':'ai_stack_review','page_language':'zh-Hans','page_type':'blog_post','content_group':'blog'});dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var s=d.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id='+ID;d.head.appendChild(s);function set(v){try{localStorage.setItem(K,v)}catch(e){}g('consent','update',{analytics_storage:v});var b=d.getElementById('ga-consent');if(b)b.remove();var m=d.getElementById('ga-choice-msg');if(m)m.textContent=v==='granted'?'此浏览器已开启数据分析。':'此浏览器已关闭数据分析。'}d.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-ga-choice]');if(t)set(t.getAttribute('data-ga-choice'))});var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}if(!c&&/^(Europe\/|Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe))/.test(tz))d.addEventListener('DOMContentLoaded',function(){var b=d.createElement('div');b.id='ga-consent';b.setAttribute('role','region');b.setAttribute('aria-label','Cookie 设置');b.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;max-width:560px;margin:0 auto;background:#fff;color:#222;border:1px solid #ccc;border-radius:8px;padding:14px 16px;box-shadow:0 4px 16px rgba(0,0,0,.15);font:15px/1.4 system-ui,sans-serif;z-index:9999';b.innerHTML='我们希望使用 Google Analytics Cookie 来统计访问量。没有广告，也不会有任何识别你身份的信息。 <a href="/zh/privacy.html">隐私政策</a><div style="margin-top:10px;display:flex;gap:8px"><button type="button" data-ga-choice="granted" style="padding:6px 14px;cursor:pointer">允许</button><button type="button" data-ga-choice="denied" style="padding:6px 14px;cursor:pointer">不用了</button></div>';d.body.appendChild(b)})})(window,document);</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>免费 AI 语音生成器实测：能得到什么 | AI Stack Review</title>
+  <meta name="description" content="我们实测了 ElevenLabs 和 Murf AI 的免费版：各自提供多少分钟、能否下载或商用音频，以及什么时候该付费。">
+  <link rel="canonical" href="https://aistackreview.ai/zh/blog/free-ai-voice-generators-tested.html">
+  <!-- i18n:alternates -->
+  <link rel="alternate" hreflang="en" href="https://aistackreview.ai/blog/free-ai-voice-generators-tested.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://aistackreview.ai/zh/blog/free-ai-voice-generators-tested.html">
+  <link rel="alternate" hreflang="hi" href="https://aistackreview.ai/hi/blog/free-ai-voice-generators-tested.html">
+  <link rel="alternate" hreflang="es" href="https://aistackreview.ai/es/blog/free-ai-voice-generators-tested.html">
+  <link rel="alternate" hreflang="ar" href="https://aistackreview.ai/ar/blog/free-ai-voice-generators-tested.html">
+  <link rel="alternate" hreflang="fr" href="https://aistackreview.ai/fr/blog/free-ai-voice-generators-tested.html">
+  <link rel="alternate" hreflang="bn" href="https://aistackreview.ai/bn/blog/free-ai-voice-generators-tested.html">
+  <link rel="alternate" hreflang="pt" href="https://aistackreview.ai/pt/blog/free-ai-voice-generators-tested.html">
+  <link rel="alternate" hreflang="ru" href="https://aistackreview.ai/ru/blog/free-ai-voice-generators-tested.html">
+  <link rel="alternate" hreflang="id" href="https://aistackreview.ai/id/blog/free-ai-voice-generators-tested.html">
+  <link rel="alternate" hreflang="de" href="https://aistackreview.ai/de/blog/free-ai-voice-generators-tested.html">
+  <link rel="alternate" hreflang="x-default" href="https://aistackreview.ai/blog/free-ai-voice-generators-tested.html">
+  <!-- /i18n:alternates -->
+  <link rel="alternate" type="application/rss+xml" title="AI Stack Review 博客" href="https://aistackreview.ai/blog/feed.xml">
+  <meta name="theme-color" content="#0b5cad">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI Stack Review">
+  <meta property="og:title" content="免费 AI 语音生成器实测：能得到什么 | AI Stack Review">
+  <meta property="og:description" content="我们实测了 ElevenLabs 和 Murf AI 的免费版：各自提供多少分钟、能否下载或商用音频，以及什么时候该付费。">
+  <meta property="og:url" content="https://aistackreview.ai/zh/blog/free-ai-voice-generators-tested.html">
+  <meta property="og:image" content="https://aistackreview.ai/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="免费 AI 语音生成器实测：能得到什么 | AI Stack Review">
+  <meta name="twitter:description" content="我们实测了 ElevenLabs 和 Murf AI 的免费版：各自提供多少分钟、能否下载或商用音频，以及什么时候该付费。">
+  <meta name="twitter:image" content="https://aistackreview.ai/og-image.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://aistackreview.ai/#org","name":"AI Stack Review","url":"https://aistackreview.ai/","logo":"https://aistackreview.ai/og-image.png"},{"@type":"WebSite","@id":"https://aistackreview.ai/#website","name":"AI Stack Review","url":"https://aistackreview.ai/","publisher":{"@id":"https://aistackreview.ai/#org"},"inLanguage":"en"},{"@type":"BlogPosting","@id":"https://aistackreview.ai/zh/blog/free-ai-voice-generators-tested.html#article","headline":"我们实测的免费 AI 语音生成器：免费版到底能给你什么","description":"我们实测了 ElevenLabs 和 Murf AI 的免费版：各自提供多少分钟、能否下载或商用音频，以及什么时候该付费。","author":{"@type":"Person","name":"Michael Jordan","url":"https://aistackreview.ai/about.html"},"publisher":{"@id":"https://aistackreview.ai/zh/#org"},"datePublished":"2026-12-25","dateModified":"2026-12-25","mainEntityOfPage":"https://aistackreview.ai/zh/blog/free-ai-voice-generators-tested.html","inLanguage":"zh-Hans","keywords":"free ai voice generator, ai voice generator free, elevenlabs free plan, murf free plan, free text to speech commercial use, best free ai voice generator","image":"https://aistackreview.ai/og-image.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"AI Stack Review","item":"https://aistackreview.ai/zh/"},{"@type":"ListItem","position":2,"name":"博客","item":"https://aistackreview.ai/zh/blog/"},{"@type":"ListItem","position":3,"name":"我们实测的免费 AI 语音生成器：免费版到底能给你什么","item":"https://aistackreview.ai/zh/blog/free-ai-voice-generators-tested.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"哪款免费 AI 语音生成器最好？","acceptedAnswer":{"@type":"Answer","text":"ElevenLabs 的免费版更值得一试，因为它每月提供大约 10 分钟的语音，而且在我们的测试中生成了可以直接发布的旁白。两款免费版都不允许商用，所以客户项目需要付费套餐，ElevenLabs 的付费套餐每月 $6 起。"}},{"@type":"Question","name":"免费的 AI 语音可以商用吗？","acceptedAnswer":{"@type":"Answer","text":"这两款都不行。ElevenLabs 表示其免费版不得用于任何商业目的，Murf 也将其免费版列为没有商用权。"}},{"@type":"Question","name":"Murf 免费版可以下载音频吗？","acceptedAnswer":{"@type":"Answer","text":"不可以。在我们的测试中，Murf 免费版的导出窗口显示的是升级提示框，而不是下载按钮，其定价页面也将免费版列为不能下载。"}},{"@type":"Question","name":"这两款免费版包含声音克隆吗？","acceptedAnswer":{"@type":"Answer","text":"不包含。ElevenLabs 在 Starter 套餐中提供声音克隆，而 Murf 的所有自助套餐都不提供克隆。"}},{"@type":"Question","name":"免费版能给你多少语音时长？","acceptedAnswer":{"@type":"Answer","text":"ElevenLabs 每月提供 10,000 个积分，官方列为约 10 分钟。Murf 总共提供 10 分钟语音生成时长，我们的三项测试用掉了其中的 3 分 31 秒。"}}],"inLanguage":"zh-Hans"}],"inLanguage":"zh-Hans"}</script>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/main.js" defer></script>
+  <style>.post-meta{color:#555;font-size:.95em;margin:.25em 0 1em}.quick-answer{border-left:4px solid #0b5cad;background:#f3f7fc;padding:12px 16px;margin:1em 0 1.5em;border-radius:4px}.quick-answer p{margin:.3em 0}.blog-cta{border:1px solid #cfd8e3;border-radius:8px;padding:14px 16px;margin:1.5em 0;background:#fafcff}.blog-cta a.cta-btn{display:inline-block;margin-top:6px;background:#0b5cad;color:#fff;padding:.6rem 1.1rem;border-radius:6px;text-decoration:none;font-weight:600}.blog-cta a.cta-btn:hover{filter:brightness(1.1)}.post-list{list-style:none;padding:0}.post-list li{margin:0 0 1.4em}.post-list h2{font-size:1.15em;margin:.1em 0}.post-list p{margin:.2em 0}.post-tag{font-size:.8em;text-transform:uppercase;letter-spacing:.04em;color:#0b5cad}.faq details{margin:.5em 0}.faq summary{cursor:pointer;font-weight:600}</style>
+  <script>window.I18N_LANG="zh-Hans";window.I18N_STRINGS={"Weighted score: {score} / 10":"加权得分：{score} / 10","Not scored yet. Scores are added only after the author finishes hands-on testing.":"尚未评分。作者完成亲手实测后才会添加评分。","We’d like to use Google Analytics cookies to count visits. No ads, nothing that names you.":"我们希望使用 Google Analytics Cookie 来统计访问量。没有广告，也不会有任何识别你身份的信息。","Privacy policy":"隐私政策","Allow":"允许","No thanks":"不用了","Analytics is on for this browser.":"此浏览器已开启数据分析。","Analytics is off for this browser.":"此浏览器已关闭数据分析。","Cookie choice":"Cookie 设置"};</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至正文</a>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="/zh/">AI Stack Review</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">菜单</button>
+      <nav id="site-nav" class="site-nav" aria-label="主导航">
+        <ul>
+        <li><a href="/zh/">首页</a></li>
+        <li><a href="/zh/how-we-test.html">测试方法</a></li>
+        <li><a href="/zh/disclosure.html">披露声明</a></li>
+          <li><a href="/zh/blog/">博客</a></li>
+        <li><a href="/zh/about.html">关于我们</a></li>
+        </ul>
+      </nav>
+      <!-- i18n:switch --><div class="lang-switch"><details><summary><span class="lang-switch-label">语言:</span> 中文</summary><ul><li><a href="/blog/free-ai-voice-generators-tested.html" hreflang="en" lang="en">English</a></li><li><a href="/zh/blog/free-ai-voice-generators-tested.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">中文</a></li><li><a href="/hi/blog/free-ai-voice-generators-tested.html" hreflang="hi" lang="hi">हिन्दी</a></li><li><a href="/es/blog/free-ai-voice-generators-tested.html" hreflang="es" lang="es">Español</a></li><li><a href="/ar/blog/free-ai-voice-generators-tested.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="/fr/blog/free-ai-voice-generators-tested.html" hreflang="fr" lang="fr">Français</a></li><li><a href="/bn/blog/free-ai-voice-generators-tested.html" hreflang="bn" lang="bn">বাংলা</a></li><li><a href="/pt/blog/free-ai-voice-generators-tested.html" hreflang="pt" lang="pt">Português</a></li><li><a href="/ru/blog/free-ai-voice-generators-tested.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="/id/blog/free-ai-voice-generators-tested.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/de/blog/free-ai-voice-generators-tested.html" hreflang="de" lang="de">Deutsch</a></li></ul></details></div><!-- /i18n:switch -->
+    </div>
+  </header>
+  <main id="main">
+    <article class="prose">
+      <p class="post-tag"><a href="/zh/blog/">博客</a> &middot; 价格与套餐</p>
+      <h1>我们实测的免费 AI 语音生成器：免费版到底能给你什么</h1>
+      <p class="post-meta">作者：<a href="/zh/about.html">Michael Jordan</a> &middot; <time datetime="2026-12-25">2026 年 12 月 25 日</time></p>
+      <p class="disclosure-line">如果你通过本页链接购买，我们可能会获得佣金。这绝不会改变我们的评分。<a href="/zh/disclosure.html">我们如何盈利</a>。</p>
+      <p class="lede">ElevenLabs 和 Murf AI 都可以免费起步，也都把我们的测试脚本读得很好。区别在于音频生成之后你被允许拿它做什么。</p>
+      
+      <div class="quick-answer"><p><strong>简要回答：哪款免费 AI 语音生成器最好？</strong></p><p>ElevenLabs 的免费版更值得一试，因为它每月提供大约 10 分钟的语音，而且在我们的测试中生成了可以直接发布的旁白。两款免费版都不允许商用，所以客户项目需要付费套餐，ElevenLabs 的付费套餐每月 $6 起。</p></div>
+<p>“免费 AI 语音生成器”可能意味着截然不同的东西。有些免费版让你试听声音，但不能保留音频；有些允许下载，但不能用于任何赚钱的用途。我们按照<a href="/zh/how-we-test.html">测试方法</a>，在真实账号上测试了两款热门工具 ElevenLabs 和 Murf AI，并核实了每款免费版实际允许你做什么。</p>
+
+<h2>简短结论</h2>
+<table>
+  <thead><tr><th></th><th><a href="/zh/reviews/elevenlabs.html">ElevenLabs 免费版</a></th><th><a href="/zh/reviews/murf.html">Murf 免费版</a></th></tr></thead>
+  <tbody>
+    <tr><td>包含的语音时长</td><td>每月 10,000 积分（约 10 分钟）</td><td>总共 10 分钟</td></tr>
+    <tr><td>下载</td><td>尚未测试</td><td>否</td></tr>
+    <tr><td>商用</td><td>否</td><td>否</td></tr>
+    <tr><td>声音克隆</td><td>否（Starter 及以上）</td><td>否（仅限 Enterprise）</td></tr>
+    <tr><td>最便宜的商用套餐</td><td>Starter，每月 $6</td><td>Creator，按年付费每月 $19</td></tr>
+  </tbody>
+</table>
+<p>价格来自各厂商 2026 年 12 月 25 日的定价页面。我们在 12 月 23 日查看时，Murf 的 Creator 按月付费为 $29。</p>
+
+<h2>ElevenLabs 免费版：最实用的免费版</h2>
+<p>ElevenLabs 免费版每月提供 10,000 个积分，每月重置。在我们的测试中，在网站上使用 Eleven v4 模型时，每个文本字符消耗一个积分。我们 500 词的旁白脚本用掉了 2,740 个积分，生成的音频时长 3 分 33 秒，所以一个月的免费额度够几段短脚本使用。</p>
+<p>音质是我们测试过的最好的。一个预置声音第一次就把旁白读到了可以发布的水平，我们的 10 个难词它读对了 9 个，包括 Nvidia GH200、$349.99 和 HIPAA。它把“SOC 2”逐个字母读了出来。</p>
+<p>限制在于使用权，而不在于音质。ElevenLabs 表示免费版“不得用于任何商业目的”，如果你发布免费版生成的音频，它要求你在标题中注明 ElevenLabs。免费版也没有声音克隆。Starter 增加了商业许可和即时声音克隆，价格为每月 $6 或每年 $60。我们在 12 月 25 日查看时，定价页面还显示了首月 $1 的优惠，1 月 12 日截止。</p>
+<p><a data-product="ElevenLabs" class="btn" href="https://elevenlabs.io/" data-affiliate="pending" rel="nofollow">试用 ElevenLabs</a></p>
+
+<aside class="blog-cta" data-cta="mid_post"><p><strong>我们对这两款语音工具的并排对比，使用相同的脚本和相同的难词。</strong></p><p><a class="btn" href="/zh/compare/murf-vs-elevenlabs.html">阅读 Murf 与 ElevenLabs 对比</a></p></aside>
+
+<h2>Murf 免费版：适合挑选声音，不适合保留音频</h2>
+<p>Murf 的免费版总共提供 10 分钟语音生成时长（不是每月），外加 10 个项目，Murf 表示无需绑卡。我们的三项测试用掉了计量器上的 3 分 31 秒。</p>
+<p>声音效果不错。Murf 的预置旁白第一次就可以发布，我们的 10 个难词它读对了 8 个。它的发音工具在大约一分钟内修正了读错的两个（“SaaS”和“SOC 2”），这是我们见过最容易的修正方式。</p>
+<p>问题在于你无法把音频带走。在我们的测试中，导出窗口列出了 MP3、WAV 等格式，但显示的是升级提示框，而不是下载按钮。Murf 的定价页面显示免费版不能下载，也没有商用权。Creator 是能下载并享有商用权的最便宜套餐，按年付费每月 $19（$228）。所有自助套餐都没有声音克隆。</p>
+<p><a data-product="Murf" class="btn" href="https://murf.ai/" data-affiliate="pending" rel="nofollow">试用 Murf</a></p>
+
+<h2>你该从哪个免费版开始？</h2>
+<ul>
+  <li><strong>你想听听脚本读出来是什么效果：</strong>哪款都行。Murf 的发音修正功能让它更适合测试难读的词。</li>
+  <li><strong>你想为个人项目获取音频文件：</strong>从 ElevenLabs 开始，因为 Murf 免费版不能下载。我们还没有测试 ElevenLabs 免费版的下载功能，而且如果你发布音频，它要求你注明出处。</li>
+  <li><strong>你想为客户、广告或任何赚钱的用途制作音频：</strong>两款免费版都不涵盖。ElevenLabs Starter 是最便宜的入门方式。</li>
+  <li><strong>你想克隆自己的声音：</strong>选 ElevenLabs Starter。Murf 的声音克隆仅限 Enterprise。</li>
+</ul>
+<p>完整的并排对比，包括我们的评分以及两款工具相同的难词测试，请看<a href="/zh/compare/murf-vs-elevenlabs.html">Murf 与 ElevenLabs 对比</a>。</p>
+
+<h2>关于我们没有测试的内容</h2>
+<p>我们在网站上用相同的脚本把每款工具各测试了一次。我们没有测试 API 定价，也还没有下载 ElevenLabs 的音频并在其他应用中使用，所以它评测中的这一部分仍未评分。套餐和限制经常变化。我们列出的是各厂商自己的页面在所示日期的内容，并会在重新测试时再次核实。</p>
+      <aside class="blog-cta" data-cta="end_of_post"><p><strong>我们对这两款语音工具的并排对比，使用相同的脚本和相同的难词。</strong></p><p><a class="btn" href="/zh/compare/murf-vs-elevenlabs.html">阅读 Murf 与 ElevenLabs 对比</a></p></aside>
+      <section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">常见问题</h2><details><summary>免费的 AI 语音可以商用吗？</summary><p>这两款都不行。ElevenLabs 表示其免费版不得用于任何商业目的，Murf 也将其免费版列为没有商用权。</p></details><details><summary>Murf 免费版可以下载音频吗？</summary><p>不可以。在我们的测试中，Murf 免费版的导出窗口显示的是升级提示框，而不是下载按钮，其定价页面也将免费版列为不能下载。</p></details><details><summary>这两款免费版包含声音克隆吗？</summary><p>不包含。ElevenLabs 在 Starter 套餐中提供声音克隆，而 Murf 的所有自助套餐都不提供克隆。</p></details><details><summary>免费版能给你多少语音时长？</summary><p>ElevenLabs 每月提供 10,000 个积分，官方列为约 10 分钟。Murf 总共提供 10 分钟语音生成时长，我们的三项测试用掉了其中的 3 分 31 秒。</p></details></section>
+      
+      <section aria-labelledby="related-h"><h2 id="related-h">继续阅读</h2><ul><li><a href="/zh/blog/free-ai-presentation-makers-what-you-get.html">免费 AI 演示文稿工具：Gamma、Pitch 和 Beautiful.ai 免费能给你什么</a></li><li><a href="/zh/blog/best-ai-presentation-makers-small-teams.html">适合小团队的最佳 AI 演示文稿工具：我们亲手实测的 3 款</a></li></ul></section>
+      
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="inner">
+      <p>当你通过本站链接购买时，AI Stack Review 可能会获得佣金。这不会影响我们的评分。<a href="/zh/disclosure.html">阅读披露声明</a>。</p>
+      <ul>
+        <li><a href="/zh/how-we-test.html">测试方法</a></li>
+        <li><a href="/zh/disclosure.html">联盟推广披露</a></li>
+        <li><a href="/zh/blog/">博客</a></li>
+        <li><a href="/zh/about.html">关于我们</a></li>
+        <li><a href="/zh/privacy.html">隐私政策</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="/assets/js/analytics.js" defer></script>
+</body>
+</html>

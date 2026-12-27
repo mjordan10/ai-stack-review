@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+<!-- Google tag (GA4). Consent first in the EU, UK and Switzerland. ?notrack=1 stops counting this browser. -->
+<script>(function(w,d){var ID='GTM-TNQBN2FD',K='ga_consent',N='notrack';try{var q=new URLSearchParams(location.search).get(N);if(q!==null)localStorage.setItem(N,q==='0'?'0':'1');if(localStorage.getItem(N)==='1'){w.siteNoTrack=1;return}}catch(e){}if(navigator.webdriver){w.siteNoTrack=1;return}w.dataLayer=w.dataLayer||[];function g(){dataLayer.push(arguments)}w.gtag=g;var c=null;try{c=localStorage.getItem(K)}catch(e){}g('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});g('consent','default',{analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH'],wait_for_update:500});if(c==='granted'||c==='denied')g('consent','update',{analytics_storage:c});dataLayer.push({'site_name':'ai_stack_review','page_language':'hi','page_type':'about','content_group':'about'});dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var s=d.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id='+ID;d.head.appendChild(s);function set(v){try{localStorage.setItem(K,v)}catch(e){}g('consent','update',{analytics_storage:v});var b=d.getElementById('ga-consent');if(b)b.remove();var m=d.getElementById('ga-choice-msg');if(m)m.textContent=v==='granted'?'इस ब्राउज़र के लिए एनालिटिक्स चालू है।':'इस ब्राउज़र के लिए एनालिटिक्स बंद है।'}d.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-ga-choice]');if(t)set(t.getAttribute('data-ga-choice'))});var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}if(!c&&/^(Europe\/|Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe))/.test(tz))d.addEventListener('DOMContentLoaded',function(){var b=d.createElement('div');b.id='ga-consent';b.setAttribute('role','region');b.setAttribute('aria-label','कुकी का विकल्प');b.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;max-width:560px;margin:0 auto;background:#fff;color:#222;border:1px solid #ccc;border-radius:8px;padding:14px 16px;box-shadow:0 4px 16px rgba(0,0,0,.15);font:15px/1.4 system-ui,sans-serif;z-index:9999';b.innerHTML='हम विज़िट गिनने के लिए Google Analytics कुकीज़ इस्तेमाल करना चाहेंगे। कोई विज्ञापन नहीं, ऐसा कुछ नहीं जिससे आपकी पहचान हो। <a href="/hi/privacy.html">गोपनीयता नीति</a><div style="margin-top:10px;display:flex;gap:8px"><button type="button" data-ga-choice="granted" style="padding:6px 14px;cursor:pointer">अनुमति दें</button><button type="button" data-ga-choice="denied" style="padding:6px 14px;cursor:pointer">नहीं, धन्यवाद</button></div>';d.body.appendChild(b)})})(window,document);</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>हम कैसे टेस्ट करते हैं | AI Stack Review</title>
+  <meta name="description" content="हमारे टेस्ट का तरीका: तय काम, मापा गया समय और वेटेड स्कोरिंग रूब्रिक।">
+  <link rel="canonical" href="https://aistackreview.ai/hi/how-we-test.html">
+  <!-- i18n:alternates -->
+  <link rel="alternate" hreflang="en" href="https://aistackreview.ai/how-we-test.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://aistackreview.ai/zh/how-we-test.html">
+  <link rel="alternate" hreflang="hi" href="https://aistackreview.ai/hi/how-we-test.html">
+  <link rel="alternate" hreflang="es" href="https://aistackreview.ai/es/how-we-test.html">
+  <link rel="alternate" hreflang="ar" href="https://aistackreview.ai/ar/how-we-test.html">
+  <link rel="alternate" hreflang="fr" href="https://aistackreview.ai/fr/how-we-test.html">
+  <link rel="alternate" hreflang="bn" href="https://aistackreview.ai/bn/how-we-test.html">
+  <link rel="alternate" hreflang="pt" href="https://aistackreview.ai/pt/how-we-test.html">
+  <link rel="alternate" hreflang="ru" href="https://aistackreview.ai/ru/how-we-test.html">
+  <link rel="alternate" hreflang="id" href="https://aistackreview.ai/id/how-we-test.html">
+  <link rel="alternate" hreflang="de" href="https://aistackreview.ai/de/how-we-test.html">
+  <link rel="alternate" hreflang="x-default" href="https://aistackreview.ai/how-we-test.html">
+  <!-- /i18n:alternates -->
+  <meta name="theme-color" content="#1f5fbf">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AI Stack Review">
+  <meta property="og:title" content="हम कैसे टेस्ट करते हैं | AI Stack Review">
+  <meta property="og:description" content="हमारे टेस्ट का तरीका: तय काम, मापा गया समय और वेटेड स्कोरिंग रूब्रिक।">
+  <meta property="og:url" content="https://aistackreview.ai/hi/how-we-test.html">
+  <meta property="og:image" content="https://aistackreview.ai/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="hi_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="हम कैसे टेस्ट करते हैं | AI Stack Review">
+  <meta name="twitter:description" content="हमारे टेस्ट का तरीका: तय काम, मापा गया समय और वेटेड स्कोरिंग रूब्रिक।">
+  <meta name="twitter:image" content="https://aistackreview.ai/og-image.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://aistackreview.ai/#org","name":"AI Stack Review","url":"https://aistackreview.ai/","logo":"https://aistackreview.ai/og-image.png"},{"@type":"WebSite","@id":"https://aistackreview.ai/#website","name":"AI Stack Review","url":"https://aistackreview.ai/","publisher":{"@id":"https://aistackreview.ai/#org"},"inLanguage":"en"},{"@type":"WebPage","@id":"https://aistackreview.ai/hi/how-we-test.html#page","url":"https://aistackreview.ai/hi/how-we-test.html","name":"हम कैसे टेस्ट करते हैं | AI Stack Review","description":"हमारे टेस्ट का तरीका: तय काम, मापा गया समय और वेटेड स्कोरिंग रूब्रिक।","isPartOf":{"@id":"https://aistackreview.ai/hi/#website"},"inLanguage":"hi","dateModified":"2026-12-25"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"AI Stack Review","item":"https://aistackreview.ai/hi/"},{"@type":"ListItem","position":2,"name":"हम कैसे टेस्ट करते हैं","item":"https://aistackreview.ai/hi/how-we-test.html"}]}],"inLanguage":"hi"}</script>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script>window.I18N_LANG="hi";window.I18N_STRINGS={"Weighted score: {score} / 10":"वेटेड स्कोर: {score} / 10","Not scored yet. Scores are added only after the author finishes hands-on testing.":"अभी स्कोर नहीं। स्कोर तभी जोड़े जाते हैं जब लेखक हैंड्स-ऑन टेस्टिंग पूरी कर लेते हैं।","We’d like to use Google Analytics cookies to count visits. No ads, nothing that names you.":"हम विज़िट गिनने के लिए Google Analytics कुकीज़ इस्तेमाल करना चाहेंगे। कोई विज्ञापन नहीं, ऐसा कुछ नहीं जिससे आपकी पहचान हो।","Privacy policy":"गोपनीयता नीति","Allow":"अनुमति दें","No thanks":"नहीं, धन्यवाद","Analytics is on for this browser.":"इस ब्राउज़र के लिए एनालिटिक्स चालू है।","Analytics is off for this browser.":"इस ब्राउज़र के लिए एनालिटिक्स बंद है।","Cookie choice":"कुकी का विकल्प"};</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">सामग्री पर जाएँ</a>
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="/hi/">AI Stack Review</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">मेन्यू</button>
+      <nav id="site-nav" class="site-nav" aria-label="मुख्य">
+        <ul>
+        <li><a href="/hi/">होम</a></li>
+        <li><a href="/hi/how-we-test.html" aria-current="page">हम कैसे टेस्ट करते हैं</a></li>
+        <li><a href="/hi/disclosure.html">डिस्क्लोज़र</a></li>
+          <li><a href="/hi/blog/">ब्लॉग</a></li>
+        <li><a href="/hi/about.html">हमारे बारे में</a></li>
+        </ul>
+      </nav>
+      <!-- i18n:switch --><div class="lang-switch"><details><summary><span class="lang-switch-label">भाषा:</span> हिन्दी</summary><ul><li><a href="/how-we-test.html" hreflang="en" lang="en">English</a></li><li><a href="/zh/how-we-test.html" hreflang="zh-Hans" lang="zh-Hans">中文</a></li><li><a href="/hi/how-we-test.html" hreflang="hi" lang="hi" aria-current="true">हिन्दी</a></li><li><a href="/es/how-we-test.html" hreflang="es" lang="es">Español</a></li><li><a href="/ar/how-we-test.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="/fr/how-we-test.html" hreflang="fr" lang="fr">Français</a></li><li><a href="/bn/how-we-test.html" hreflang="bn" lang="bn">বাংলা</a></li><li><a href="/pt/how-we-test.html" hreflang="pt" lang="pt">Português</a></li><li><a href="/ru/how-we-test.html" hreflang="ru" lang="ru">Русский</a></li><li><a href="/id/how-we-test.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="/de/how-we-test.html" hreflang="de" lang="de">Deutsch</a></li></ul></details></div><!-- /i18n:switch -->
+    </div>
+  </header>
+  <main id="main">
+    <article class="prose">
+      <h1>हम कैसे टेस्ट करते हैं</h1>
+      <p class="lede">इस साइट का हर रिव्यू एक ही तरीके से होता है, ताकि हर टूल के स्कोर का मतलब एक जैसा रहे।</p>
+
+      <h2>बुनियादी नियम</h2>
+      <ul>
+        <li>हर टेस्ट लेखक के नाम वाले असली अकाउंट पर होता है। कुछ स्टेप्स Claude, एक AI असिस्टेंट, लेखक के ब्राउज़र में पूरे करता है, जबकि लेखक देखते हैं और नतीजों को परखते हैं, और हर रिव्यू में यह बताया जाता है। कोई भी रिव्यू खाली टेस्ट नोट्स के साथ प्रकाशित नहीं होता।</li>
+        <li>हम उसी प्लान पर टेस्ट करते हैं जो एक छोटी टीम या अकेला कंसल्टेंट असल में ख़रीदेगा, और बताते हैं कि हमने कौन-सा प्लान इस्तेमाल किया।</li>
+        <li>एफ़िलिएट कमीशन से कोई स्कोर कभी नहीं बदलता। हम टूल्स का रिव्यू करते हैं, चाहे उनका एफ़िलिएट प्रोग्राम हो या न हो।</li>
+        <li>स्क्रीनशॉट हमारे अपने होते हैं। हम वेंडर की मार्केटिंग तस्वीरों को टेस्ट के सबूत के तौर पर इस्तेमाल नहीं करते।</li>
+        <li>कीमतें वेंडर के अपने प्राइसिंग पेज से ली जाती हैं, साथ में वह तारीख भी जब हमने उसे जाँचा।</li>
+      </ul>
+
+      <h2>टेस्ट सेटअप की जो जानकारी हम दर्ज करते हैं</h2>
+      <ul>
+        <li>हर टेस्ट सेशन की तारीख</li>
+        <li>इस्तेमाल किया गया प्लान और बिलिंग अवधि (उदाहरण के लिए, Pro, मासिक)</li>
+        <li>डिवाइस, ऑपरेटिंग सिस्टम और ब्राउज़र</li>
+        <li>शुरुआती क्रेडिट बैलेंस या यूसेज मीटर, और हर काम के बाद का बैलेंस</li>
+      </ul>
+
+      <h2>काम</h2>
+      <p>हर कैटेगरी में तीन तय काम हैं, जो उस काम पर आधारित हैं जो छोटी टीमें और कंसल्टेंट्स असल में करते हैं। इनपुट (ब्रीफ़, स्क्रिप्ट, डॉक्यूमेंट) सेव करके दोबारा इस्तेमाल किए जाते हैं, ताकि किसी कैटेगरी के हर टूल को बिल्कुल एक जैसे इनपुट मिलें।</p>
+
+      <h3>प्रेज़ेंटेशन टूल्स</h3>
+      <ol>
+        <li><strong>ब्रीफ़ से क्लाइंट पिच।</strong> एक पैराग्राफ़ के क्लाइंट ब्रीफ़ को 10 स्लाइड के पिच डेक में बदलें।</li>
+        <li><strong>डॉक्यूमेंट से डेक।</strong> दो पेज के मौजूदा डॉक्यूमेंट को प्रेज़ेंटेशन में बदलें।</li>
+        <li><strong>ब्रांड और एक्सपोर्ट।</strong> क्लाइंट के रंग, फ़ॉन्ट और लोगो लागू करें, फिर PowerPoint और PDF में एक्सपोर्ट करें। एक्सपोर्ट को PowerPoint या Google Slides में खोलें और गिनें कि कितनी स्लाइड्स में लेआउट सुधारना पड़ता है।</li>
+      </ol>
+
+      <h3>वॉइस और ऑडियो टूल्स</h3>
+      <ol>
+        <li><strong>नैरेशन।</strong> 500 शब्दों की एक्सप्लेनर स्क्रिप्ट को स्टॉक वॉइस से नैरेट करें, प्रकाशित करने लायक।</li>
+        <li><strong>अपनी आवाज़।</strong> लेखक की अपनी आवाज़ क्लोन करें (कभी किसी और की नहीं) और 300 शब्दों की स्क्रिप्ट पढ़वाएँ।</li>
+        <li><strong>कठिन शब्द।</strong> 10 ब्रांड नामों, एक्रोनिम्स और संख्याओं वाली स्क्रिप्ट पढ़वाएँ। गलत उच्चारण और उन्हें ठीक करने में लगा समय गिनें।</li>
+      </ol>
+
+      <h3>AI वीडियो टूल्स</h3>
+      <ol>
+        <li><strong>स्क्रिप्ट से एक्सप्लेनर।</strong> 150 शब्दों की एक्सप्लेनर स्क्रिप्ट (बोलने में लगभग 60 सेकंड) को स्टॉक अवतार या स्टॉक विज़ुअल और स्टॉक US English आवाज़ के साथ कैप्शन वाले वीडियो में बदलें, पोस्ट करने लायक।</li>
+        <li><strong>डॉक्यूमेंट से वीडियो।</strong> दो पेज के ऑपरेशंस प्लान को 60 से 90 सेकंड के सारांश वीडियो में बदलें। जाँचें कि हेडिंग, संख्याएँ और हायरिंग टेबल सही आए या नहीं, और कुछ छूटा या गढ़ा तो नहीं गया।</li>
+        <li><strong>ब्रांड और एक्सपोर्ट।</strong> क्लाइंट के रंग और लोगो लागू करें, कैप्शन जोड़ें, फिर 1080p पर MP4 और एक कैप्शन फ़ाइल एक्सपोर्ट करें। दोनों को टूल के बाहर खोलें और गिनें कि कितने सुधार चाहिए।</li>
+      </ol>
+      <p>हर AI वीडियो टूल वॉइस टूल्स वाली ही कठिन-शब्दों की स्क्रिप्ट भी पढ़ता है, ताकि दोनों कैटेगरी में उच्चारण के स्कोर की तुलना हो सके।</p>
+
+      <h3>दूसरी कैटेगरी</h3>
+      <p>नई कैटेगरी के लिए तीन काम उस कैटेगरी का पहला टूल टेस्ट होने से पहले लिखे जाते हैं। उन्हें इस्तेमाल करने वाला कोई भी रिव्यू प्रकाशित होने से पहले उन्हें इस पेज पर जोड़ा जाता है।</p>
+
+      <h2>हम समय कैसे मापते हैं</h2>
+      <ul>
+        <li>हम स्टॉपवॉच इस्तेमाल करते हैं, जो पहले प्रॉम्प्ट या अपलोड से शुरू होती है और तब रुकती है जब नतीजा बिना किसी शर्मिंदगी के क्लाइंट को भेजने लायक हो जाता है।</li>
+        <li>हम <strong>एक्टिव टाइम</strong> (व्यक्ति का काम करना) और <strong>वेट टाइम</strong> (टूल का जनरेट करना) अलग-अलग दर्ज करते हैं।</li>
+        <li>हर काम तीन बार चलाया जाता है, और हम मीडियन बताते हैं। जहाँ रिव्यू में “एक रन” लिखा हो, वहाँ काम अब तक एक बार चलाया गया है।</li>
+        <li>हम हर काम में खर्च हुए क्रेडिट्स, मिनट या दूसरे यूसेज दर्ज करते हैं, ताकि आप खर्च का अंदाज़ा लगा सकें।</li>
+      </ul>
+
+      <h2>स्कोरिंग रूब्रिक</h2>
+      <p>हर मापदंड को 1 से 10 तक स्कोर दिया जाता है। वेटेड स्कोर हर स्कोर को उसके वेट से गुणा करके जोड़ने पर मिलता है।</p>
+      <div class="table-wrap">
+        <table>
+          <caption>मापदंड और वेट</caption>
+          <thead><tr><th scope="col">मापदंड</th><th scope="col">वेट</th><th scope="col">हम क्या देखते हैं</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">आउटपुट क्वालिटी</th><td>30%</td><td>क्या क्लाइंट नतीजे को मंज़ूर करेगा? सटीकता, लेआउट या ऑडियो क्वालिटी, और हाथ से कितना सुधारना पड़ा।</td></tr>
+            <tr><th scope="row">बचा हुआ समय</th><td>20%</td><td>हर काम का मीडियन एक्टिव टाइम, उसी काम को हाथ से करने की तुलना में।</td></tr>
+            <tr><th scope="row">इस्तेमाल में आसानी</th><td>15%</td><td>नए यूज़र को पहला काम का नतीजा मिलने में लगा समय, कंट्रोल कितने साफ़ हैं, और गलतियाँ अनडू करना कितना आसान है।</td></tr>
+            <tr><th scope="row">पैसे की वसूली</th><td>15%</td><td>तीनों कामों में क्रेडिट्स या प्लान यूसेज में कितना खर्च हुआ, और इन्हें नियमित रूप से करने के लिए एक छोटी टीम हर महीने कितना देगी।</td></tr>
+            <tr><th scope="row">एक्सपोर्ट और इंटीग्रेशन</th><td>10%</td><td>ऐसे फ़ॉर्मैट जो क्लाइंट्स के इस्तेमाल वाले टूल्स में चलते हैं, और एक्सपोर्ट में कितने सुधार करने पड़े।</td></tr>
+            <tr><th scope="row">भरोसा और कंट्रोल</th><td>10%</td><td>कमर्शियल इस्तेमाल के अधिकार, डेटा और प्राइवेसी की शर्तें, अकाउंट कंट्रोल, और बिलिंग कितनी साफ़ तरह से काम करती है।</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>संख्याओं का मतलब</h3>
+      <ul>
+        <li><strong>9 से 10:</strong> अब तक टेस्ट किए गए में सबसे अच्छा; बहुत कम या कोई सुधार नहीं चाहिए।</li>
+        <li><strong>7 से 8:</strong> अच्छा; छोटे-मोटे सुधार।</li>
+        <li><strong>4 से 6:</strong> अच्छी-ख़ासी मेहनत के साथ काम चलाऊ।</li>
+        <li><strong>1 से 3:</strong> काम में फ़ेल हुआ या पूरा दोबारा करना पड़ा।</li>
+      </ul>
+
+      <h2>दोबारा टेस्टिंग</h2>
+      <p>हम किसी भी अपडेट से पहले कीमतें फिर से जाँचते हैं और जब कोई टूल बड़ा बदलाव लाता है, या कम से कम हर छह महीने में, टेस्ट दोबारा चलाते हैं। रिव्यू में आख़िरी टेस्ट और आख़िरी कीमत जाँच की तारीख दिखाई जाती है।</p>
+
+      <h2>सुधार</h2>
+      <p>अगर हमसे कुछ गलत हो जाए, तो हम उसे ठीक करते हैं और रिव्यू के नीचे तारीख के साथ एक नोट जोड़ते हैं कि क्या बदला।</p>
+    </article>
+    <section aria-labelledby="related-h">
+      <h2 id="related-h">इस तरीके को काम करते हुए देखें</h2>
+      <ul>
+        <li><a href="/hi/reviews/gamma.html">Gamma रिव्यू</a></li>
+        <li><a href="/hi/reviews/pitch.html">Pitch रिव्यू</a></li>
+        <li><a href="/hi/reviews/murf.html">Murf AI रिव्यू</a></li>
+        <li><a href="/hi/reviews/elevenlabs.html">ElevenLabs रिव्यू</a></li>
+        <li><a href="/hi/reviews/fliki.html">Fliki रिव्यू</a></li>
+        <li><a href="/hi/reviews/synthesia.html">Synthesia रिव्यू</a></li>
+        <li><a href="/hi/blog/best-ai-presentation-makers-small-teams.html">छोटी टीमों के लिए सबसे अच्छे AI प्रेज़ेंटेशन मेकर</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="inner">
+      <p>इस साइट के लिंक से ख़रीदारी करने पर AI Stack Review को कमीशन मिल सकता है। इससे हमारे स्कोर नहीं बदलते। <a href="/hi/disclosure.html">डिस्क्लोज़र पढ़ें</a>।</p>
+      <ul>
+        <li><a href="/hi/how-we-test.html">हम कैसे टेस्ट करते हैं</a></li>
+        <li><a href="/hi/disclosure.html">एफ़िलिएट डिस्क्लोज़र</a></li>
+        <li><a href="/hi/blog/">ब्लॉग</a></li>
+        <li><a href="/hi/about.html">हमारे बारे में</a></li>
+        <li><a href="/hi/privacy.html">गोपनीयता</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="/assets/js/main.js" defer></script>
+  <script src="/assets/js/analytics.js" defer></script>
+</body>
+</html>

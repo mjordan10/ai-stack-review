@@ -24,3 +24,20 @@
 - [Affiliate disclosure](https://aistackreview.ai/disclosure.html): How AI Stack Review makes money, in plain words.
 - [How we test](https://aistackreview.ai/how-we-test.html): Our testing method: fixed tasks, measured time and a weighted scoring rubric.
 - [Privacy policy](https://aistackreview.ai/privacy.html): What AI Stack Review collects and what it doesn't: no accounts, no analytics or ad cookies yet, and how affiliate links work.
+
+<!-- i18n:languages -->
+## Other languages
+
+The site is also published in these languages. Each page has the same path under the language folder (for example https://aistackreview.ai/de/), and every page lists its versions in hreflang links.
+
+- [中文](https://aistackreview.ai/zh/): zh-Hans
+- [हिन्दी](https://aistackreview.ai/hi/): hi
+- [Español](https://aistackreview.ai/es/): es
+- [العربية](https://aistackreview.ai/ar/): ar
+- [Français](https://aistackreview.ai/fr/): fr
+- [বাংলা](https://aistackreview.ai/bn/): bn
+- [Português](https://aistackreview.ai/pt/): pt
+- [Русский](https://aistackreview.ai/ru/): ru
+- [Bahasa Indonesia](https://aistackreview.ai/id/): id
+- [Deutsch](https://aistackreview.ai/de/): de
+<!-- /i18n:languages -->
