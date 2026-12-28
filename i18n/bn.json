@@ -3714,5 +3714,25 @@
  "fff8fea33dfb": {
   "en": "Files you attach to a prompt can be PDF, PNG, JPG, SVG, CSV or text. Word files are refused.",
   "t": "প্রম্পটের সঙ্গে যুক্ত করা ফাইল PDF, PNG, JPG, SVG, CSV বা লেখা হতে পারে। Word ফাইল নেয় না।"
+ },
+ "b4bf19dd1ebb": {
+  "en": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Try Gamma free</a>",
+  "t": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">বিনা মূল্যে Gamma ব্যবহার করে দেখুন</a>"
+ },
+ "d2cf6a6ecf82": {
+  "en": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Try Gamma</a> <a class=\"btn\" href=\"https://pitch.com/\" data-affiliate=\"pending\" rel=\"nofollow\">Try Pitch</a>",
+  "t": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Gamma ব্যবহার করে দেখুন</a> <a class=\"btn\" href=\"https://pitch.com/\" data-affiliate=\"pending\" rel=\"nofollow\">Pitch ব্যবহার করে দেখুন</a>"
+ },
+ "974ba5b64fc8": {
+  "en": "<a class=\"btn btn-lg\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Try Gamma</a>",
+  "t": "<a class=\"btn btn-lg\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Gamma ব্যবহার করে দেখুন</a>"
+ },
+ "8fda3a4d0ce1": {
+  "en": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Try Gamma</a> <a class=\"btn\" href=\"https://www.beautiful.ai/\" data-affiliate=\"pending\" rel=\"nofollow\">Try Beautiful.ai</a>",
+  "t": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Gamma ব্যবহার করে দেখুন</a> <a class=\"btn\" href=\"https://www.beautiful.ai/\" data-affiliate=\"pending\" rel=\"nofollow\">Beautiful.ai ব্যবহার করে দেখুন</a>"
+ },
+ "0060971233c9": {
+  "en": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Try Gamma</a>",
+  "t": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Gamma ব্যবহার করে দেখুন</a>"
  }
 }

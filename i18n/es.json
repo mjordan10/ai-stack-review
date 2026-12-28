@@ -3714,5 +3714,25 @@
  "fff8fea33dfb": {
   "en": "Files you attach to a prompt can be PDF, PNG, JPG, SVG, CSV or text. Word files are refused.",
   "t": "Los archivos que adjuntas a un prompt pueden ser PDF, PNG, JPG, SVG, CSV o texto. Los archivos de Word se rechazan."
+ },
+ "b4bf19dd1ebb": {
+  "en": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Try Gamma free</a>",
+  "t": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Prueba Gamma gratis</a>"
+ },
+ "d2cf6a6ecf82": {
+  "en": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Try Gamma</a> <a class=\"btn\" href=\"https://pitch.com/\" data-affiliate=\"pending\" rel=\"nofollow\">Try Pitch</a>",
+  "t": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Prueba Gamma</a> <a class=\"btn\" href=\"https://pitch.com/\" data-affiliate=\"pending\" rel=\"nofollow\">Prueba Pitch</a>"
+ },
+ "974ba5b64fc8": {
+  "en": "<a class=\"btn btn-lg\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Try Gamma</a>",
+  "t": "<a class=\"btn btn-lg\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Prueba Gamma</a>"
+ },
+ "8fda3a4d0ce1": {
+  "en": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Try Gamma</a> <a class=\"btn\" href=\"https://www.beautiful.ai/\" data-affiliate=\"pending\" rel=\"nofollow\">Try Beautiful.ai</a>",
+  "t": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Prueba Gamma</a> <a class=\"btn\" href=\"https://www.beautiful.ai/\" data-affiliate=\"pending\" rel=\"nofollow\">Prueba Beautiful.ai</a>"
+ },
+ "0060971233c9": {
+  "en": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Try Gamma</a>",
+  "t": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Prueba Gamma</a>"
  }
 }
