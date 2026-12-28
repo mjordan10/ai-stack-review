@@ -3714,5 +3714,25 @@
  "fff8fea33dfb": {
   "en": "Files you attach to a prompt can be PDF, PNG, JPG, SVG, CSV or text. Word files are refused.",
   "t": "प्रॉम्प्ट के साथ जोड़ी जाने वाली फ़ाइलें PDF, PNG, JPG, SVG, CSV या टेक्स्ट हो सकती हैं। Word फ़ाइलें नहीं ली जातीं।"
+ },
+ "b4bf19dd1ebb": {
+  "en": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Try Gamma free</a>",
+  "t": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Gamma फ़्री में आज़माएँ</a>"
+ },
+ "d2cf6a6ecf82": {
+  "en": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Try Gamma</a> <a class=\"btn\" href=\"https://pitch.com/\" data-affiliate=\"pending\" rel=\"nofollow\">Try Pitch</a>",
+  "t": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Gamma आज़माएँ</a> <a class=\"btn\" href=\"https://pitch.com/\" data-affiliate=\"pending\" rel=\"nofollow\">Pitch आज़माएँ</a>"
+ },
+ "974ba5b64fc8": {
+  "en": "<a class=\"btn btn-lg\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Try Gamma</a>",
+  "t": "<a class=\"btn btn-lg\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Gamma आज़माएँ</a>"
+ },
+ "8fda3a4d0ce1": {
+  "en": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Try Gamma</a> <a class=\"btn\" href=\"https://www.beautiful.ai/\" data-affiliate=\"pending\" rel=\"nofollow\">Try Beautiful.ai</a>",
+  "t": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Gamma आज़माएँ</a> <a class=\"btn\" href=\"https://www.beautiful.ai/\" data-affiliate=\"pending\" rel=\"nofollow\">Beautiful.ai आज़माएँ</a>"
+ },
+ "0060971233c9": {
+  "en": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Try Gamma</a>",
+  "t": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Gamma आज़माएँ</a>"
  }
 }

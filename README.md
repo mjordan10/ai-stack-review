@@ -36,7 +36,8 @@ Then open http://localhost:8000 in a browser. Stop the server with Ctrl+C.
 - **Owner sections.** Anything only the author can supply from hands-on testing sits in `<section class="owner-input">` with the visible label "Author's test notes needed". Fill these in, then remove the label and the dashed box styling by changing the class (or delete the prompts).
 - **Scores.** In each scorecard, put a number from 1 to 10 in each `td.score`. The weighted total appears only when every row has a score. Weights live in the `data-weight` attribute and match `how-we-test.html`.
 - **TODO-VERIFY.** Marks a fact that could not be confirmed from an official source. Search the repo for `TODO-VERIFY` before launch; each one must be verified or removed.
-- **Affiliate links.** Buttons use `href="#"` with `data-affiliate="TODO"` and `rel="sponsored nofollow"`. Replace the `href` with the real tracking link once you are approved, and remove the `data-affiliate` attribute.
+- **Affiliate links.** Until a program approves the site, a vendor's buttons go to its own site with `data-affiliate="pending"` and `rel="nofollow"`. Once approved, the button gets the program's tracking link, `data-affiliate="<program>"` (sent to GA4 as `affiliate_program`) and `rel="sponsored nofollow noopener"`. Change the English page, the post in `blog-src/posts/`, and the same string in every `i18n/<lang>.json` (re-keyed with `idFor` from `tools/i18n.mjs`, or the translated pages drop out), then run `node tools/build-blog.mjs`.
+- **Live programs.** Gamma (PartnerStack, 25% first year): `https://try.gamma.app/yf3omnd41mza`, `data-affiliate="gamma"`, since Dec 28, 2026. All other vendors still `pending`.
 - **Pricing dates.** Every review shows "Pricing checked on [date]" and a Sources list. Update both whenever you re-check.
 - **Style.** Plain, direct English. No em dashes.
 
