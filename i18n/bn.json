@@ -3734,5 +3734,53 @@
  "0060971233c9": {
   "en": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Try Gamma</a>",
   "t": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Gamma ব্যবহার করে দেখুন</a>"
+ },
+ "cc08c5255cd7": {
+  "en": "AI meeting note takers",
+  "t": "AI মিটিং নোট টেকার"
+ },
+ "e34d3fdc31e9": {
+  "en": "<strong>Summary and action items.</strong> Upload the same recording of a short three-person meeting. Score the notes against a written answer key: decisions caught, action items caught with the right owner and date, and anything made up.",
+  "t": "<strong>সারসংক্ষেপ ও অ্যাকশন আইটেম।</strong> তিনজনের একটি ছোট মিটিংয়ের একই রেকর্ডিং আপলোড করুন। লিখিত উত্তর-কী দিয়ে নোটগুলোর নম্বর দিন: কোন সিদ্ধান্ত ধরা পড়ল, কোন অ্যাকশন আইটেম সঠিক দায়িত্বপ্রাপ্ত ব্যক্তি ও তারিখসহ ধরা পড়ল, আর কিছু বানানো হয়েছে কি না।"
+ },
+ "624f5995ff43": {
+  "en": "<strong>Transcript accuracy and speakers.</strong> Check the transcript against the script: the key numbers and names, wording errors, and whether each line is labeled with the right speaker.",
+  "t": "<strong>ট্রান্সক্রিপ্টের নির্ভুলতা ও বক্তা।</strong> ট্রান্সক্রিপ্টটি স্ক্রিপ্টের সঙ্গে মিলিয়ে দেখুন: মূল সংখ্যা ও নাম, শব্দের ভুল, এবং প্রতিটি লাইন সঠিক বক্তার নামে আছে কি না।"
+ },
+ "b87172678feb": {
+  "en": "<strong>Live meeting and follow-up.</strong> Send the tool's notetaker into a live video call, read a short scripted update, and check its notes. Then draft a follow-up email from the meeting's notes and count the edits needed before it could be sent.",
+  "t": "<strong>লাইভ মিটিং ও ফলো-আপ।</strong> টুলের নোটটেকারকে একটি লাইভ ভিডিও কলে পাঠান, একটি ছোট লেখা আপডেট পড়ুন এবং এর নোট যাচাই করুন। তারপর মিটিংয়ের নোট থেকে একটি ফলো-আপ ইমেল লেখান এবং পাঠানোর আগে কতগুলো সংশোধন লাগল তা গুনুন।"
+ },
+ "94bee9ed0d0a": {
+  "en": "Review: AI meeting notes",
+  "t": "রিভিউ: AI মিটিং নোট"
+ },
+ "dac64ddd4ecb": {
+  "en": "<a href=\"reviews/fireflies.html\">Fireflies review</a>",
+  "t": "<a href=\"reviews/fireflies.html\">Fireflies রিভিউ</a>"
+ },
+ "ffde42a82f9f": {
+  "en": "An AI note taker that joins your calls. Accurate speakers and action items, but it asks for your calendar.",
+  "t": "একটি AI নোট টেকার যা আপনার কলে যোগ দেয়। বক্তা ও অ্যাকশন আইটেম নির্ভুল, তবে এটি আপনার ক্যালেন্ডার চায়।"
+ },
+ "5cdde4b8f7d4": {
+  "en": "<a href=\"reviews/tldv.html\">tl;dv review</a>",
+  "t": "<a href=\"reviews/tldv.html\">tl;dv রিভিউ</a>"
+ },
+ "7f4413f1989c": {
+  "en": "An AI note taker with clean transcripts and a ready follow-up email. Works without your calendar.",
+  "t": "পরিষ্কার ট্রান্সক্রিপ্ট ও তৈরি ফলো-আপ ইমেলসহ একটি AI নোট টেকার। আপনার ক্যালেন্ডার ছাড়াই কাজ করে।"
+ },
+ "7fe2e4ebd9e9": {
+  "en": "X vs Y: AI meeting notes",
+  "t": "X বনাম Y: AI মিটিং নোট"
+ },
+ "e5298b1f57db": {
+  "en": "<a href=\"compare/fireflies-vs-tldv.html\">Fireflies vs tl;dv</a>",
+  "t": "<a href=\"compare/fireflies-vs-tldv.html\">Fireflies বনাম tl;dv</a>"
+ },
+ "eb1cec720203": {
+  "en": "Two AI note takers on the same three-person meeting and a live Google Meet: speakers, action items and free plans.",
+  "t": "একই তিনজনের মিটিং ও একটি লাইভ Google Meet-এ দুটি AI নোট টেকার: বক্তা, অ্যাকশন আইটেম ও ফ্রি প্ল্যান।"
  }
 }

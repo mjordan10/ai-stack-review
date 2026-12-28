@@ -3734,5 +3734,53 @@
  "0060971233c9": {
   "en": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Try Gamma</a>",
   "t": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Coba Gamma</a>"
+ },
+ "cc08c5255cd7": {
+  "en": "AI meeting note takers",
+  "t": "Alat pencatat rapat AI"
+ },
+ "e34d3fdc31e9": {
+  "en": "<strong>Summary and action items.</strong> Upload the same recording of a short three-person meeting. Score the notes against a written answer key: decisions caught, action items caught with the right owner and date, and anything made up.",
+  "t": "<strong>Ringkasan dan tindak lanjut.</strong> Unggah rekaman yang sama dari rapat singkat tiga orang. Nilai catatannya dengan kunci jawaban tertulis: keputusan yang tertangkap, tindak lanjut yang tertangkap dengan penanggung jawab dan tanggal yang benar, serta apa pun yang dikarang."
+ },
+ "624f5995ff43": {
+  "en": "<strong>Transcript accuracy and speakers.</strong> Check the transcript against the script: the key numbers and names, wording errors, and whether each line is labeled with the right speaker.",
+  "t": "<strong>Akurasi transkrip dan pembicara.</strong> Cocokkan transkrip dengan naskah: angka dan nama penting, kesalahan kata, dan apakah setiap baris diberi label pembicara yang benar."
+ },
+ "b87172678feb": {
+  "en": "<strong>Live meeting and follow-up.</strong> Send the tool's notetaker into a live video call, read a short scripted update, and check its notes. Then draft a follow-up email from the meeting's notes and count the edits needed before it could be sent.",
+  "t": "<strong>Rapat langsung dan tindak lanjut.</strong> Kirim pencatat alat itu ke panggilan video langsung, bacakan pembaruan singkat yang sudah ditulis, lalu periksa catatannya. Kemudian buat email tindak lanjut dari catatan rapat dan hitung berapa suntingan yang diperlukan sebelum bisa dikirim."
+ },
+ "94bee9ed0d0a": {
+  "en": "Review: AI meeting notes",
+  "t": "Ulasan: catatan rapat AI"
+ },
+ "dac64ddd4ecb": {
+  "en": "<a href=\"reviews/fireflies.html\">Fireflies review</a>",
+  "t": "<a href=\"reviews/fireflies.html\">Ulasan Fireflies</a>"
+ },
+ "ffde42a82f9f": {
+  "en": "An AI note taker that joins your calls. Accurate speakers and action items, but it asks for your calendar.",
+  "t": "Pencatat AI yang ikut ke panggilan Anda. Pembicara dan tindak lanjutnya akurat, tetapi meminta akses ke kalender Anda."
+ },
+ "5cdde4b8f7d4": {
+  "en": "<a href=\"reviews/tldv.html\">tl;dv review</a>",
+  "t": "<a href=\"reviews/tldv.html\">Ulasan tl;dv</a>"
+ },
+ "7f4413f1989c": {
+  "en": "An AI note taker with clean transcripts and a ready follow-up email. Works without your calendar.",
+  "t": "Pencatat AI dengan transkrip rapi dan email tindak lanjut yang siap pakai. Bisa dipakai tanpa kalender Anda."
+ },
+ "7fe2e4ebd9e9": {
+  "en": "X vs Y: AI meeting notes",
+  "t": "X vs Y: catatan rapat AI"
+ },
+ "e5298b1f57db": {
+  "en": "<a href=\"compare/fireflies-vs-tldv.html\">Fireflies vs tl;dv</a>",
+  "t": "<a href=\"compare/fireflies-vs-tldv.html\">Fireflies vs tl;dv</a>"
+ },
+ "eb1cec720203": {
+  "en": "Two AI note takers on the same three-person meeting and a live Google Meet: speakers, action items and free plans.",
+  "t": "Dua pencatat AI diuji pada rapat tiga orang yang sama dan satu Google Meet langsung: pembicara, tindak lanjut, dan paket gratis."
  }
 }

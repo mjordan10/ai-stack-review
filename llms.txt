@@ -10,12 +10,15 @@
 - [Murf AI review](https://aistackreview.ai/reviews/murf.html): Hands-on review of Murf AI text to speech: plans, the free plan's limits, voice cloning and test results.
 - [Fliki review](https://aistackreview.ai/reviews/fliki.html): Hands-on review of Fliki, the AI video and voiceover tool: plans, the free plan's limits, hard-word pronunciation and test results.
 - [Synthesia review](https://aistackreview.ai/reviews/synthesia.html): Hands-on review of Synthesia, the AI avatar video tool: plans, the free plan's limits, pronunciation and test results.
+- [Fireflies review](https://aistackreview.ai/reviews/fireflies.html): Hands-on review of Fireflies, the AI meeting note taker: plans, the free plan's limits, transcript and action-item accuracy, and a live Google Meet test.
+- [tl;dv review](https://aistackreview.ai/reviews/tldv.html): Hands-on review of tl;dv, the AI meeting note taker: plans, the free plan's limits, transcript and speaker accuracy, and a live Google Meet test.
 - [Pitch review](https://aistackreview.ai/reviews/pitch.html): Hands-on review of Pitch, the AI presentation tool: free plan, AI credits, export limits and test results.
 - [Gamma review](https://aistackreview.ai/reviews/gamma.html): Hands-on review of Gamma, the AI presentation tool: plans, credits, limits and test results.
 
 ## Compare
 - [Murf vs ElevenLabs](https://aistackreview.ai/compare/murf-vs-elevenlabs.html): Murf AI vs ElevenLabs for small teams: free plans, voice cloning, pronunciation and the same three voice tests.
 - [Synthesia vs Fliki](https://aistackreview.ai/compare/synthesia-vs-fliki.html): Synthesia vs Fliki for small teams: free plans, avatars vs stock visuals, pronunciation and the same AI video tests.
+- [Fireflies vs tl;dv](https://aistackreview.ai/compare/fireflies-vs-tldv.html): Fireflies vs tl;dv tested on the same three-person meeting and a live Google Meet: speaker accuracy, action items, follow-up emails and free plans.
 - [Gamma vs Pitch](https://aistackreview.ai/compare/gamma-vs-pitch.html): Gamma vs Pitch for small teams: free plans, AI credits, PowerPoint export and the same three presentation tests.
 - [Gamma vs Beautiful.ai](https://aistackreview.ai/compare/gamma-vs-beautiful-ai.html): Gamma vs Beautiful.ai for small teams: pricing models, free options, export and branding compared.
 

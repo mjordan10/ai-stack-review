@@ -3734,5 +3734,53 @@
  "0060971233c9": {
   "en": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Try Gamma</a>",
   "t": "<a class=\"btn\" href=\"https://try.gamma.app/yf3omnd41mza\" data-affiliate=\"gamma\" rel=\"sponsored nofollow noopener\">Prueba Gamma</a>"
+ },
+ "cc08c5255cd7": {
+  "en": "AI meeting note takers",
+  "t": "Herramientas de IA para notas de reuniones"
+ },
+ "e34d3fdc31e9": {
+  "en": "<strong>Summary and action items.</strong> Upload the same recording of a short three-person meeting. Score the notes against a written answer key: decisions caught, action items caught with the right owner and date, and anything made up.",
+  "t": "<strong>Resumen y tareas.</strong> Sube la misma grabación de una reunión corta de tres personas. Puntúa las notas con una clave de respuestas escrita: decisiones detectadas, tareas detectadas con el responsable y la fecha correctos, y cualquier cosa inventada."
+ },
+ "624f5995ff43": {
+  "en": "<strong>Transcript accuracy and speakers.</strong> Check the transcript against the script: the key numbers and names, wording errors, and whether each line is labeled with the right speaker.",
+  "t": "<strong>Precisión de la transcripción y hablantes.</strong> Compara la transcripción con el guion: las cifras y los nombres clave, los errores de redacción y si cada línea está atribuida al hablante correcto."
+ },
+ "b87172678feb": {
+  "en": "<strong>Live meeting and follow-up.</strong> Send the tool's notetaker into a live video call, read a short scripted update, and check its notes. Then draft a follow-up email from the meeting's notes and count the edits needed before it could be sent.",
+  "t": "<strong>Reunión en directo y seguimiento.</strong> Envía el asistente de notas de la herramienta a una videollamada en directo, lee una breve actualización con guion y revisa sus notas. Después, redacta un correo de seguimiento a partir de las notas de la reunión y cuenta las correcciones necesarias antes de poder enviarlo."
+ },
+ "94bee9ed0d0a": {
+  "en": "Review: AI meeting notes",
+  "t": "Análisis: notas de reuniones con IA"
+ },
+ "dac64ddd4ecb": {
+  "en": "<a href=\"reviews/fireflies.html\">Fireflies review</a>",
+  "t": "<a href=\"reviews/fireflies.html\">Análisis de Fireflies</a>"
+ },
+ "ffde42a82f9f": {
+  "en": "An AI note taker that joins your calls. Accurate speakers and action items, but it asks for your calendar.",
+  "t": "Un asistente de notas con IA que se une a tus llamadas. Hablantes y tareas precisos, pero pide acceso a tu calendario."
+ },
+ "5cdde4b8f7d4": {
+  "en": "<a href=\"reviews/tldv.html\">tl;dv review</a>",
+  "t": "<a href=\"reviews/tldv.html\">Análisis de tl;dv</a>"
+ },
+ "7f4413f1989c": {
+  "en": "An AI note taker with clean transcripts and a ready follow-up email. Works without your calendar.",
+  "t": "Un asistente de notas con IA con transcripciones limpias y un correo de seguimiento listo. Funciona sin tu calendario."
+ },
+ "7fe2e4ebd9e9": {
+  "en": "X vs Y: AI meeting notes",
+  "t": "X vs Y: notas de reuniones con IA"
+ },
+ "e5298b1f57db": {
+  "en": "<a href=\"compare/fireflies-vs-tldv.html\">Fireflies vs tl;dv</a>",
+  "t": "<a href=\"compare/fireflies-vs-tldv.html\">Fireflies vs tl;dv</a>"
+ },
+ "eb1cec720203": {
+  "en": "Two AI note takers on the same three-person meeting and a live Google Meet: speakers, action items and free plans.",
+  "t": "Dos asistentes de notas con IA en la misma reunión de tres personas y en un Google Meet en directo: hablantes, tareas y planes gratuitos."
  }
 }
