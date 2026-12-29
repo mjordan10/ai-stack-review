@@ -6978,5 +6978,26 @@
   "pages": [
    "scripts"
   ]
+ },
+ "f9327042fc33": {
+  "en": "<a class=\"btn\" href=\"https://fliki.ai/?via=michael-jordan\" data-affiliate=\"fliki\" rel=\"sponsored nofollow noopener\">Try Fliki</a> <a class=\"btn\" href=\"https://www.synthesia.io/\" data-affiliate=\"pending\" rel=\"nofollow\">Try Synthesia</a>",
+  "kind": "html",
+  "pages": [
+   "compare/synthesia-vs-fliki.html"
+  ]
+ },
+ "a1820e1f5d19": {
+  "en": "<a class=\"btn btn-lg\" href=\"https://fliki.ai/?via=michael-jordan\" data-affiliate=\"fliki\" rel=\"sponsored nofollow noopener\">Try Fliki</a>",
+  "kind": "html",
+  "pages": [
+   "reviews/fliki.html"
+  ]
+ },
+ "1f1feaf155f8": {
+  "en": "<a class=\"btn\" href=\"https://fliki.ai/?via=michael-jordan\" data-affiliate=\"fliki\" rel=\"sponsored nofollow noopener\">Try Fliki</a>",
+  "kind": "html",
+  "pages": [
+   "reviews/fliki.html"
+  ]
  }
 }
