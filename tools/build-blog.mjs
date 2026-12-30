@@ -59,6 +59,7 @@ const SITES = {
   'aistackreview.ai': {
     name: 'AI Stack Review', key: 'ai_stack_review', ref: 'reviews/murf.html', signup: false, dark: true,
     author: 'Michael Jordan', authorUrl: '/about.html',
+    authorSameAs: ['https://www.linkedin.com/in/michaeljordan100/', 'https://mjwork.me/'],
     blogTitle: 'AI Stack Review blog: AI tools for small teams, tested',
     blogH1: 'The AI Stack Review blog',
     blogDesc: 'Roundups, how-tos and buying advice on AI tools for small teams and consultants, built only on tools we have tested hands-on.',
@@ -228,7 +229,7 @@ ${body}
       ${SIGNUP_BOX}
     </article>${S.wrap[1]}`;
   const ld = [
-    { '@type': 'BlogPosting', '@id': p.url + '#article', headline: p.h1, description: p.desc, author: { '@type': 'Person', name: S.author, url: ORIGIN + S.authorUrl }, publisher: { '@id': ORIGIN + '/#org' }, datePublished: p.date, dateModified: p.updated || p.date, mainEntityOfPage: p.url, inLanguage: 'en', keywords: [p.keyword, ...(p.keywords || [])].join(', '), image: ORIGIN + '/og-image.png' },
+    { '@type': 'BlogPosting', '@id': p.url + '#article', headline: p.h1, description: p.desc, author: { '@type': 'Person', name: S.author, url: ORIGIN + S.authorUrl, ...(S.authorSameAs ? { '@id': ORIGIN + S.authorUrl + '#author', sameAs: S.authorSameAs } : {}) }, publisher: { '@id': ORIGIN + '/#org' }, datePublished: p.date, dateModified: p.updated || p.date, mainEntityOfPage: p.url, inLanguage: 'en', keywords: [p.keyword, ...(p.keywords || [])].join(', '), image: ORIGIN + '/og-image.png' },
     { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: S.name, item: ORIGIN + '/' }, { '@type': 'ListItem', position: 2, name: 'Blog', item: ORIGIN + '/blog/' }, { '@type': 'ListItem', position: 3, name: p.h1, item: p.url }] },
     { '@type': 'FAQPage', mainEntity: [[p.q, p.answer], ...p.faq].map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
   ];
