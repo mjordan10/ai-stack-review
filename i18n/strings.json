@@ -8377,6 +8377,20 @@
    "reviews/elevenlabs.html"
   ]
  },
+ "0f51d7b8227d": {
+  "en": "ElevenLabs text to speech page with the history of our test runs",
+  "kind": "attr",
+  "pages": [
+   "reviews/elevenlabs.html"
+  ]
+ },
+ "16ed8cbb3187": {
+  "en": "ElevenLabs text to speech history in our test account, including the December 21 test runs.",
+  "kind": "html",
+  "pages": [
+   "reviews/elevenlabs.html"
+  ]
+ },
  "126cb9322689": {
   "en": "Scores",
   "kind": "html",
@@ -8818,6 +8832,20 @@
  },
  "a3ee56d68ff0": {
   "en": "<strong>What broke or needed fixing:</strong> Fred asked to join and needed to be let in, which is good. It warns that it must stay at least 3 minutes to make notes. The transcript of the 30-second spoken update was right apart from \"H Vac\" again, and it named the speaker from the Google account. But it made no notes: \"This meeting was too short to generate meaningful notes.\" Fred also didn't leave when the host did; it was still recording six minutes later until we pressed Stop and save. The follow-up email drafted from the uploaded meeting had every owner and date right except the unassigned training, but it pasted transcript timestamps into the email text, so it needed about 10 edits before it could be sent.",
+  "kind": "html",
+  "pages": [
+   "reviews/fireflies.html"
+  ]
+ },
+ "c123efe6749f": {
+  "en": "Fireflies notes for the Larkspur weekly ops test meeting, with timestamps",
+  "kind": "attr",
+  "pages": [
+   "reviews/fireflies.html"
+  ]
+ },
+ "af6b9d402793": {
+  "en": "Fireflies notes for our scripted test meeting, with a timestamp on each point.",
   "kind": "html",
   "pages": [
    "reviews/fireflies.html"
@@ -9741,6 +9769,20 @@
    "reviews/gamma.html"
   ]
  },
+ "d51f60066ba9": {
+  "en": "Gamma editor showing the title slide and summary of a test deck for Larkspur Home Services",
+  "kind": "attr",
+  "pages": [
+   "reviews/gamma.html"
+  ]
+ },
+ "9ee966ccd81d": {
+  "en": "A test deck in our Gamma account, made for Larkspur Home Services, the made-up company we use in our tests.",
+  "kind": "html",
+  "pages": [
+   "reviews/gamma.html"
+  ]
+ },
  "d2875d8ed89a": {
   "en": "Gamma scorecard, December 21, 2026 (one run per test)",
   "kind": "html",
@@ -10441,6 +10483,20 @@
    "reviews/notta.html"
   ]
  },
+ "ad7603225aac": {
+  "en": "Notta transcript of the Larkspur weekly ops test meeting with three labeled speakers",
+  "kind": "attr",
+  "pages": [
+   "reviews/notta.html"
+  ]
+ },
+ "b79da090330b": {
+  "en": "Notta's transcript of our test meeting on the free plan, with speakers labeled 1 to 3.",
+  "kind": "html",
+  "pages": [
+   "reviews/notta.html"
+  ]
+ },
  "d6799c6a3e1f": {
   "en": "Notta scorecard, December 30, 2026 (one run per test)",
   "kind": "html",
@@ -10787,6 +10843,20 @@
  },
  "bbe523c7d3f4": {
   "en": "<strong>What broke or needed fixing:</strong> The notetaker asked to join and needed to be let in. The live transcript of the 30-second update was word for word. But 13 minutes after the call, the summary still said \"Generating summary\", so there were no notes to score; AI Chat then listed all 3 action items with the right owner and date when we asked. Like the other note takers we've tested, it didn't leave when the host did and kept recording until we stopped it. The follow-up email comes as a link that opens a pre-filled Gmail message. The facts were right, but the headings arrived wrapped in literal asterisks, which you'd have to delete before sending.",
+  "kind": "html",
+  "pages": [
+   "reviews/otter.html"
+  ]
+ },
+ "dc592af1f8e8": {
+  "en": "Otter summary of the Larkspur weekly ops test meeting with AI Chat drafting a follow-up email",
+  "kind": "attr",
+  "pages": [
+   "reviews/otter.html"
+  ]
+ },
+ "517d87528ccd": {
+  "en": "Otter's summary of our test meeting, with its AI Chat drafting a follow-up email.",
   "kind": "html",
   "pages": [
    "reviews/otter.html"
@@ -11767,6 +11837,20 @@
  },
  "4677a499a5ee": {
   "en": "<strong>What broke or needed fixing:</strong> The notetaker asked to join and needed to be let in. It named the speaker from the Google account, but misheard 4 words in a 30-second update: \"We signed\" became \"Beside\", \"Rent\" became \"Print\", \"vans\" became \"bands\" and \"Jess\" became \"just\". It still made notes, and two of them repeated the errors (\"Print cost is 3150 per month\", \"two Ford Transit bands\"). The three action items had the right owners and dates. Like Fireflies, it stayed in the call after the host left and kept recording until we stopped it. The built-in Follow-up Email Drafter, run on the uploaded meeting, was well written and complete, but gave the college call to the wrong person and named two people only as \"Speaker 2\", so it needed 3 edits.",
+  "kind": "html",
+  "pages": [
+   "reviews/tldv.html"
+  ]
+ },
+ "6ed0b466b1c4": {
+  "en": "tl;dv notes for the Larkspur weekly ops test meeting next to an archived recording",
+  "kind": "attr",
+  "pages": [
+   "reviews/tldv.html"
+  ]
+ },
+ "55ecc9c59acf": {
+  "en": "tl;dv notes for our test meeting. On the free plan, the recording was archived after 2 days.",
   "kind": "html",
   "pages": [
    "reviews/tldv.html"

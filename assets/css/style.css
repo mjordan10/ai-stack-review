@@ -196,3 +196,8 @@ h1 { font-family: Georgia, "Times New Roman", serif; line-height: 1.12; }
 [dir="rtl"] .lang-switch ul { right: auto; left: 0; }
 [dir="rtl"] .skip-link { left: auto; right: -999px; }
 [dir="rtl"] .skip-link:focus { right: 1rem; }
+
+/* Screenshots from our own tests */
+.test-shot { margin: 1.5rem 0; }
+.test-shot img { display: block; max-width: 100%; height: auto; border: 1px solid rgba(127,127,127,.35); border-radius: 8px; }
+.test-shot figcaption { margin-top: .5rem; font-size: .9rem; opacity: .8; }

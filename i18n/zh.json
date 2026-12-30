@@ -3822,5 +3822,21 @@
  "77c9161f1964": {
   "en": "You can find Michael on <a href=\"https://www.linkedin.com/in/michaeljordan100/\" rel=\"me noopener\" target=\"_blank\">LinkedIn</a> and see his product work at <a href=\"https://mjwork.me/\" rel=\"me noopener\" target=\"_blank\">mjwork.me</a>.",
   "t": "你可以在 <a href=\"https://www.linkedin.com/in/michaeljordan100/\" rel=\"me noopener\" target=\"_blank\">LinkedIn</a> 上找到 Michael，并在 <a href=\"https://mjwork.me/\" rel=\"me noopener\" target=\"_blank\">mjwork.me</a> 查看他的产品作品。"
+ },
+ "0f51d7b8227d": {
+  "en": "ElevenLabs text to speech page with the history of our test runs",
+  "t": "ElevenLabs 文字转语音页面，显示我们测试运行的历史记录"
+ },
+ "16ed8cbb3187": {
+  "en": "ElevenLabs text to speech history in our test account, including the December 21 test runs.",
+  "t": "我们测试账号中的 ElevenLabs 文字转语音历史记录，包括 12 月 21 日的测试。"
+ },
+ "d51f60066ba9": {
+  "en": "Gamma editor showing the title slide and summary of a test deck for Larkspur Home Services",
+  "t": "Gamma 编辑器，显示 Larkspur Home Services 测试演示文稿的标题页和摘要"
+ },
+ "9ee966ccd81d": {
+  "en": "A test deck in our Gamma account, made for Larkspur Home Services, the made-up company we use in our tests.",
+  "t": "我们 Gamma 账号中的一份测试演示文稿，为 Larkspur Home Services 制作，这是我们测试中使用的虚构公司。"
  }
 }
