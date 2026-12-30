@@ -109,7 +109,12 @@ h1 { font-size: clamp(1.7rem, 4vw, 2.4rem); margin-top: .5rem; }
 .btn:hover { filter: brightness(1.08); }
 
 .table-wrap { overflow-x: auto; margin: 1rem 0; }
-table { border-collapse: collapse; width: 100%; min-width: 32rem; font-size: .97rem; }
+table { border-collapse: collapse; width: 100%; font-size: .97rem; }
+.table-wrap table { min-width: 32rem; }
+/* A table without .table-wrap (blog posts) scrolls inside itself on phones, so the page never does. */
+@media (max-width: 40rem) {
+  :not(.table-wrap) > table { display: block; overflow-x: auto; }
+}
 caption { text-align: left; font-weight: 600; padding-bottom: .4rem; }
 th, td { border: 1px solid var(--border); padding: .5rem .6rem; text-align: left; vertical-align: top; }
 thead th { background: var(--surface); }
@@ -172,7 +177,7 @@ h1 { font-family: Georgia, "Times New Roman", serif; line-height: 1.12; }
 .vb-body h2 { margin: 0 0 .5rem; font-size: 1.25rem; }
 .vb-facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: .35rem 1rem; margin: 0 0 1rem; }
 .vb-facts dt { font-weight: 700; }
-.vb-facts dd { margin: 0; }
+.vb-facts dd { margin: 0; overflow-wrap: anywhere; hyphens: auto; }
 .vb-cta { margin: 0; }
 .btn-lg { font-size: 1.05rem; padding: .75rem 1.5rem; min-height: 44px; }
 .vb-disclosure { font-size: .85rem; color: var(--muted); margin: .5rem 0 0; }
