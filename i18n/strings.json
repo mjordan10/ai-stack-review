@@ -9313,6 +9313,20 @@
    "reviews/fliki.html"
   ]
  },
+ "f17ec18230e7": {
+  "en": "Fliki editor with the Weekly Tools Roundup test script, full of hard words, numbers and prices",
+  "kind": "attr",
+  "pages": [
+   "reviews/fliki.html"
+  ]
+ },
+ "56022f703590": {
+  "en": "Our Fliki pronunciation test: a short script packed with product names, numbers, a price and a date.",
+  "kind": "html",
+  "pages": [
+   "reviews/fliki.html"
+  ]
+ },
  "e22d075143a1": {
   "en": "Fliki scorecard, December 25, 2026 (one run per test)",
   "kind": "html",
@@ -10131,6 +10145,20 @@
  },
  "d6e5e9bac732": {
   "en": "<strong>What broke or needed fixing:</strong> 8 of the 10 hard items were right on the first pass, including Hugging Face, Nvidia GH200, Xiaomi, $349.99, Qlik, HIPAA, 1,048,576 and the date, which it read as January 15th, 2027. It got \"SaaS\" wrong and spelled out \"SOC 2\" letter by letter. The delivery also turned choppy after \"Xiaomi tablet\". In pronunciation mode you double-click a word and pick from suggested pronunciations, and choosing \"sass\" and \"sock\" fixed both on the next render.",
+  "kind": "html",
+  "pages": [
+   "reviews/murf.html"
+  ]
+ },
+ "1498787ccc3e": {
+  "en": "Murf Studio project with the invoice follow-up script and the Natalie narration voice",
+  "kind": "attr",
+  "pages": [
+   "reviews/murf.html"
+  ]
+ },
+ "1d5319561c5b": {
+  "en": "The invoice follow-up script from our Murf test, set up in Murf Studio with the Natalie voice.",
   "kind": "html",
   "pages": [
    "reviews/murf.html"
@@ -11198,6 +11226,20 @@
    "reviews/pitch.html"
   ]
  },
+ "f29bd3ce8ab3": {
+  "en": "Pitch editor showing the ten-slide Larkspur Home Services test deck, Two Years of Worry-Free Units",
+  "kind": "attr",
+  "pages": [
+   "reviews/pitch.html"
+  ]
+ },
+ "fb908a78eb1a": {
+  "en": "Our Pitch test deck for Larkspur Home Services, the made-up company we use in our tests, with all ten slides in the side panel.",
+  "kind": "html",
+  "pages": [
+   "reviews/pitch.html"
+  ]
+ },
  "caada8e9bc0e": {
   "en": "Pitch scorecard, December 23, 2026 (one run per test)",
   "kind": "html",
@@ -11557,6 +11599,20 @@
  },
  "a524ccd09a25": {
   "en": "<strong>What broke or needed fixing:</strong> The miss the author flagged was \"SOC 2\", which the avatar read as just \"SOC\". It read the date correctly as January 15th, 2027, which Fliki got wrong. The bigger issue was the delivery: to the author, the voice sounded clearly AI, and the avatar didn't look natural.",
+  "kind": "html",
+  "pages": [
+   "reviews/synthesia.html"
+  ]
+ },
+ "28ffc02956af": {
+  "en": "Synthesia video page for the Weekly AI Tools Roundup test video with a stock avatar",
+  "kind": "attr",
+  "pages": [
+   "reviews/synthesia.html"
+  ]
+ },
+ "a67e4bc9225a": {
+  "en": "Our Weekly AI Tools Roundup test video in Synthesia, made on the free plan, so it carries the Synthesia watermark.",
   "kind": "html",
   "pages": [
    "reviews/synthesia.html"
