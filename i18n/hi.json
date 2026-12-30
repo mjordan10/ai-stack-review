@@ -3794,5 +3794,29 @@
  "a1820e1f5d19": {
   "en": "<a class=\"btn btn-lg\" href=\"https://fliki.ai/?via=michael-jordan\" data-affiliate=\"fliki\" rel=\"sponsored nofollow noopener\">Try Fliki</a>",
   "t": "<a class=\"btn btn-lg\" href=\"https://fliki.ai/?via=michael-jordan\" data-affiliate=\"fliki\" rel=\"sponsored nofollow noopener\">Fliki आज़माएँ</a>"
+ },
+ "e1340aeb99b1": {
+  "en": "<a href=\"reviews/notta.html\">Notta review</a>",
+  "t": "<a href=\"reviews/notta.html\">Notta रिव्यू</a>"
+ },
+ "4eaa47759d1f": {
+  "en": "The most accurate meeting notes we've tested, with the right owner on every action item. The free plan hides most of the transcript.",
+  "t": "हमारे टेस्ट में सबसे सटीक मीटिंग नोट्स, हर एक्शन आइटम के साथ सही ज़िम्मेदार व्यक्ति। फ्री प्लान ज़्यादातर ट्रांसक्रिप्ट छिपा देता है।"
+ },
+ "09da64925ba6": {
+  "en": "<a href=\"reviews/otter.html\">Otter review</a>",
+  "t": "<a href=\"reviews/otter.html\">Otter रिव्यू</a>"
+ },
+ "36db5f0b7d7e": {
+  "en": "A clean transcript and a cheap Pro plan, but its summary left out who owns each task.",
+  "t": "साफ़ ट्रांसक्रिप्ट और सस्ता Pro प्लान, लेकिन इसके सारांश में यह नहीं था कि कौन सा काम किसका है।"
+ },
+ "4f2cf86458b5": {
+  "en": "<a href=\"compare/fireflies-vs-otter.html\">Fireflies vs Otter</a>",
+  "t": "<a href=\"compare/fireflies-vs-otter.html\">Fireflies बनाम Otter</a>"
+ },
+ "bad5457934be": {
+  "en": "Two AI note takers on the same meeting: who gets the action-item owners right, and which costs less.",
+  "t": "एक ही मीटिंग पर दो AI नोट टेकर: कौन एक्शन आइटम सही व्यक्ति को देता है, और कौन सस्ता है।"
  }
 }

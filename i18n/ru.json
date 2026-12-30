@@ -3794,5 +3794,29 @@
  "a1820e1f5d19": {
   "en": "<a class=\"btn btn-lg\" href=\"https://fliki.ai/?via=michael-jordan\" data-affiliate=\"fliki\" rel=\"sponsored nofollow noopener\">Try Fliki</a>",
   "t": "<a class=\"btn btn-lg\" href=\"https://fliki.ai/?via=michael-jordan\" data-affiliate=\"fliki\" rel=\"sponsored nofollow noopener\">Попробовать Fliki</a>"
+ },
+ "e1340aeb99b1": {
+  "en": "<a href=\"reviews/notta.html\">Notta review</a>",
+  "t": "<a href=\"reviews/notta.html\">Обзор Notta</a>"
+ },
+ "4eaa47759d1f": {
+  "en": "The most accurate meeting notes we've tested, with the right owner on every action item. The free plan hides most of the transcript.",
+  "t": "Самые точные заметки по встречам из всех, что мы тестировали: у каждой задачи указан правильный ответственный. Бесплатный тариф скрывает большую часть расшифровки."
+ },
+ "09da64925ba6": {
+  "en": "<a href=\"reviews/otter.html\">Otter review</a>",
+  "t": "<a href=\"reviews/otter.html\">Обзор Otter</a>"
+ },
+ "36db5f0b7d7e": {
+  "en": "A clean transcript and a cheap Pro plan, but its summary left out who owns each task.",
+  "t": "Чистая расшифровка и недорогой тариф Pro, но в сводке не указано, кто отвечает за каждую задачу."
+ },
+ "4f2cf86458b5": {
+  "en": "<a href=\"compare/fireflies-vs-otter.html\">Fireflies vs Otter</a>",
+  "t": "<a href=\"compare/fireflies-vs-otter.html\">Fireflies против Otter</a>"
+ },
+ "bad5457934be": {
+  "en": "Two AI note takers on the same meeting: who gets the action-item owners right, and which costs less.",
+  "t": "Два ИИ-помощника для заметок на одной и той же встрече: кто правильно назначает ответственных за задачи и кто дешевле."
  }
 }
